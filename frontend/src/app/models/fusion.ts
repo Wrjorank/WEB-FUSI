@@ -1,0 +1,142 @@
+/** Bentuk yang dikembalikan Laravel di /api/v1. Dijaga agar sama persis. */
+
+export interface Persona {
+  name: string;
+  level: number;
+  arcana: string;
+  inherits: string | null;
+  unlock: string;
+  /** Hadiah Social Link Rank 10 — baru bisa jadi hasil fusi setelah link maks. */
+  reward: boolean;
+  /** Persona party & DLC tidak pernah bisa jadi target. */
+  selectable: boolean;
+  note: string | null;
+  innate: string[];
+  learned: { name: string; level: number }[];
+}
+
+export interface Skill {
+  name: string;
+  element: string | null;
+  rank: number | null;
+  inheritable: boolean;
+}
+
+export interface Meta {
+  personas: Persona[];
+  skills: Skill[];
+  maxSkills: number;
+}
+
+export type SkillStatus = 'GRATIS' | 'WARISI' | 'MUSTAHIL';
+
+export interface SkillOutcome {
+  skill: string;
+  status: SkillStatus;
+  /** GRATIS: 'innate' atau 'Lv50'. */
+  detail?: string;
+  /** MUSTAHIL: alasan spesifik, tidak pernah generik. */
+  reason?: string;
+  donor?: string;
+  donor_level?: number;
+  n_candidates?: number;
+  rf_score?: number | null;
+  /** Donor yang sudah ketemu tapi skill-nya tetap gugur di tahap kapasitas. */
+  was_donor?: string | null;
+}
+
+interface StepBase {
+  no: number;
+}
+
+export interface GetStep extends StepBase {
+  action: 'get';
+  persona: string;
+  arcana: string;
+  base_level: number;
+  grind_to: number | null;
+  /** Benar-benar tidak punya resep fusi — Shuffle Time / Tartarus. */
+  is_root: boolean;
+  /** Resepnya memuat dirinya sendiri; harus diambil/difusi terpisah. */
+  cycle: boolean;
+  /** Batu loncatan yang sengaja tidak dibedah. */
+  skipped: boolean;
+  can_expand: boolean;
+}
+
+export interface ReuseStep extends StepBase {
+  action: 'reuse';
+  persona: string;
+  level: number;
+}
+
+export interface FuseStep extends StepBase {
+  action: 'fuse';
+  /** Sudah berlabel level, contoh: "Orpheus (Lv1)". */
+  ingredients: string[];
+  /** Nama mentah, untuk mencocokkan langkah get/reuse ke fusi ini. */
+  ingredient_names: string[];
+  result: string;
+  inherit_from: Record<string, string[]>;
+  inherit: string[];
+  total_skills: number;
+  need_total: number;
+  filler_need: number;
+  pad: Record<string, number>;
+  grind_to: number | null;
+}
+
+export type Step = GetStep | ReuseStep | FuseStep;
+
+export interface Summary {
+  verdict: string;
+  got: number;
+  wanted: number;
+  fusions: number;
+  cost: number;
+  depth: number;
+  nodes: number;
+  ms: number;
+  rf: boolean;
+  rf_rows_scored: number;
+  rf_note: string | null;
+}
+
+export interface LevelUpEvent {
+  level: number;
+  skill: string;
+  action: string;
+}
+
+export interface Plan {
+  target: string;
+  mc: number;
+  skills: SkillOutcome[];
+  results: SkillOutcome[];
+  steps: Step[];
+  summary: Summary;
+  levelup_schedule: LevelUpEvent[];
+  tree: string[];
+  mutation_risk: { skill: string; becomes: string; from_level: number | null }[];
+  verified: boolean;
+  final_skills: string[];
+}
+
+export interface PlanRequest {
+  persona: string;
+  mc: number;
+  skills: string[];
+  fast: boolean;
+  leafdepth: number;
+  expandAll: boolean;
+  unlocked: boolean;
+}
+
+/**
+ * Satu fusi beserta persona yang harus disiapkan lebih dulu.
+ * Bab = fusi, sub-bab = bahan. Dirakit di klien dari daftar langkah yang datar.
+ */
+export interface Chapter {
+  fusion: FuseStep | null;
+  prepare: (GetStep | ReuseStep)[];
+}

@@ -85,9 +85,13 @@ def main():
     # Kegagalan yang paling membingungkan: target ada di database tapi tidak bisa
     # jadi hasil fusi, sehingga solver diam-diam tidak menemukan apa pun.
     if is_reward(target) and not a.unlocked:
+        # Saran perbaikannya berbeda per pemanggil: pengguna CLI menambah flag,
+        # pengguna web tidak pernah melihat flag. Sebutkan faktanya saja di JSON.
+        fix = ("" if a.json else
+               " Kalau Social Link-nya sudah maks, ulangi dengan --unlocked.")
         die(f"{target['name']} adalah hadiah Social Link ({target['unlock']}), "
-            f"bukan hasil fusi. Kalau Social Link-nya sudah maks, ulangi dengan "
-            f"--unlocked supaya ia boleh difusi ulang dari Compendium.")
+            f"bukan hasil fusi — persona ini didapat dari memaksimalkan relasinya, "
+            f"lalu boleh difusi ulang dari Compendium.{fix}")
 
     # Layer RF sepenuhnya opsional. Di deployment gratis, model 62 MB dan
     # scikit-learn sengaja tidak diikutkan — jadi ketiadaannya harus menurunkan

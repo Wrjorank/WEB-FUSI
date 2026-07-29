@@ -50,3 +50,11 @@ __pycache__/
 
 # Arsip repo upstream (14 MB) — sama seperti foldernya, tidak dipakai runtime.
 /pyton-ai/*.zip
+
+# --- Angular ---------------------------------------------------------------
+/frontend/node_modules
+/frontend/.angular
+/frontend/dist
+# Hasil build masuk ke public/ Laravel; dibuat ulang dengan `npm run build`
+# di dalam frontend/, jadi tidak perlu ikut ter-commit.
+/public/app

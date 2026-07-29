@@ -18,7 +18,15 @@ FROM php:8.2-apache
 ENV APP_ENV=production \
     APP_DEBUG=false \
     PYTHON_BIN=python3 \
-    PORT=8080
+    PORT=8080 \
+    # Laravel 12 default-nya menaruh session & cache di DATABASE. Aplikasi ini
+    # tidak memakai database sama sekali (datanya dari combat_db.json), jadi
+    # tabel `sessions` tidak pernah ada dan setiap halaman balas 500. Default
+    # ini harus benar di image itu sendiri, bukan cuma di render.yaml.
+    SESSION_DRIVER=file \
+    CACHE_STORE=file \
+    QUEUE_CONNECTION=sync \
+    LOG_CHANNEL=stderr
 
 RUN apt-get update \
  && apt-get install -y --no-install-recommends python3 \

@@ -1,0 +1,169 @@
+<div class="shell">
+  <header class="masthead">
+    <h1>P3R Fusion</h1>
+    <p class="tagline">
+      Rencana fusi lengkap untuk Persona 3 Reload — persona apa yang harus
+      didapat, fusi mana yang dijalankan, apa yang diwariskan di tiap langkah,
+      dan alasan spesifik untuk skill yang mustahil.
+    </p>
+    <p class="fineprint">
+      Keputusannya datang dari solver eksak di atas tabel milik game, bukan
+      tebakan. Skill yang tidak bisa diberikan akan dilaporkan, tidak pernah
+      dikira-kira supaya terlihat berhasil.
+    </p>
+  </header>
+
+  <div class="layout">
+    <!-- ------------------------------------------------------------ form -->
+    <form class="panel form" (submit)="submit($event)">
+      @if (metaError()) {
+        <div class="alert alert--bad">
+          <strong>Gagal memuat data.</strong>
+          <p>{{ metaError() }}</p>
+        </div>
+      } @else if (!meta()) {
+        <p class="loading">Memuat persona &amp; skill…</p>
+      } @else {
+        <div class="field">
+          <span class="field-label">Persona target</span>
+          <app-search-select
+            [options]="personaOptions()"
+            [selected]="persona()"
+            placeholder="Cari persona…"
+            (selectedChange)="pickPersona($event)" />
+
+          @if (chosen(); as p) {
+            <div class="chosen">
+              <div class="chosen-head">
+                <strong>{{ p.name }}</strong>
+                <span>{{ p.arcana }} · Lv{{ p.level }} · inherit {{ p.inherits }}</span>
+              </div>
+              @if (p.note) { <p class="chosen-note">{{ p.note }}</p> }
+            </div>
+          }
+        </div>
+
+        <div class="field">
+          <label for="mc">Level MC — batas mutlak</label>
+          <input id="mc" type="number" min="1" max="99" [value]="mc()"
+                 (input)="setNumber(mc, $event, 1, 99)" />
+          <p class="hint">
+            Donor, hasil fusi, dan grinding di atas level ini otomatis tidak valid.
+            Tidak ada pengecualian.
+          </p>
+        </div>
+
+        <div class="field">
+          <span class="field-label">Skill yang diinginkan — maks {{ maxSkills() }}</span>
+          <app-search-select
+            [options]="skillOptions()"
+            [selected]="skills()"
+            [multiple]="true"
+            [max]="maxSkills()"
+            placeholder="Cari skill…"
+            (selectedChange)="skills.set($event)" />
+
+          @if (freebies().length) {
+            <p class="hint">Gratis dari {{ chosen()?.name }} sendiri:</p>
+            <div class="freebies">
+              @for (f of freebies().slice(0, 8); track f) {
+                <button type="button" class="btn-ghost" (click)="addFreebie(f)">+ {{ f }}</button>
+              }
+            </div>
+          }
+        </div>
+
+        <details class="advanced">
+          <summary>Pengaturan lanjutan</summary>
+
+          <div class="field">
+            <label for="ld">Kedalaman penelusuran bahan (1–30)</label>
+            <input id="ld" type="number" min="1" max="30" [value]="leafdepth()"
+                   (input)="setNumber(leafdepth, $event, 1, 30)" />
+            <p class="hint">
+              20 sudah cukup untuk menelusuri sampai persona akar. Turunkan ke 2–4
+              kalau ingin daftar yang ringkas.
+            </p>
+          </div>
+
+          <div class="field">
+            <label class="check">
+              <input type="checkbox" [checked]="expandAll()"
+                     (change)="expandAll.set(!expandAll())" />
+              <span>Urai semua bahan, bukan hanya penyumbang skill</span>
+            </label>
+          </div>
+
+          <div class="field">
+            <label class="check">
+              <input type="checkbox" [checked]="fast()" (change)="fast.set(!fast())" />
+              <span>Mode cepat — lewati layer Random Forest</span>
+            </label>
+            <p class="hint">
+              Layer itu hanya mengurutkan kandidat pencarian, jadi rutenya dan
+              biayanya identik — cuma beberapa detik lebih lambat.
+            </p>
+          </div>
+        </details>
+
+        <button type="submit" class="btn-primary" [disabled]="!canSubmit()">
+          {{ busy() ? 'Menghitung…' : 'Susun rencana' }}
+        </button>
+
+        @if (progress()) { <p class="progress">{{ progress() }}</p> }
+      }
+    </form>
+
+    <!-- ---------------------------------------------------------- hasil -->
+    <main class="panel results">
+      @if (error(); as e) {
+        <div class="alert alert--bad">
+          <strong>Tidak bisa menyusun rencana.</strong>
+          <p>{{ e.message }}</p>
+          @if (e.suggestions.length) {
+            <p class="alt">Mungkin maksud Anda:</p>
+            <div class="freebies">
+              @for (s of e.suggestions; track s) {
+                <button type="button" class="btn-ghost" (click)="applySuggestion(s)">{{ s }}</button>
+              }
+            </div>
+          }
+        </div>
+      } @else if (plan(); as p) {
+        <header class="verdict" [class.verdict--partial]="p.summary.got < p.summary.wanted">
+          <h2>{{ p.target }}</h2>
+          <p class="line">
+            {{ p.summary.verdict }} · {{ p.summary.fusions }} fusi · biaya {{ p.summary.cost }}
+          </p>
+          <p class="stats">
+            MC Lv{{ p.mc }} · depth {{ p.summary.depth }} ·
+            {{ p.summary.nodes }} node dicari · {{ p.summary.ms }} ms ·
+            {{ p.summary.rf ? 'RF menskor ' + p.summary.rf_rows_scored + ' kandidat' : 'solver eksak saja' }}
+          </p>
+          @if (p.summary.rf_note) {
+            <p class="rf-note">{{ p.summary.rf_note }}</p>
+          }
+        </header>
+
+        <div class="stack">
+          <app-skill-outcomes [outcomes]="p.results" />
+          <app-route-view [steps]="p.steps" />
+          <app-verification [plan]="p" [wanted]="skills()" />
+        </div>
+      } @else {
+        <div class="empty">
+          <p class="empty-title">Belum ada rencana</p>
+          <p>
+            Pilih persona target, atur level MC, lalu pilih sampai
+            {{ maxSkills() }} skill yang Anda inginkan.
+          </p>
+        </div>
+      }
+    </main>
+  </div>
+
+  <footer class="foot">
+    Data diambil dari tabel milik game sendiri — daftar persona, chart fusi,
+    tipe pewarisan, dan batas jumlah skill warisan.
+  </footer>
+</div>

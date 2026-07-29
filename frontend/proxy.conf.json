@@ -1,0 +1,7 @@
+{
+  "/api": {
+    "target": "http://p3r-fusion-laravel.test",
+    "secure": false,
+    "changeOrigin": true
+  }
+}
