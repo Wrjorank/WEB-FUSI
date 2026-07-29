@@ -1,0 +1,4784 @@
+{
+  "Power Slash": {
+    "elem": "sla",
+    "col": [
+      "Sl"
+    ],
+    "rank": 1,
+    "upgrade": "Fatal End",
+    "limit": null,
+    "cost": "7% HP",
+    "target": "1 foe",
+    "power": "50",
+    "hits": "1",
+    "accuracy": "92",
+    "mod": "5",
+    "description": "-"
+  },
+  "Vacuum Slash": {
+    "elem": "sla",
+    "col": [
+      "Sl"
+    ],
+    "rank": 3,
+    "upgrade": "Neuro Slash",
+    "limit": null,
+    "cost": "14% HP",
+    "target": "All foes",
+    "power": "85",
+    "hits": "1",
+    "accuracy": "90",
+    "mod": "5",
+    "description": "-"
+  },
+  "Zan-ei": {
+    "elem": "sla",
+    "col": [
+      "Sl"
+    ],
+    "rank": 3,
+    "upgrade": "Getsu-ei",
+    "limit": null,
+    "cost": "10% HP",
+    "target": "1 foe",
+    "power": "100",
+    "hits": "1",
+    "accuracy": "88",
+    "mod": "10",
+    "description": "-"
+  },
+  "Fatal End": {
+    "elem": "sla",
+    "col": [
+      "Sl"
+    ],
+    "rank": 4,
+    "upgrade": "Tempest Slash",
+    "limit": 30,
+    "cost": "10% HP",
+    "target": "1 foe",
+    "power": "110",
+    "hits": "1",
+    "accuracy": "95",
+    "mod": "5",
+    "description": "35% Fear"
+  },
+  "Getsu-ei": {
+    "elem": "sla",
+    "col": [
+      "Sl"
+    ],
+    "rank": 5,
+    "upgrade": null,
+    "limit": null,
+    "cost": "13% HP",
+    "target": "1 foe",
+    "power": "180",
+    "hits": "1",
+    "accuracy": "90",
+    "mod": "15",
+    "description": "-"
+  },
+  "Neuro Slash": {
+    "elem": "sla",
+    "col": [
+      "Sl"
+    ],
+    "rank": 5,
+    "upgrade": "Blade of Fury",
+    "limit": null,
+    "cost": "16% HP",
+    "target": "All foes",
+    "power": "180",
+    "hits": "1",
+    "accuracy": "95",
+    "mod": "3",
+    "description": "50% Confuse"
+  },
+  "Blade of Fury": {
+    "elem": "sla",
+    "col": [
+      "Sl"
+    ],
+    "rank": 6,
+    "upgrade": "Deathbound",
+    "limit": 30,
+    "cost": "17% HP",
+    "target": "All foes",
+    "power": "42",
+    "hits": "2-4",
+    "accuracy": "80",
+    "mod": "10",
+    "description": "-"
+  },
+  "Deathbound": {
+    "elem": "sla",
+    "col": [
+      "Sl"
+    ],
+    "rank": 7,
+    "upgrade": "Vorpal Blade",
+    "limit": 50,
+    "cost": "19% HP",
+    "target": "All foes",
+    "power": "350",
+    "hits": "1",
+    "accuracy": "85",
+    "mod": "17",
+    "description": "-"
+  },
+  "Tempest Slash": {
+    "elem": "sla",
+    "col": [
+      "Sl"
+    ],
+    "rank": 7,
+    "upgrade": "Brave Blade",
+    "limit": 50,
+    "cost": "14% HP",
+    "target": "1 foe",
+    "power": "50",
+    "hits": "1-4",
+    "accuracy": "95",
+    "mod": "8",
+    "description": "-"
+  },
+  "Brave Blade": {
+    "elem": "sla",
+    "col": [
+      "Sl"
+    ],
+    "rank": 8,
+    "upgrade": null,
+    "limit": null,
+    "cost": "20% HP",
+    "target": "1 foe",
+    "power": "650",
+    "hits": "1",
+    "accuracy": "90",
+    "mod": "20",
+    "description": "-"
+  },
+  "Vorpal Blade": {
+    "elem": "sla",
+    "col": [
+      "Sl"
+    ],
+    "rank": 8,
+    "upgrade": null,
+    "limit": null,
+    "cost": "22% HP",
+    "target": "All foes",
+    "power": "580",
+    "hits": "1",
+    "accuracy": "92",
+    "mod": "13",
+    "description": "-"
+  },
+  "Cross Slash": {
+    "elem": "sla",
+    "col": [
+      "Sl"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "cost": "18% HP",
+    "target": "1 foe",
+    "power": "150",
+    "hits": "2",
+    "accuracy": "99",
+    "mod": "13",
+    "description": "-"
+  },
+  "Hack n' Blast": {
+    "elem": "sla",
+    "col": [
+      "Sl"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "cost": "Therugy",
+    "target": "1 foe",
+    "power": "250",
+    "hits": "1",
+    "accuracy": "-",
+    "mod": "20",
+    "description": "-"
+  },
+  "Heaven's Blade": {
+    "elem": "sla",
+    "col": [
+      "Sl"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "cost": "18% HP",
+    "target": "1 foe",
+    "power": "500",
+    "hits": "1",
+    "accuracy": "90",
+    "mod": "30",
+    "description": "-"
+  },
+  "Masquerade": {
+    "elem": "sla",
+    "col": [
+      "Sl"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "cost": "24% HP",
+    "target": "All foes",
+    "power": "200",
+    "hits": "2",
+    "accuracy": "90",
+    "mod": "30",
+    "description": "-"
+  },
+  "Phys Attack": {
+    "elem": "sla",
+    "col": [
+      "Sl"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "cost": "-",
+    "target": "1 foe",
+    "power": "-",
+    "hits": "1",
+    "accuracy": "-",
+    "mod": "-",
+    "description": "-"
+  },
+  "Scarlet Havoc": {
+    "elem": "sla",
+    "col": [
+      "Sl"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "cost": "Therugy",
+    "target": "All foes",
+    "power": "250",
+    "hits": "1",
+    "accuracy": "-",
+    "mod": "20",
+    "description": "-"
+  },
+  "Slash Attack": {
+    "elem": "sla",
+    "col": [
+      "Sl"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "cost": "-",
+    "target": "1 foe",
+    "power": "-",
+    "hits": "1",
+    "accuracy": "-",
+    "mod": "-",
+    "description": "-"
+  },
+  "Bash": {
+    "elem": "str",
+    "col": [
+      "St"
+    ],
+    "rank": 1,
+    "upgrade": "Sonic Punch",
+    "limit": null,
+    "cost": "7% HP",
+    "target": "1 foe",
+    "power": "50",
+    "hits": "1",
+    "accuracy": "90",
+    "mod": "8",
+    "description": "-"
+  },
+  "Sonic Punch": {
+    "elem": "str",
+    "col": [
+      "St"
+    ],
+    "rank": 2,
+    "upgrade": "Assault Dive",
+    "limit": null,
+    "cost": "9% HP",
+    "target": "1 foe",
+    "power": "70",
+    "hits": "1",
+    "accuracy": "92",
+    "mod": "10",
+    "description": "35% Distress"
+  },
+  "Assault Dive": {
+    "elem": "str",
+    "col": [
+      "St"
+    ],
+    "rank": 3,
+    "upgrade": "Gigantic Fist",
+    "limit": 30,
+    "cost": "11% HP",
+    "target": "1 foe",
+    "power": "120",
+    "hits": "1",
+    "accuracy": "88",
+    "mod": "13",
+    "description": "-"
+  },
+  "Swift Strike": {
+    "elem": "str",
+    "col": [
+      "St"
+    ],
+    "rank": 4,
+    "upgrade": "Herculean Strike",
+    "limit": null,
+    "cost": "15% HP",
+    "target": "All foes",
+    "power": "60",
+    "hits": "1-2",
+    "accuracy": "80",
+    "mod": "5",
+    "description": "-"
+  },
+  "Herculean Strike": {
+    "elem": "str",
+    "col": [
+      "St"
+    ],
+    "rank": 5,
+    "upgrade": "Heat Wave",
+    "limit": 30,
+    "cost": "17% HP",
+    "target": "All foes",
+    "power": "230",
+    "hits": "1",
+    "accuracy": "85",
+    "mod": "10",
+    "description": "-"
+  },
+  "Gigantic Fist": {
+    "elem": "str",
+    "col": [
+      "St"
+    ],
+    "rank": 6,
+    "upgrade": "God's Hand",
+    "limit": 50,
+    "cost": "14% HP",
+    "target": "1 foe",
+    "power": "380",
+    "hits": "1",
+    "accuracy": "85",
+    "mod": "15",
+    "description": "-"
+  },
+  "Heat Wave": {
+    "elem": "str",
+    "col": [
+      "St"
+    ],
+    "rank": 6,
+    "upgrade": "Akasha Arts",
+    "limit": 50,
+    "cost": "20% HP",
+    "target": "All foes",
+    "power": "400",
+    "hits": "1",
+    "accuracy": "90",
+    "mod": "10",
+    "description": "-"
+  },
+  "Akasha Arts": {
+    "elem": "str",
+    "col": [
+      "St"
+    ],
+    "rank": 8,
+    "upgrade": null,
+    "limit": null,
+    "cost": "22% HP",
+    "target": "All foes",
+    "power": "300",
+    "hits": "1-2",
+    "accuracy": "88",
+    "mod": "12",
+    "description": "-"
+  },
+  "God's Hand": {
+    "elem": "str",
+    "col": [
+      "St"
+    ],
+    "rank": 8,
+    "upgrade": null,
+    "limit": null,
+    "cost": "25% HP",
+    "target": "1 foe",
+    "power": "800",
+    "hits": "1",
+    "accuracy": "88",
+    "mod": "13",
+    "description": "-"
+  },
+  "Bleeding Fury": {
+    "elem": "str",
+    "col": [
+      "St"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "cost": "Therugy",
+    "target": "1 foe",
+    "power": "280",
+    "hits": "1",
+    "accuracy": "-",
+    "mod": "30",
+    "description": "-"
+  },
+  "Strike Attack": {
+    "elem": "str",
+    "col": [
+      "St"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "cost": "-",
+    "target": "1 foe",
+    "power": "-",
+    "hits": "1",
+    "accuracy": "-",
+    "mod": "-",
+    "description": "-"
+  },
+  "Single Shot": {
+    "elem": "pie",
+    "col": [
+      "Pi"
+    ],
+    "rank": 1,
+    "upgrade": "Holy Arrow",
+    "limit": null,
+    "cost": "6% HP",
+    "target": "1 foe",
+    "power": "45",
+    "hits": "1",
+    "accuracy": "95",
+    "mod": "3",
+    "description": "-"
+  },
+  "Holy Arrow": {
+    "elem": "pie",
+    "col": [
+      "Pi"
+    ],
+    "rank": 2,
+    "upgrade": "Torrent Shot",
+    "limit": null,
+    "cost": "8% HP",
+    "target": "1 foe",
+    "power": "65",
+    "hits": "1",
+    "accuracy": "92",
+    "mod": "5",
+    "description": "35% Charm"
+  },
+  "Arrow Rain": {
+    "elem": "pie",
+    "col": [
+      "Pi"
+    ],
+    "rank": 3,
+    "upgrade": "Myriad Arrows",
+    "limit": 50,
+    "cost": "16% HP",
+    "target": "All foes",
+    "power": "27",
+    "hits": "1-4",
+    "accuracy": "85",
+    "mod": "5",
+    "description": "-"
+  },
+  "Torrent Shot": {
+    "elem": "pie",
+    "col": [
+      "Pi"
+    ],
+    "rank": 4,
+    "upgrade": "Cruel Attack",
+    "limit": null,
+    "cost": "11% HP",
+    "target": "1 foe",
+    "power": "30",
+    "hits": "2-4",
+    "accuracy": "85",
+    "mod": "10",
+    "description": "-"
+  },
+  "Cruel Attack": {
+    "elem": "pie",
+    "col": [
+      "Pi"
+    ],
+    "rank": 5,
+    "upgrade": "Vile Assault",
+    "limit": 30,
+    "cost": "13% HP",
+    "target": "1 foe",
+    "power": "200",
+    "hits": "1",
+    "accuracy": "95",
+    "mod": "3",
+    "description": "-"
+  },
+  "Poison Arrow": {
+    "elem": "pie",
+    "col": [
+      "Pi"
+    ],
+    "rank": 6,
+    "upgrade": null,
+    "limit": null,
+    "cost": "13% HP",
+    "target": "1 foe",
+    "power": "300",
+    "hits": "1",
+    "accuracy": "92",
+    "mod": "5",
+    "description": "50% Poison"
+  },
+  "Myriad Arrows": {
+    "elem": "pie",
+    "col": [
+      "Pi"
+    ],
+    "rank": 7,
+    "upgrade": null,
+    "limit": null,
+    "cost": "19% HP",
+    "target": "All foes",
+    "power": "40",
+    "hits": "2-5",
+    "accuracy": "88",
+    "mod": "5",
+    "description": "-"
+  },
+  "Vile Assault": {
+    "elem": "pie",
+    "col": [
+      "Pi"
+    ],
+    "rank": 7,
+    "upgrade": "Primal Force",
+    "limit": 50,
+    "cost": "15% HP",
+    "target": "1 foe",
+    "power": "400",
+    "hits": "1",
+    "accuracy": "95",
+    "mod": "3",
+    "description": "-"
+  },
+  "Primal Force": {
+    "elem": "pie",
+    "col": [
+      "Pi"
+    ],
+    "rank": 8,
+    "upgrade": null,
+    "limit": null,
+    "cost": "21% HP",
+    "target": "1 foe",
+    "power": "580",
+    "hits": "1",
+    "accuracy": "92",
+    "mod": "10",
+    "description": "-"
+  },
+  "Maximum Firepower": {
+    "elem": "pie",
+    "col": [
+      "Pi"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "cost": "Therugy",
+    "target": "1 foe",
+    "power": "250",
+    "hits": "1",
+    "accuracy": "-",
+    "mod": "15",
+    "description": "-"
+  },
+  "One-shot Kill": {
+    "elem": "pie",
+    "col": [
+      "Pi"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "cost": "17% HP",
+    "target": "1 foe",
+    "power": "250",
+    "hits": "1",
+    "accuracy": "90",
+    "mod": "30",
+    "description": "-"
+  },
+  "Orgia Mode": {
+    "elem": "pie",
+    "col": [
+      "Pi"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "cost": "Therugy",
+    "target": "All foes",
+    "power": "100",
+    "hits": "1",
+    "accuracy": "-",
+    "mod": "10",
+    "description": "-"
+  },
+  "Pierce Attack": {
+    "elem": "pie",
+    "col": [
+      "Pi"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "cost": "-",
+    "target": "1 foe",
+    "power": "-",
+    "hits": "1",
+    "accuracy": "-",
+    "mod": "-",
+    "description": "-"
+  },
+  "Pralaya": {
+    "elem": "pie",
+    "col": [
+      "Pi"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "cost": "23% HP",
+    "target": "All foes",
+    "power": "600",
+    "hits": "1",
+    "accuracy": "95",
+    "mod": "20",
+    "description": "50% Fear"
+  },
+  "Agi": {
+    "elem": "fir",
+    "col": [
+      "Fi"
+    ],
+    "rank": 2,
+    "upgrade": "Maragi",
+    "limit": null,
+    "cost": "3 SP",
+    "target": "1 foe",
+    "power": "40",
+    "hits": "1",
+    "accuracy": "99",
+    "mod": "-",
+    "description": "Deals weak Fire damage to 1 foe."
+  },
+  "Maragi": {
+    "elem": "fir",
+    "col": [
+      "Fi"
+    ],
+    "rank": 3,
+    "upgrade": "Agilao",
+    "limit": null,
+    "cost": "8 SP",
+    "target": "All foes",
+    "power": "40",
+    "hits": "1",
+    "accuracy": "95",
+    "mod": "-",
+    "description": "Deals weak Fire damage to all foes."
+  },
+  "Agilao": {
+    "elem": "fir",
+    "col": [
+      "Fi"
+    ],
+    "rank": 4,
+    "upgrade": "Maragion",
+    "limit": null,
+    "cost": "6 SP",
+    "target": "1 foe",
+    "power": "100",
+    "hits": "1",
+    "accuracy": "99",
+    "mod": "-",
+    "description": "Deals medium Fire damage to 1 foe."
+  },
+  "Maragion": {
+    "elem": "fir",
+    "col": [
+      "Fi"
+    ],
+    "rank": 5,
+    "upgrade": "Agidyne",
+    "limit": 20,
+    "cost": "14 SP",
+    "target": "All foes",
+    "power": "100",
+    "hits": "1",
+    "accuracy": "95",
+    "mod": "-",
+    "description": "Deals medium Fire damage to all foes."
+  },
+  "Agidyne": {
+    "elem": "fir",
+    "col": [
+      "Fi"
+    ],
+    "rank": 6,
+    "upgrade": "Maragidyne",
+    "limit": 20,
+    "cost": "12 SP",
+    "target": "1 foe",
+    "power": "220",
+    "hits": "1",
+    "accuracy": "99",
+    "mod": "-",
+    "description": "Deals heavy Fire damage to 1 foe."
+  },
+  "Maragidyne": {
+    "elem": "fir",
+    "col": [
+      "Fi"
+    ],
+    "rank": 7,
+    "upgrade": "Inferno",
+    "limit": 60,
+    "cost": "24 SP",
+    "target": "All foes",
+    "power": "220",
+    "hits": "1",
+    "accuracy": "95",
+    "mod": "-",
+    "description": "Deals heavy Fire damage to all foes."
+  },
+  "Inferno": {
+    "elem": "fir",
+    "col": [
+      "Fi"
+    ],
+    "rank": 8,
+    "upgrade": null,
+    "limit": null,
+    "cost": "40 SP",
+    "target": "1 foe",
+    "power": "600",
+    "hits": "1",
+    "accuracy": "97",
+    "mod": "-",
+    "description": "Deals severe Fire damage to 1 foe."
+  },
+  "Blaze of Life": {
+    "elem": "fir",
+    "col": [
+      "Fi"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "cost": "Therugy",
+    "target": "1 foe",
+    "power": "450",
+    "hits": "1",
+    "accuracy": "-",
+    "mod": "-",
+    "description": "Massive Fire damage to 1 foe, ignoring resistances. Fully restores user's HP."
+  },
+  "Blazing Hell": {
+    "elem": "fir",
+    "col": [
+      "Fi"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "cost": "44 SP",
+    "target": "All foes",
+    "power": "500",
+    "hits": "1",
+    "accuracy": "95",
+    "mod": "-",
+    "description": "Deals severe Fire damage to all foes."
+  },
+  "Maralagidyne": {
+    "elem": "fir",
+    "col": [
+      "Fi"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "cost": "24 SP",
+    "target": "All foes",
+    "power": "220",
+    "hits": "1",
+    "accuracy": "95",
+    "mod": "35% Charm",
+    "description": "Deals heavy Fire damage to all foes. Low chance of inflicting Charm."
+  },
+  "Bufu": {
+    "elem": "ice",
+    "col": [
+      "Ic"
+    ],
+    "rank": 2,
+    "upgrade": "Mabufu",
+    "limit": null,
+    "cost": "4 SP",
+    "target": "1 foe",
+    "power": "40",
+    "hits": "1",
+    "accuracy": "99",
+    "mod": "15% Freeze",
+    "description": "Deals weak Ice damage to 1 foe. Low chance of inflicting Freeze."
+  },
+  "Mabufu": {
+    "elem": "ice",
+    "col": [
+      "Ic"
+    ],
+    "rank": 3,
+    "upgrade": "Bufula",
+    "limit": null,
+    "cost": "10 SP",
+    "target": "All foes",
+    "power": "40",
+    "hits": "1",
+    "accuracy": "95",
+    "mod": "10% Freeze",
+    "description": "Deals weak Ice damage to all foes. Low chance of inflicting Freeze."
+  },
+  "Bufula": {
+    "elem": "ice",
+    "col": [
+      "Ic"
+    ],
+    "rank": 4,
+    "upgrade": "Mabufula",
+    "limit": null,
+    "cost": "8 SP",
+    "target": "1 foe",
+    "power": "100",
+    "hits": "1",
+    "accuracy": "99",
+    "mod": "15% Freeze",
+    "description": "Deals medium Ice damage to 1 foe. Low chance of inflicting Freeze."
+  },
+  "Mabufula": {
+    "elem": "ice",
+    "col": [
+      "Ic"
+    ],
+    "rank": 5,
+    "upgrade": "Bufudyne",
+    "limit": 20,
+    "cost": "16 SP",
+    "target": "All foes",
+    "power": "100",
+    "hits": "1",
+    "accuracy": "95",
+    "mod": "10% Freeze",
+    "description": "Deals medium Ice damage to all foes. Low chance of inflicting Freeze."
+  },
+  "Bufudyne": {
+    "elem": "ice",
+    "col": [
+      "Ic"
+    ],
+    "rank": 6,
+    "upgrade": "Mabufudyne",
+    "limit": 20,
+    "cost": "14 SP",
+    "target": "1 foe",
+    "power": "220",
+    "hits": "1",
+    "accuracy": "99",
+    "mod": "15% Freeze",
+    "description": "Deals heavy Ice damage to 1 foe. Low chance of inflicting Freeze."
+  },
+  "Mabufudyne": {
+    "elem": "ice",
+    "col": [
+      "Ic"
+    ],
+    "rank": 7,
+    "upgrade": "Diamond Dust",
+    "limit": 60,
+    "cost": "24 SP",
+    "target": "All foes",
+    "power": "220",
+    "hits": "1",
+    "accuracy": "95",
+    "mod": "10% Freeze",
+    "description": "Deals heavy Ice damage to all foes. Low chance of inflicting Freeze."
+  },
+  "Diamond Dust": {
+    "elem": "ice",
+    "col": [
+      "Ic"
+    ],
+    "rank": 8,
+    "upgrade": null,
+    "limit": null,
+    "cost": "46 SP",
+    "target": "1 foe",
+    "power": "600",
+    "hits": "1",
+    "accuracy": "97",
+    "mod": "60% Freeze",
+    "description": "Deals severe Ice damage to 1 foe. Medium chance of inflicting Freeze."
+  },
+  "Blizzard Edge": {
+    "elem": "ice",
+    "col": [
+      "Ic"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "cost": "Therugy",
+    "target": "1 foe",
+    "power": "180",
+    "hits": "1",
+    "accuracy": "-",
+    "mod": "80% Freeze, Ignores resistances",
+    "description": "Deals severe Ice damage to 1 foe, ignoring resistances."
+  },
+  "Ice Age": {
+    "elem": "ice",
+    "col": [
+      "Ic"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "cost": "48 SP",
+    "target": "All foes",
+    "power": "450",
+    "hits": "1",
+    "accuracy": "95",
+    "mod": "35% Freeze",
+    "description": "Deals severe Ice damage to all foes. Low chance of inflicting Freeze."
+  },
+  "King and I": {
+    "elem": "ice",
+    "col": [
+      "Ic"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "cost": "Therugy",
+    "target": "All foes",
+    "power": "180",
+    "hits": "1",
+    "accuracy": "-",
+    "mod": "50% Freeze, Ignores resistances",
+    "description": "Heavy Ice damage to all foes, ignoring resistances. Medium chance of Freeze."
+  },
+  "Zio": {
+    "elem": "ele",
+    "col": [
+      "El"
+    ],
+    "rank": 2,
+    "upgrade": "Mazio",
+    "limit": null,
+    "cost": "4 SP",
+    "target": "1 foe",
+    "power": "40",
+    "hits": "1",
+    "accuracy": "99",
+    "mod": "15% Shock",
+    "description": "Deals weak Electric damage to 1 foe. Low chance of inflicting Shock."
+  },
+  "Mazio": {
+    "elem": "ele",
+    "col": [
+      "El"
+    ],
+    "rank": 3,
+    "upgrade": "Zionga",
+    "limit": null,
+    "cost": "10 SP",
+    "target": "All foes",
+    "power": "40",
+    "hits": "1",
+    "accuracy": "95",
+    "mod": "10% Shock",
+    "description": "Deals weak Electric damage to all foes. Low chance of inflicting Shock."
+  },
+  "Zionga": {
+    "elem": "ele",
+    "col": [
+      "El"
+    ],
+    "rank": 4,
+    "upgrade": "Mazionga",
+    "limit": null,
+    "cost": "8 SP",
+    "target": "1 foe",
+    "power": "100",
+    "hits": "1",
+    "accuracy": "99",
+    "mod": "15% Shock",
+    "description": "Deals medium Electric damage to 1 foe. Low chance of inflicting Shock."
+  },
+  "Mazionga": {
+    "elem": "ele",
+    "col": [
+      "El"
+    ],
+    "rank": 5,
+    "upgrade": "Ziodyne",
+    "limit": 20,
+    "cost": "16 SP",
+    "target": "All foes",
+    "power": "100",
+    "hits": "1",
+    "accuracy": "95",
+    "mod": "10% Shock",
+    "description": "Deals medium Electric damage to all foes. Low chance of inflicting Shock."
+  },
+  "Ziodyne": {
+    "elem": "ele",
+    "col": [
+      "El"
+    ],
+    "rank": 6,
+    "upgrade": "Maziodyne",
+    "limit": 20,
+    "cost": "14 SP",
+    "target": "1 foe",
+    "power": "220",
+    "hits": "1",
+    "accuracy": "99",
+    "mod": "15% Shock",
+    "description": "Deals heavy Electric damage to 1 foe. Low chance of inflicting Shock."
+  },
+  "Maziodyne": {
+    "elem": "ele",
+    "col": [
+      "El"
+    ],
+    "rank": 7,
+    "upgrade": "Thunder Reign",
+    "limit": 60,
+    "cost": "24 SP",
+    "target": "All foes",
+    "power": "220",
+    "hits": "1",
+    "accuracy": "95",
+    "mod": "10% Shock",
+    "description": "Deals heavy Electric damage to all foes. Low chance of inflicting Shock."
+  },
+  "Thunder Reign": {
+    "elem": "ele",
+    "col": [
+      "El"
+    ],
+    "rank": 8,
+    "upgrade": null,
+    "limit": null,
+    "cost": "46 SP",
+    "target": "1 foe",
+    "power": "600",
+    "hits": "1",
+    "accuracy": "97",
+    "mod": "60% Shock",
+    "description": "Deals severe Electric damage to 1 foe. Medium chance of inflicting Shock."
+  },
+  "Electric Onslaught": {
+    "elem": "ele",
+    "col": [
+      "El"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "cost": "Therugy",
+    "target": "1 foe",
+    "power": "200",
+    "hits": "1",
+    "accuracy": "-",
+    "mod": "80% Shock, Ignores resistances",
+    "description": "Severe Elec damage to 1 foe, ignoring resistances. High chance of Shock."
+  },
+  "Lightning Spike": {
+    "elem": "ele",
+    "col": [
+      "El"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "cost": "Therugy",
+    "target": "All foes",
+    "power": "100",
+    "hits": "1",
+    "accuracy": "-",
+    "mod": "20% Shock, Ignores resistances",
+    "description": "Deals heavy Electric damage to all foes, ignoring resistances."
+  },
+  "Wild Thunder": {
+    "elem": "ele",
+    "col": [
+      "El"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "cost": "48 SP",
+    "target": "All foes",
+    "power": "450",
+    "hits": "1",
+    "accuracy": "95",
+    "mod": "35% Shock",
+    "description": "Deals severe Electric damage to all foes. Low chance of inflicting Shock."
+  },
+  "Garu": {
+    "elem": "win",
+    "col": [
+      "Wi"
+    ],
+    "rank": 2,
+    "upgrade": "Magaru",
+    "limit": null,
+    "cost": "3 SP",
+    "target": "1 foe",
+    "power": "40",
+    "hits": "1",
+    "accuracy": "99",
+    "mod": "-",
+    "description": "Deals weak Wind damage to 1 foe."
+  },
+  "Magaru": {
+    "elem": "win",
+    "col": [
+      "Wi"
+    ],
+    "rank": 3,
+    "upgrade": "Garula",
+    "limit": null,
+    "cost": "8 SP",
+    "target": "All foes",
+    "power": "40",
+    "hits": "1",
+    "accuracy": "95",
+    "mod": "-",
+    "description": "Deals weak Wind damage to all foes."
+  },
+  "Garula": {
+    "elem": "win",
+    "col": [
+      "Wi"
+    ],
+    "rank": 4,
+    "upgrade": "Magarula",
+    "limit": null,
+    "cost": "6 SP",
+    "target": "1 foe",
+    "power": "100",
+    "hits": "1",
+    "accuracy": "99",
+    "mod": "-",
+    "description": "Deals medium Wind damage to 1 foe."
+  },
+  "Magarula": {
+    "elem": "win",
+    "col": [
+      "Wi"
+    ],
+    "rank": 5,
+    "upgrade": "Garudyne",
+    "limit": 20,
+    "cost": "14 SP",
+    "target": "All foes",
+    "power": "100",
+    "hits": "1",
+    "accuracy": "95",
+    "mod": "-",
+    "description": "Deals medium Wind damage to all foes."
+  },
+  "Garudyne": {
+    "elem": "win",
+    "col": [
+      "Wi"
+    ],
+    "rank": 6,
+    "upgrade": "Magarudyne",
+    "limit": 20,
+    "cost": "12 SP",
+    "target": "1 foe",
+    "power": "220",
+    "hits": "1",
+    "accuracy": "99",
+    "mod": "-",
+    "description": "Deals heavy Wind damage to 1 foe."
+  },
+  "Magarudyne": {
+    "elem": "win",
+    "col": [
+      "Wi"
+    ],
+    "rank": 7,
+    "upgrade": "Panta Rhei",
+    "limit": 60,
+    "cost": "24 SP",
+    "target": "All foes",
+    "power": "220",
+    "hits": "1",
+    "accuracy": "95",
+    "mod": "-",
+    "description": "Deals heavy Wind damage to all foes."
+  },
+  "Panta Rhei": {
+    "elem": "win",
+    "col": [
+      "Wi"
+    ],
+    "rank": 8,
+    "upgrade": null,
+    "limit": null,
+    "cost": "40 SP",
+    "target": "1 foe",
+    "power": "600",
+    "hits": "1",
+    "accuracy": "97",
+    "mod": "-",
+    "description": "Deals severe Wind damage to 1 foe."
+  },
+  "Cyclone Arrow": {
+    "elem": "win",
+    "col": [
+      "Wi"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "cost": "Therugy",
+    "target": "1 foe",
+    "power": "220",
+    "hits": "1",
+    "accuracy": "-",
+    "mod": "-",
+    "description": "Deals severe Wind damage to 1 foe, ignoring resistances."
+  },
+  "Vacuum Wave": {
+    "elem": "win",
+    "col": [
+      "Wi"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "cost": "44 SP",
+    "target": "All foes",
+    "power": "500",
+    "hits": "1",
+    "accuracy": "95",
+    "mod": "-",
+    "description": "Deals severe Wind damage to all foes."
+  },
+  "Kouha": {
+    "elem": "lig",
+    "col": [
+      "Li"
+    ],
+    "rank": 2,
+    "upgrade": "Makouha",
+    "limit": null,
+    "cost": "4 SP",
+    "target": "1 foe",
+    "power": "60",
+    "hits": "1",
+    "accuracy": "99",
+    "mod": "-",
+    "description": "Deals weak Light damage to 1 foe."
+  },
+  "Hama": {
+    "elem": "lig",
+    "col": [
+      "Li"
+    ],
+    "rank": 3,
+    "upgrade": "Mahama",
+    "limit": null,
+    "cost": "6 SP",
+    "target": "1 foe",
+    "power": "-",
+    "hits": "1",
+    "accuracy": "-",
+    "mod": "30% instakill",
+    "description": "Low chance of Light instakill to 1 foe."
+  },
+  "Makouha": {
+    "elem": "lig",
+    "col": [
+      "Li"
+    ],
+    "rank": 3,
+    "upgrade": "Kouga",
+    "limit": null,
+    "cost": "10 SP",
+    "target": "All foes",
+    "power": "60",
+    "hits": "1",
+    "accuracy": "95",
+    "mod": "-",
+    "description": "Deals weak Light damage to all foes."
+  },
+  "Kouga": {
+    "elem": "lig",
+    "col": [
+      "Li"
+    ],
+    "rank": 4,
+    "upgrade": "Makouga",
+    "limit": null,
+    "cost": "8 SP",
+    "target": "1 foe",
+    "power": "140",
+    "hits": "1",
+    "accuracy": "99",
+    "mod": "-",
+    "description": "Deals medium Light damage to 1 foe."
+  },
+  "Mahama": {
+    "elem": "lig",
+    "col": [
+      "Li"
+    ],
+    "rank": 4,
+    "upgrade": "Hamaon",
+    "limit": null,
+    "cost": "12 SP",
+    "target": "All foes",
+    "power": "-",
+    "hits": "1",
+    "accuracy": "-",
+    "mod": "30% instakill",
+    "description": "Low chance of Light instakill to all foes."
+  },
+  "Makouga": {
+    "elem": "lig",
+    "col": [
+      "Li"
+    ],
+    "rank": 5,
+    "upgrade": "Kougaon",
+    "limit": 20,
+    "cost": "16 SP",
+    "target": "All foes",
+    "power": "140",
+    "hits": "1",
+    "accuracy": "95",
+    "mod": "-",
+    "description": "Deals medium Light damage to all foes."
+  },
+  "Hamaon": {
+    "elem": "lig",
+    "col": [
+      "Li"
+    ],
+    "rank": 6,
+    "upgrade": "Mahamaon",
+    "limit": 20,
+    "cost": "14 SP",
+    "target": "1 foe",
+    "power": "-",
+    "hits": "1",
+    "accuracy": "-",
+    "mod": "50% instakill",
+    "description": "Medium chance of Light instakill to 1 foe."
+  },
+  "Kougaon": {
+    "elem": "lig",
+    "col": [
+      "Li"
+    ],
+    "rank": 6,
+    "upgrade": "Makougaon",
+    "limit": 20,
+    "cost": "15 SP",
+    "target": "1 foe",
+    "power": "350",
+    "hits": "1",
+    "accuracy": "99",
+    "mod": "-",
+    "description": "Deals heavy Light damage to 1 foe."
+  },
+  "Mahamaon": {
+    "elem": "lig",
+    "col": [
+      "Li"
+    ],
+    "rank": 7,
+    "upgrade": "Divine Judgment",
+    "limit": 60,
+    "cost": "26 SP",
+    "target": "All foes",
+    "power": "-",
+    "hits": "1",
+    "accuracy": "-",
+    "mod": "50% instakill",
+    "description": "Medium chance of Light instakill to all foes."
+  },
+  "Makougaon": {
+    "elem": "lig",
+    "col": [
+      "Li"
+    ],
+    "rank": 7,
+    "upgrade": "Divine Judgment",
+    "limit": 60,
+    "cost": "25 SP",
+    "target": "All foes",
+    "power": "350",
+    "hits": "1",
+    "accuracy": "95",
+    "mod": "-",
+    "description": "Deals heavy Light damage to all foes."
+  },
+  "Divine Judgment": {
+    "elem": "lig",
+    "col": [
+      "Li"
+    ],
+    "rank": 8,
+    "upgrade": null,
+    "limit": null,
+    "cost": "38 SP",
+    "target": "1 foe",
+    "power": "50",
+    "hits": "1",
+    "accuracy": "-",
+    "mod": "-",
+    "description": "Light attack that reduces HP of 1 foe by 50%."
+  },
+  "Divine Retribution": {
+    "elem": "lig",
+    "col": [
+      "Li"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "cost": "Therugy",
+    "target": "1 foe",
+    "power": "230",
+    "hits": "1",
+    "accuracy": "-",
+    "mod": "-",
+    "description": "Deals severe Light damage to 1 foe, ignoring resistances."
+  },
+  "Samsara": {
+    "elem": "lig",
+    "col": [
+      "Li"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "cost": "40 SP",
+    "target": "All foes",
+    "power": "-",
+    "hits": "1",
+    "accuracy": "-",
+    "mod": "70% instakill",
+    "description": "High chance of Light instakill to all foes."
+  },
+  "Shining Arrows": {
+    "elem": "lig",
+    "col": [
+      "Li"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "cost": "24 SP",
+    "target": "All foes",
+    "power": "15",
+    "hits": "4-8",
+    "accuracy": "95",
+    "mod": "-",
+    "description": "Deals weak Light damage to all foes (4-8 hits)."
+  },
+  "Eiha": {
+    "elem": "dar",
+    "col": [
+      "Da"
+    ],
+    "rank": 2,
+    "upgrade": "Maeiha",
+    "limit": null,
+    "cost": "4 SP",
+    "target": "1 foe",
+    "power": "60",
+    "hits": "1",
+    "accuracy": "99",
+    "mod": "-",
+    "description": "Deals weak Dark damage to 1 foe."
+  },
+  "Maeiha": {
+    "elem": "dar",
+    "col": [
+      "Da"
+    ],
+    "rank": 3,
+    "upgrade": "Eiga",
+    "limit": null,
+    "cost": "10 SP",
+    "target": "All foes",
+    "power": "60",
+    "hits": "1",
+    "accuracy": "95",
+    "mod": "-",
+    "description": "Deals weak Dark damage to all foes."
+  },
+  "Mudo": {
+    "elem": "dar",
+    "col": [
+      "Da"
+    ],
+    "rank": 3,
+    "upgrade": "Mamudo",
+    "limit": null,
+    "cost": "6 SP",
+    "target": "1 foe",
+    "power": "-",
+    "hits": "1",
+    "accuracy": "-",
+    "mod": "30% instakill",
+    "description": "Low chance of Dark instakill to 1 foe."
+  },
+  "Eiga": {
+    "elem": "dar",
+    "col": [
+      "Da"
+    ],
+    "rank": 4,
+    "upgrade": "Maeiga",
+    "limit": null,
+    "cost": "8 SP",
+    "target": "1 foe",
+    "power": "140",
+    "hits": "1",
+    "accuracy": "99",
+    "mod": "-",
+    "description": "Deals medium Dark damage to 1 foe."
+  },
+  "Mamudo": {
+    "elem": "dar",
+    "col": [
+      "Da"
+    ],
+    "rank": 4,
+    "upgrade": "Mudoon",
+    "limit": null,
+    "cost": "12 SP",
+    "target": "All foes",
+    "power": "-",
+    "hits": "1",
+    "accuracy": "-",
+    "mod": "30% instakill",
+    "description": "Low chance of Dark instakill to all foes."
+  },
+  "Maeiga": {
+    "elem": "dar",
+    "col": [
+      "Da"
+    ],
+    "rank": 5,
+    "upgrade": "Eigaon",
+    "limit": 20,
+    "cost": "16 SP",
+    "target": "All foes",
+    "power": "140",
+    "hits": "1",
+    "accuracy": "95",
+    "mod": "-",
+    "description": "Deals medium Dark damage to all foes."
+  },
+  "Eigaon": {
+    "elem": "dar",
+    "col": [
+      "Da"
+    ],
+    "rank": 6,
+    "upgrade": "Maeigaon",
+    "limit": 20,
+    "cost": "15 SP",
+    "target": "1 foe",
+    "power": "350",
+    "hits": "1",
+    "accuracy": "99",
+    "mod": "-",
+    "description": "Deals heavy Dark damage to 1 foe."
+  },
+  "Mudoon": {
+    "elem": "dar",
+    "col": [
+      "Da"
+    ],
+    "rank": 6,
+    "upgrade": "Mamudoon",
+    "limit": 20,
+    "cost": "14 SP",
+    "target": "1 foe",
+    "power": "-",
+    "hits": "1",
+    "accuracy": "-",
+    "mod": "50% instakill",
+    "description": "Medium chance of Dark instakill to 1 foe."
+  },
+  "Maeigaon": {
+    "elem": "dar",
+    "col": [
+      "Da"
+    ],
+    "rank": 7,
+    "upgrade": "Demonic Decree",
+    "limit": 60,
+    "cost": "25 SP",
+    "target": "All foes",
+    "power": "350",
+    "hits": "1",
+    "accuracy": "95",
+    "mod": "-",
+    "description": "Deals heavy Dark damage to all foes."
+  },
+  "Mamudoon": {
+    "elem": "dar",
+    "col": [
+      "Da"
+    ],
+    "rank": 7,
+    "upgrade": "Demonic Decree",
+    "limit": 60,
+    "cost": "26 SP",
+    "target": "All foes",
+    "power": "-",
+    "hits": "1",
+    "accuracy": "-",
+    "mod": "50% instakill",
+    "description": "Medium chance of Dark instakill to all foes."
+  },
+  "Demonic Decree": {
+    "elem": "dar",
+    "col": [
+      "Da"
+    ],
+    "rank": 8,
+    "upgrade": null,
+    "limit": null,
+    "cost": "38 SP",
+    "target": "1 foe",
+    "power": "50",
+    "hits": "1",
+    "accuracy": "-",
+    "mod": "-",
+    "description": "Dark attack that reduces HP of 1 foe by 50%."
+  },
+  "Die For Me!": {
+    "elem": "dar",
+    "col": [
+      "Da"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "cost": "40 SP",
+    "target": "All foes",
+    "power": "-",
+    "hits": "1",
+    "accuracy": "-",
+    "mod": "70% instakill",
+    "description": "High chance of Dark instakill to all foes."
+  },
+  "Hound of Hades": {
+    "elem": "dar",
+    "col": [
+      "Da"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "cost": "Therugy",
+    "target": "1 foe",
+    "power": "220",
+    "hits": "1",
+    "accuracy": "-",
+    "mod": "-",
+    "description": "Deals severe Dark damage to 1 foe, ignoring resistances."
+  },
+  "Magatsu Mandala": {
+    "elem": "dar",
+    "col": [
+      "Da"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "cost": "38 SP",
+    "target": "All foes",
+    "power": "300",
+    "hits": "1",
+    "accuracy": "95",
+    "mod": "50% Fear, Confuse",
+    "description": "Heavy Dark damage with medium chance of Fear or Confuse to all foes."
+  },
+  "Foul Breath": {
+    "elem": "alm",
+    "col": [
+      "Al"
+    ],
+    "rank": 2,
+    "upgrade": "Stagnant Air",
+    "limit": null,
+    "cost": "8 SP",
+    "target": "1 foe",
+    "power": "-",
+    "hits": "1",
+    "accuracy": "-",
+    "mod": "-",
+    "description": "Increase chance of inflicting ailments to 1 foe by 50%."
+  },
+  "Life Drain": {
+    "elem": "alm",
+    "col": [
+      "Al"
+    ],
+    "rank": 2,
+    "upgrade": null,
+    "limit": null,
+    "cost": "3 SP",
+    "target": "1 foe",
+    "power": "-",
+    "hits": "1",
+    "accuracy": "-",
+    "mod": "-",
+    "description": "Drain 35 HP from 1 foe, restoring the user's HP."
+  },
+  "Spirit Drain": {
+    "elem": "alm",
+    "col": [
+      "Al"
+    ],
+    "rank": 3,
+    "upgrade": null,
+    "limit": null,
+    "cost": "3 SP",
+    "target": "1 foe",
+    "power": "-",
+    "hits": "1",
+    "accuracy": "-",
+    "mod": "-",
+    "description": "Drain 20 SP from 1 foe, restoring the user's SP."
+  },
+  "Stagnant Air": {
+    "elem": "alm",
+    "col": [
+      "Al"
+    ],
+    "rank": 4,
+    "upgrade": null,
+    "limit": null,
+    "cost": "12 SP",
+    "target": "Universal",
+    "power": "-",
+    "hits": "1",
+    "accuracy": "-",
+    "mod": "-",
+    "description": "Increase chance of inflicting ailments to all combatants by 50%."
+  },
+  "Megido": {
+    "elem": "alm",
+    "col": [
+      "Al"
+    ],
+    "rank": 5,
+    "upgrade": "Megidola",
+    "limit": 30,
+    "cost": "20 SP",
+    "target": "All foes",
+    "power": "170",
+    "hits": "1",
+    "accuracy": "95",
+    "mod": "-",
+    "description": "Deals medium Almighty damage to all foes."
+  },
+  "Virus Breath": {
+    "elem": "alm",
+    "col": [
+      "Al"
+    ],
+    "rank": 5,
+    "upgrade": null,
+    "limit": null,
+    "cost": "25 SP",
+    "target": "All foes",
+    "power": "200",
+    "hits": "1",
+    "accuracy": "95",
+    "mod": "40% Poison",
+    "description": "Medium Almighty damage with medium chance of Poison to all foes."
+  },
+  "Ghastly Wail": {
+    "elem": "alm",
+    "col": [
+      "Al"
+    ],
+    "rank": 7,
+    "upgrade": null,
+    "limit": null,
+    "cost": "28 SP",
+    "target": "All foes",
+    "power": "-",
+    "hits": "1",
+    "accuracy": "-",
+    "mod": "-",
+    "description": "Instakill all foes afflicted with Fear."
+  },
+  "Megidola": {
+    "elem": "alm",
+    "col": [
+      "Al"
+    ],
+    "rank": 7,
+    "upgrade": "Megidolaon",
+    "limit": 50,
+    "cost": "32 SP",
+    "target": "All foes",
+    "power": "380",
+    "hits": "1",
+    "accuracy": "95",
+    "mod": "-",
+    "description": "Deals heavy Almighty damage to all foes."
+  },
+  "Megidolaon": {
+    "elem": "alm",
+    "col": [
+      "Al"
+    ],
+    "rank": 8,
+    "upgrade": null,
+    "limit": null,
+    "cost": "50 SP",
+    "target": "All foes",
+    "power": "690",
+    "hits": "1",
+    "accuracy": "95",
+    "mod": "-",
+    "description": "Deals severe Almighty damage to all foes."
+  },
+  "Morning Star": {
+    "elem": "alm",
+    "col": [
+      "Al"
+    ],
+    "rank": 9,
+    "upgrade": null,
+    "limit": null,
+    "cost": "64 SP",
+    "target": "All foes",
+    "power": "850",
+    "hits": "1",
+    "accuracy": "95",
+    "mod": "-",
+    "description": "Deals massive Almighty damage to all foes."
+  },
+  "Armageddon": {
+    "elem": "alm",
+    "col": [
+      "Al"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "cost": "Therugy",
+    "target": "All foes",
+    "power": "9999",
+    "hits": "1",
+    "accuracy": "-",
+    "mod": "-",
+    "description": "Ultimate Almighty damage to all foes, but reduces user's HP and SP to 1."
+  },
+  "Black Viper": {
+    "elem": "alm",
+    "col": [
+      "Al"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "cost": "70 SP",
+    "target": "1 foe",
+    "power": "1000",
+    "hits": "1",
+    "accuracy": "97",
+    "mod": "-",
+    "description": "Deals massive Almighty damage to 1 foe."
+  },
+  "Blade of Execution": {
+    "elem": "alm",
+    "col": [
+      "Al"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "cost": "Therugy",
+    "target": "1 foe",
+    "power": "350",
+    "hits": "1",
+    "accuracy": "-",
+    "mod": "-",
+    "description": "Massive Almighty damage to 1 foe and decreases all of their stats."
+  },
+  "Cosmic Flare": {
+    "elem": "alm",
+    "col": [
+      "Al"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "cost": "40 SP",
+    "target": "All foes",
+    "power": "550",
+    "hits": "1",
+    "accuracy": "95",
+    "mod": "-",
+    "description": "Deals severe Almighty damage to all foes."
+  },
+  "Jack Brothers": {
+    "elem": "alm",
+    "col": [
+      "Al"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "cost": "Therugy",
+    "target": "All foes",
+    "power": "80",
+    "hits": "1",
+    "accuracy": "-",
+    "mod": "80% Down",
+    "description": "Deals medium Almighty damage to all foes. High chance of inflicting Down."
+  },
+  "Rebellion Blade": {
+    "elem": "alm",
+    "col": [
+      "Al"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "cost": "80 SP",
+    "target": "1 foe",
+    "power": "700",
+    "hits": "1",
+    "accuracy": "90",
+    "mod": "-",
+    "description": "Deals massive Almighty damage to 1 foe. More damage to downed foe."
+  },
+  "Sinful Shell": {
+    "elem": "alm",
+    "col": [
+      "Al"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "cost": "66 SP",
+    "target": "All foes",
+    "power": "700",
+    "hits": "1",
+    "accuracy": "95",
+    "mod": "50% Dark instakill",
+    "description": "Massive Almighty damage and medium chance of Dark instakill to all foes."
+  },
+  "Trickster": {
+    "elem": "alm",
+    "col": [
+      "Al"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "cost": "Therugy",
+    "target": "All foes",
+    "power": "300",
+    "hits": "1",
+    "accuracy": "-",
+    "mod": "80% random ailment",
+    "description": "Massive Almighty damage to all foes. High chance of inflicting an ailment."
+  },
+  "Bewilder": {
+    "elem": "ail",
+    "col": [
+      "Di"
+    ],
+    "rank": 1,
+    "upgrade": "Eerie Sound",
+    "limit": null,
+    "cost": "5 SP",
+    "target": "1 foe",
+    "description": "High chance of Distress to 1 foe."
+  },
+  "Evil Touch": {
+    "elem": "ail",
+    "col": [
+      "Fe"
+    ],
+    "rank": 1,
+    "upgrade": "Evil Smile",
+    "limit": null,
+    "cost": "5 SP",
+    "target": "1 foe",
+    "description": "High chance of Fear to 1 foe."
+  },
+  "Marin Karin": {
+    "elem": "ail",
+    "col": [
+      "Ch"
+    ],
+    "rank": 1,
+    "upgrade": "Sexy Dance",
+    "limit": null,
+    "cost": "5 SP",
+    "target": "1 foe",
+    "description": "High chance of Charm to 1 foe."
+  },
+  "Poisma": {
+    "elem": "ail",
+    "col": [
+      "Po"
+    ],
+    "rank": 1,
+    "upgrade": "Poison Mist",
+    "limit": null,
+    "cost": "5 SP",
+    "target": "1 foe",
+    "description": "High chance of Poison to 1 foe."
+  },
+  "Provoke": {
+    "elem": "ail",
+    "col": [
+      "Ra"
+    ],
+    "rank": 1,
+    "upgrade": "Infuriate",
+    "limit": null,
+    "cost": "5 SP",
+    "target": "1 foe",
+    "description": "High chance of Rage to 1 foe."
+  },
+  "Pulinpa": {
+    "elem": "ail",
+    "col": [
+      "Co"
+    ],
+    "rank": 1,
+    "upgrade": "Tentarafoo",
+    "limit": null,
+    "cost": "5 SP",
+    "target": "1 foe",
+    "description": "High chance of Confuse to 1 foe."
+  },
+  "Eerie Sound": {
+    "elem": "ail",
+    "col": [
+      "Di"
+    ],
+    "rank": 3,
+    "upgrade": null,
+    "limit": null,
+    "cost": "10 SP",
+    "target": "All foes",
+    "description": "Medium chance of Distress to all foes."
+  },
+  "Evil Smile": {
+    "elem": "ail",
+    "col": [
+      "Fe"
+    ],
+    "rank": 3,
+    "upgrade": null,
+    "limit": null,
+    "cost": "10 SP",
+    "target": "All foes",
+    "description": "Medium chance of Fear to all foes."
+  },
+  "Infuriate": {
+    "elem": "ail",
+    "col": [
+      "Ra"
+    ],
+    "rank": 3,
+    "upgrade": null,
+    "limit": null,
+    "cost": "10 SP",
+    "target": "All foes",
+    "description": "Medium chance of Rage to all foes."
+  },
+  "Poison Mist": {
+    "elem": "ail",
+    "col": [
+      "Po"
+    ],
+    "rank": 3,
+    "upgrade": null,
+    "limit": null,
+    "cost": "10 SP",
+    "target": "All foes",
+    "description": "Medium chance of Poison to all foes."
+  },
+  "Sexy Dance": {
+    "elem": "ail",
+    "col": [
+      "Ch"
+    ],
+    "rank": 3,
+    "upgrade": null,
+    "limit": null,
+    "cost": "10 SP",
+    "target": "All foes",
+    "description": "Medium chance of Charm to all foes."
+  },
+  "Tentarafoo": {
+    "elem": "ail",
+    "col": [
+      "Co"
+    ],
+    "rank": 3,
+    "upgrade": null,
+    "limit": null,
+    "cost": "10 SP",
+    "target": "All foes",
+    "description": "Medium chance of Confuse to all foes."
+  },
+  "Baisudi": {
+    "elem": "rec",
+    "col": [
+      "Re"
+    ],
+    "rank": 2,
+    "upgrade": "Mabaisudi",
+    "limit": null,
+    "cost": "4 SP",
+    "target": "1 ally",
+    "description": "Cures Freeze/Shock/Poison/Down/Dizzy for 1 ally."
+  },
+  "Dia": {
+    "elem": "rec",
+    "col": [
+      "Re"
+    ],
+    "rank": 2,
+    "upgrade": "Media",
+    "limit": null,
+    "cost": "3 SP",
+    "target": "1 ally",
+    "description": "Slightly restores 1 ally's HP."
+  },
+  "Patra": {
+    "elem": "rec",
+    "col": [
+      "Re"
+    ],
+    "rank": 2,
+    "upgrade": "Me Patra",
+    "limit": null,
+    "cost": "4 SP",
+    "target": "1 ally",
+    "description": "Cures Distress/Confuse/Charm/Rage/Fear for 1 ally."
+  },
+  "Media": {
+    "elem": "rec",
+    "col": [
+      "Re"
+    ],
+    "rank": 3,
+    "upgrade": "Diarama",
+    "limit": null,
+    "cost": "7 SP",
+    "target": "All allies",
+    "description": "Slightly restores party's HP."
+  },
+  "Recarm": {
+    "elem": "rec",
+    "col": [
+      "Re"
+    ],
+    "rank": 3,
+    "upgrade": "Samarecarm",
+    "limit": 30,
+    "cost": "12 SP",
+    "target": "1 ally",
+    "description": "Revives 1 fallen ally with 50% HP."
+  },
+  "Diarama": {
+    "elem": "rec",
+    "col": [
+      "Re"
+    ],
+    "rank": 4,
+    "upgrade": "Mediarama",
+    "limit": null,
+    "cost": "8 SP",
+    "target": "1 ally",
+    "description": "Moderately restores 1 ally's HP."
+  },
+  "Mabaisudi": {
+    "elem": "rec",
+    "col": [
+      "Re"
+    ],
+    "rank": 4,
+    "upgrade": "Amrita Drop",
+    "limit": 20,
+    "cost": "10 SP",
+    "target": "All allies",
+    "description": "Cures Freeze/Shock/Poison/Down/Dizzy for all allies."
+  },
+  "Me Patra": {
+    "elem": "rec",
+    "col": [
+      "Re"
+    ],
+    "rank": 4,
+    "upgrade": "Amrita Drop",
+    "limit": 20,
+    "cost": "10 SP",
+    "target": "All allies",
+    "description": "Cures Distress/Confuse/Charm/Rage/Fear for all allies."
+  },
+  "Amrita Drop": {
+    "elem": "rec",
+    "col": [
+      "Re"
+    ],
+    "rank": 5,
+    "upgrade": "Amrita Shower",
+    "limit": 40,
+    "cost": "14 SP",
+    "target": "1 ally",
+    "description": "Cures all ailments besides KO for 1 ally."
+  },
+  "Mediarama": {
+    "elem": "rec",
+    "col": [
+      "Re"
+    ],
+    "rank": 5,
+    "upgrade": "Diarahan",
+    "limit": null,
+    "cost": "16 SP",
+    "target": "All allies",
+    "description": "Moderately restores party's HP."
+  },
+  "Recarmdra": {
+    "elem": "rec",
+    "col": [
+      "Re"
+    ],
+    "rank": 5,
+    "upgrade": null,
+    "limit": null,
+    "cost": "5 SP",
+    "target": "All allies",
+    "description": "Fully restores party's HP. User's HP is reduced to 1."
+  },
+  "Amrita Shower": {
+    "elem": "rec",
+    "col": [
+      "Re"
+    ],
+    "rank": 6,
+    "upgrade": null,
+    "limit": null,
+    "cost": "25 SP",
+    "target": "All allies",
+    "description": "Cures all ailments besides KO for all allies."
+  },
+  "Diarahan": {
+    "elem": "rec",
+    "col": [
+      "Re"
+    ],
+    "rank": 6,
+    "upgrade": "Mediarahan",
+    "limit": 50,
+    "cost": "20 SP",
+    "target": "1 ally",
+    "description": "Fully restores 1 ally's HP."
+  },
+  "Samarecarm": {
+    "elem": "rec",
+    "col": [
+      "Re"
+    ],
+    "rank": 6,
+    "upgrade": null,
+    "limit": null,
+    "cost": "35 SP",
+    "target": "1 ally",
+    "description": "Revives 1 fallen ally with full HP."
+  },
+  "Mediarahan": {
+    "elem": "rec",
+    "col": [
+      "Re"
+    ],
+    "rank": 7,
+    "upgrade": "Salvation",
+    "limit": 65,
+    "cost": "44 SP",
+    "target": "All allies",
+    "description": "Fully restores party's HP."
+  },
+  "Salvation": {
+    "elem": "rec",
+    "col": [
+      "Re"
+    ],
+    "rank": 8,
+    "upgrade": null,
+    "limit": null,
+    "cost": "60 SP",
+    "target": "All allies",
+    "description": "Fully restores party's HP and cures all ailments besides KO."
+  },
+  "Cadenza": {
+    "elem": "rec",
+    "col": [
+      "Re"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "cost": "Therugy",
+    "target": "All allies",
+    "description": "Restores 50% HP and increases Accuracy/Evasion for all allies."
+  },
+  "Divine Intervention": {
+    "elem": "rec",
+    "col": [
+      "Re"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "cost": "Therugy",
+    "target": "All allies",
+    "description": "Revives party, fully restores allies' HP, and will reflect 1 attack."
+  },
+  "Rakukaja": {
+    "elem": "sup",
+    "col": [
+      "Su"
+    ],
+    "rank": 1,
+    "upgrade": "Marakukaja",
+    "limit": 20,
+    "cost": "8 SP",
+    "target": "1 ally",
+    "description": "Increases 1 ally's Defense for 3 turns."
+  },
+  "Rakunda": {
+    "elem": "sup",
+    "col": [
+      "Su"
+    ],
+    "rank": 1,
+    "upgrade": "Marakunda",
+    "limit": 20,
+    "cost": "8 SP",
+    "target": "1 foe",
+    "description": "Decreases 1 foe's Defense for 3 turns."
+  },
+  "Sukukaja": {
+    "elem": "sup",
+    "col": [
+      "Su"
+    ],
+    "rank": 1,
+    "upgrade": "Masukukaja",
+    "limit": 20,
+    "cost": "8 SP",
+    "target": "1 ally",
+    "description": "Increases 1 ally's Accuracy/Evasion for 3 turns."
+  },
+  "Sukunda": {
+    "elem": "sup",
+    "col": [
+      "Su"
+    ],
+    "rank": 1,
+    "upgrade": "Masukunda",
+    "limit": 20,
+    "cost": "8 SP",
+    "target": "1 foe",
+    "description": "Decreases 1 foe's Accuracy/Evasion for 3 turns."
+  },
+  "Tarukaja": {
+    "elem": "sup",
+    "col": [
+      "Su"
+    ],
+    "rank": 1,
+    "upgrade": "Matarukaja",
+    "limit": 20,
+    "cost": "8 SP",
+    "target": "1 ally",
+    "description": "Increases 1 ally's Attack for 3 turns."
+  },
+  "Tarunda": {
+    "elem": "sup",
+    "col": [
+      "Su"
+    ],
+    "rank": 1,
+    "upgrade": "Matarunda",
+    "limit": 20,
+    "cost": "8 SP",
+    "target": "1 foe",
+    "description": "Decreases 1 foe's Attack for 3 turns."
+  },
+  "Rebellion": {
+    "elem": "sup",
+    "col": [
+      "Su"
+    ],
+    "rank": 2,
+    "upgrade": "Revolution",
+    "limit": null,
+    "cost": "7 SP",
+    "target": "1 ally",
+    "description": "Increases 1 ally's critical rate for 3 turns."
+  },
+  "Dekaja": {
+    "elem": "sup",
+    "col": [
+      "Su"
+    ],
+    "rank": 3,
+    "upgrade": null,
+    "limit": null,
+    "cost": "10 SP",
+    "target": "All foes",
+    "description": "Nullify stat buffs for all foes."
+  },
+  "Dekunda": {
+    "elem": "sup",
+    "col": [
+      "Su"
+    ],
+    "rank": 3,
+    "upgrade": null,
+    "limit": null,
+    "cost": "10 SP",
+    "target": "All allies",
+    "description": "Nullify stat debuffs for all allies."
+  },
+  "Elec Break": {
+    "elem": "sup",
+    "col": [
+      "Su"
+    ],
+    "rank": 3,
+    "upgrade": null,
+    "limit": null,
+    "cost": "12 SP",
+    "target": "All foes",
+    "description": "Negate Electric resistance of all foes for 3 turns."
+  },
+  "Fire Break": {
+    "elem": "sup",
+    "col": [
+      "Su"
+    ],
+    "rank": 3,
+    "upgrade": null,
+    "limit": null,
+    "cost": "12 SP",
+    "target": "All foes",
+    "description": "Negate Fire resistance of all foes for 3 turns."
+  },
+  "Ice Break": {
+    "elem": "sup",
+    "col": [
+      "Su"
+    ],
+    "rank": 3,
+    "upgrade": null,
+    "limit": null,
+    "cost": "12 SP",
+    "target": "All foes",
+    "description": "Negate Ice resistance of all foes for 3 turns."
+  },
+  "Wind Break": {
+    "elem": "sup",
+    "col": [
+      "Su"
+    ],
+    "rank": 3,
+    "upgrade": null,
+    "limit": null,
+    "cost": "12 SP",
+    "target": "All foes",
+    "description": "Negate Wind resistance of all foes for 3 turns."
+  },
+  "Revolution": {
+    "elem": "sup",
+    "col": [
+      "Su"
+    ],
+    "rank": 4,
+    "upgrade": null,
+    "limit": null,
+    "cost": "14 SP",
+    "target": "All allies",
+    "description": "Greatly increases all allies and foes' critical rate for 3 turns."
+  },
+  "Makarakarn": {
+    "elem": "sup",
+    "col": [
+      "Su"
+    ],
+    "rank": 5,
+    "upgrade": null,
+    "limit": null,
+    "cost": "24 SP",
+    "target": "1 ally",
+    "description": "Erect a barrier for 1 ally that repels 1 (non-Almighty) magic attack."
+  },
+  "Marakukaja": {
+    "elem": "sup",
+    "col": [
+      "Su"
+    ],
+    "rank": 5,
+    "upgrade": "Heat Riser",
+    "limit": 65,
+    "cost": "24 SP",
+    "target": "All allies",
+    "description": "Increases party's Defense for 3 turns."
+  },
+  "Marakunda": {
+    "elem": "sup",
+    "col": [
+      "Su"
+    ],
+    "rank": 5,
+    "upgrade": "Debilitate",
+    "limit": 65,
+    "cost": "24 SP",
+    "target": "All foes",
+    "description": "Decreases all foes' Defense for 3 turns."
+  },
+  "Masukukaja": {
+    "elem": "sup",
+    "col": [
+      "Su"
+    ],
+    "rank": 5,
+    "upgrade": "Heat Riser",
+    "limit": 65,
+    "cost": "24 SP",
+    "target": "All allies",
+    "description": "Increases party's Accuracy/Evasion for 3 turns."
+  },
+  "Masukunda": {
+    "elem": "sup",
+    "col": [
+      "Su"
+    ],
+    "rank": 5,
+    "upgrade": "Debilitate",
+    "limit": 65,
+    "cost": "24 SP",
+    "target": "All foes",
+    "description": "Decreases all foes' Accuracy/Evasion for 3 turns."
+  },
+  "Matarukaja": {
+    "elem": "sup",
+    "col": [
+      "Su"
+    ],
+    "rank": 5,
+    "upgrade": "Heat Riser",
+    "limit": 65,
+    "cost": "24 SP",
+    "target": "All allies",
+    "description": "Increases party's Attack for 3 turns."
+  },
+  "Matarunda": {
+    "elem": "sup",
+    "col": [
+      "Su"
+    ],
+    "rank": 5,
+    "upgrade": "Debilitate",
+    "limit": 65,
+    "cost": "24 SP",
+    "target": "All foes",
+    "description": "Decreases all foes' Attack for 3 turns."
+  },
+  "Tetrakarn": {
+    "elem": "sup",
+    "col": [
+      "Su"
+    ],
+    "rank": 5,
+    "upgrade": null,
+    "limit": null,
+    "cost": "24 SP",
+    "target": "1 ally",
+    "description": "Erect a barrier for 1 ally that repels 1 physical attack."
+  },
+  "Bloody Charge": {
+    "elem": "sup",
+    "col": [
+      "Su"
+    ],
+    "rank": 6,
+    "upgrade": null,
+    "limit": null,
+    "cost": "40% HP",
+    "target": "Self",
+    "description": "Consumes HP to increase critical rate and next physical attack damage."
+  },
+  "Charge": {
+    "elem": "sup",
+    "col": [
+      "Su"
+    ],
+    "rank": 6,
+    "upgrade": null,
+    "limit": null,
+    "cost": "30 SP",
+    "target": "Self",
+    "description": "Next physical attack will deal more than double the damage (230%)."
+  },
+  "Concentrate": {
+    "elem": "sup",
+    "col": [
+      "Su"
+    ],
+    "rank": 6,
+    "upgrade": null,
+    "limit": null,
+    "cost": "30 SP",
+    "target": "Self",
+    "description": "Next magic attack will deal more than double the damage (230%)."
+  },
+  "Debilitate": {
+    "elem": "sup",
+    "col": [
+      "Su"
+    ],
+    "rank": 8,
+    "upgrade": null,
+    "limit": null,
+    "cost": "36 SP",
+    "target": "1 foe",
+    "description": "Decreases 1 foe's Attack, Defense, and Accuracy/Evasion for 3 turns."
+  },
+  "Heat Riser": {
+    "elem": "sup",
+    "col": [
+      "Su"
+    ],
+    "rank": 8,
+    "upgrade": null,
+    "limit": null,
+    "cost": "36 SP",
+    "target": "1 ally",
+    "description": "Increases 1 ally's Attack, Defense, and Accuracy/Evasion for 3 turns."
+  },
+  "Best Friends": {
+    "elem": "sup",
+    "col": [
+      "Su"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "cost": "Therugy",
+    "target": "1 ally",
+    "description": "Next physical/magic attack will deal more than double damage for 1 ally."
+  },
+  "Oracle": {
+    "elem": "sup",
+    "col": [
+      "Su"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "cost": "Therugy",
+    "target": "All allies",
+    "description": "Grants 1 random positive effect to all allies."
+  },
+  "Power Howling": {
+    "elem": "sup",
+    "col": [
+      "Su"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "cost": "Therugy",
+    "target": "All allies",
+    "description": "Next physical attack will deal more than double the damage for all allies."
+  },
+  "Revelation": {
+    "elem": "sup",
+    "col": [
+      "Su"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "cost": "Therugy",
+    "target": "All allies",
+    "description": "Grants 1 random enhanced positive effect to all allies."
+  },
+  "Tranquility": {
+    "elem": "sup",
+    "col": [
+      "Su"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "cost": "Therugy",
+    "target": "All allies",
+    "description": "Next magic attack will deal more than double the damage for all allies."
+  },
+  "Escape Route": {
+    "elem": "spe",
+    "col": null,
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "cost": "24 SP",
+    "target": "Self",
+    "description": "Return to the entrance of Tartarus."
+  },
+  "Full Analysis": {
+    "elem": "spe",
+    "col": null,
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "cost": "35 SP",
+    "target": "1 foe",
+    "description": "Fully reveal the affinities of 1 foe."
+  },
+  "Jamming": {
+    "elem": "spe",
+    "col": null,
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "cost": "20 SP",
+    "target": "Self",
+    "description": "Prevents detection by enemies until entering battle or changing floors."
+  },
+  "Shock Noise": {
+    "elem": "spe",
+    "col": null,
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "cost": "30 SP",
+    "target": "Self",
+    "description": "Inflicts Distress on all foes on the current floor."
+  },
+  "Sylphid Aura": {
+    "elem": "spe",
+    "col": null,
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "cost": "24 SP",
+    "target": "Self",
+    "description": "Increases party's Attack, Defense, and Accuracy/Evasion in the next battle."
+  },
+  "Tartarus Search": {
+    "elem": "spe",
+    "col": null,
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "cost": "50 SP",
+    "target": "Self",
+    "description": "Fully reveals the current floor and provides a shortcut to the next floor."
+  },
+  "Raging Tiger": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 1,
+    "upgrade": null,
+    "limit": null,
+    "description": "Increases Attack while afflicted by Rage."
+  },
+  "Sharp Student": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 1,
+    "upgrade": null,
+    "limit": null,
+    "description": "Halves the chance of taking a critical hit."
+  },
+  "Charm Boost": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 2,
+    "upgrade": null,
+    "limit": null,
+    "description": "Increase chances of inflicting Charm by 50%."
+  },
+  "Confuse Boost": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 2,
+    "upgrade": null,
+    "limit": null,
+    "description": "Increase chances of inflicting Confuse by 50%."
+  },
+  "Counter": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 2,
+    "upgrade": "Counterstrike",
+    "limit": null,
+    "description": "10% chance of reflecting physical skills."
+  },
+  "Distress Boost": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 2,
+    "upgrade": null,
+    "limit": null,
+    "description": "Increase chances of inflicting Distress by 50%."
+  },
+  "Dizzy Boost": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 2,
+    "upgrade": null,
+    "limit": null,
+    "description": "Increase chances of inflicting Dizzy by 50%."
+  },
+  "Dodge Dark": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 2,
+    "upgrade": "Evade Dark",
+    "limit": null,
+    "description": "Increase Evasion against non-instakill Dark skills by 15%."
+  },
+  "Dodge Elec": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 2,
+    "upgrade": "Evade Elec",
+    "limit": null,
+    "description": "Increase Evasion against Electric skills by 15%."
+  },
+  "Dodge Fire": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 2,
+    "upgrade": "Evade Fire",
+    "limit": null,
+    "description": "Increase Evasion against Fire skills by 15%."
+  },
+  "Dodge Ice": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 2,
+    "upgrade": "Evade Ice",
+    "limit": null,
+    "description": "Increase Evasion against Ice skills by 15%."
+  },
+  "Dodge Light": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 2,
+    "upgrade": "Evade Light",
+    "limit": null,
+    "description": "Increase Evasion against non-instakill Light skills by 15%."
+  },
+  "Dodge Pierce": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 2,
+    "upgrade": "Evade Pierce",
+    "limit": null,
+    "description": "Increase Evasion against Pierce skills by 15%."
+  },
+  "Dodge Slash": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 2,
+    "upgrade": "Evade Slash",
+    "limit": null,
+    "description": "Increase Evasion against Slash skills by 15%."
+  },
+  "Dodge Strike": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 2,
+    "upgrade": "Evade Strike",
+    "limit": null,
+    "description": "Increase Evasion against Strike skills by 15%."
+  },
+  "Dodge Wind": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 2,
+    "upgrade": "Evade Wind",
+    "limit": null,
+    "description": "Increase Evasion against Wind skills by 15%."
+  },
+  "Fear Boost": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 2,
+    "upgrade": null,
+    "limit": null,
+    "description": "Increase chances of inflicting Fear by 50%."
+  },
+  "Freeze Boost": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 2,
+    "upgrade": null,
+    "limit": null,
+    "description": "Increase chances of inflicting Freeze by 50%."
+  },
+  "Growth 1": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 2,
+    "upgrade": "Growth 2",
+    "limit": null,
+    "description": "Earn 25% EXP, even when not participating in battle."
+  },
+  "Poison Boost": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 2,
+    "upgrade": null,
+    "limit": null,
+    "description": "Increase chances of inflicting Poison by 50%."
+  },
+  "Rage Boost": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 2,
+    "upgrade": null,
+    "limit": null,
+    "description": "Increase chances of inflicting Rage by 50%."
+  },
+  "Shock Boost": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 2,
+    "upgrade": null,
+    "limit": null,
+    "description": "Increase chances of inflicting Shock by 50%."
+  },
+  "Auto Rakukaja": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 3,
+    "upgrade": "Auto Maraku",
+    "limit": 30,
+    "description": "Temporarily increases user's Defense at the start of battle."
+  },
+  "Auto Rebellion": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 3,
+    "upgrade": null,
+    "limit": null,
+    "description": "Temporarily increases user's critical rate at the start of battle."
+  },
+  "Auto Sukukaja": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 3,
+    "upgrade": "Auto Masuku",
+    "limit": 30,
+    "description": "Temporarily increases user's Accuracy/Evasion at the start of battle."
+  },
+  "Auto Tarukaja": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 3,
+    "upgrade": "Auto Mataru",
+    "limit": 30,
+    "description": "Temporarily increases user's Attack at the start of battle."
+  },
+  "Crit Rate Boost": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 3,
+    "upgrade": "Crit Rate Amp",
+    "limit": 30,
+    "description": "Increases critical rate by 5%."
+  },
+  "Dark Boost": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 3,
+    "upgrade": "Dark Amp",
+    "limit": 20,
+    "description": "Automatically strengthen Dark skills by 25%."
+  },
+  "Elec Boost": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 3,
+    "upgrade": "Elec Amp",
+    "limit": 20,
+    "description": "Automatically strengthen Electric skills by 25%."
+  },
+  "Fire Boost": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 3,
+    "upgrade": "Fire Amp",
+    "limit": 20,
+    "description": "Automatically strengthen Fire skills by 25%."
+  },
+  "Ice Boost": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 3,
+    "upgrade": "Ice Amp",
+    "limit": 20,
+    "description": "Automatically strengthen Ice skills by 25%."
+  },
+  "Invigorate 1": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 3,
+    "upgrade": "Invigorate 2",
+    "limit": null,
+    "description": "Automatically recover 3 SP each turn in battle."
+  },
+  "Light Boost": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 3,
+    "upgrade": "Light Amp",
+    "limit": 20,
+    "description": "Automatically strengthen Light skills by 25%."
+  },
+  "Pierce Boost": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 3,
+    "upgrade": "Pierce Amp",
+    "limit": 20,
+    "description": "Automatically strengthen Pierce skills by 25%."
+  },
+  "Regenerate 1": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 3,
+    "upgrade": "Regenerate 2",
+    "limit": null,
+    "description": "Automatically recover 2% of max HP each turn in battle."
+  },
+  "Resist Charm": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 3,
+    "upgrade": "Null Charm",
+    "limit": null,
+    "description": "Decrease chances of being afflicted with Charm."
+  },
+  "Resist Confuse": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 3,
+    "upgrade": "Null Confuse",
+    "limit": null,
+    "description": "Decrease chances of being afflicted with Confuse."
+  },
+  "Resist Distress": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 3,
+    "upgrade": "Null Distress",
+    "limit": null,
+    "description": "Decrease chances of being afflicted with Distress."
+  },
+  "Resist Dizzy": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 3,
+    "upgrade": "Null Dizzy",
+    "limit": null,
+    "description": "Decrease chances of being afflicted with Dizzy."
+  },
+  "Resist Fear": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 3,
+    "upgrade": "Null Fear",
+    "limit": null,
+    "description": "Decrease chances of being afflicted with Fear."
+  },
+  "Resist Freeze": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 3,
+    "upgrade": "Null Freeze",
+    "limit": null,
+    "description": "Decrease chances of being afflicted with Freeze."
+  },
+  "Resist Poison": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 3,
+    "upgrade": "Null Poison",
+    "limit": null,
+    "description": "Decrease chances of being afflicted with Poison."
+  },
+  "Resist Rage": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 3,
+    "upgrade": "Null Rage",
+    "limit": null,
+    "description": "Decrease chances of being afflicted with Rage."
+  },
+  "Resist Shock": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 3,
+    "upgrade": "Null Shock",
+    "limit": null,
+    "description": "Decrease chances of being afflicted with Shock."
+  },
+  "Slash Boost": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 3,
+    "upgrade": "Slash Amp",
+    "limit": 20,
+    "description": "Automatically strengthen Slash skills by 25%."
+  },
+  "Strike Boost": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 3,
+    "upgrade": "Strike Amp",
+    "limit": 20,
+    "description": "Automatically strengthen Strike skills by 25%."
+  },
+  "Wind Boost": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 3,
+    "upgrade": "Wind Amp",
+    "limit": 20,
+    "description": "Automatically strengthen Wind skills by 25%."
+  },
+  "Anti-Electric Master": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 4,
+    "upgrade": null,
+    "limit": null,
+    "description": "Resists Electric for 3 turns at the start of battle."
+  },
+  "Anti-Fire Master": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 4,
+    "upgrade": null,
+    "limit": null,
+    "description": "Resists Fire for 3 turns at the start of battle."
+  },
+  "Anti-Ice Master": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 4,
+    "upgrade": null,
+    "limit": null,
+    "description": "Resists Ice for 3 turns at the start of battle."
+  },
+  "Anti-Wind Master": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 4,
+    "upgrade": null,
+    "limit": null,
+    "description": "Resists Wind for 3 turns at the start of battle."
+  },
+  "Counterstrike": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 4,
+    "upgrade": "High Counter",
+    "limit": null,
+    "description": "15% chance of reflecting physical skills. Does not stack."
+  },
+  "Crit Rate Amp": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 4,
+    "upgrade": null,
+    "limit": null,
+    "description": "Greatly increases critical rate 15%."
+  },
+  "Drain Ability": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 4,
+    "upgrade": null,
+    "limit": null,
+    "description": "Doubles the effect of Life Drain and Spirit Drain."
+  },
+  "Growth 2": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 4,
+    "upgrade": "Growth 3",
+    "limit": null,
+    "description": "Earn 50% EXP, even when not participating in battle."
+  },
+  "Hama Boost": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 4,
+    "upgrade": null,
+    "limit": null,
+    "description": "Increase chances of instakill with Hama skills."
+  },
+  "Mudo Boost": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 4,
+    "upgrade": null,
+    "limit": null,
+    "description": "Increase chances of instakill with Mudo skills."
+  },
+  "Multi-Target Boost": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 4,
+    "upgrade": null,
+    "limit": null,
+    "description": "Increases power of attacks that target all foes by 15%."
+  },
+  "Null Charm": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 4,
+    "upgrade": null,
+    "limit": null,
+    "description": "Protects completely from being afflicted with Charm."
+  },
+  "Null Confuse": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 4,
+    "upgrade": null,
+    "limit": null,
+    "description": "Protects completely from being afflicted with Confuse."
+  },
+  "Null Distress": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 4,
+    "upgrade": null,
+    "limit": null,
+    "description": "Protects completely from being afflicted with Distress."
+  },
+  "Null Dizzy": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 4,
+    "upgrade": null,
+    "limit": null,
+    "description": "Protects completely from being afflicted with Dizzy."
+  },
+  "Null Fear": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 4,
+    "upgrade": null,
+    "limit": null,
+    "description": "Protects completely from being afflicted with Fear."
+  },
+  "Null Freeze": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 4,
+    "upgrade": null,
+    "limit": null,
+    "description": "Protects completely from being afflicted with Freeze."
+  },
+  "Null Poison": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 4,
+    "upgrade": null,
+    "limit": null,
+    "description": "Protects completely from being afflicted with Poison."
+  },
+  "Null Rage": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 4,
+    "upgrade": null,
+    "limit": null,
+    "description": "Protects completely from being afflicted with Rage."
+  },
+  "Null Shock": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 4,
+    "upgrade": null,
+    "limit": null,
+    "description": "Protects completely from being afflicted with Shock."
+  },
+  "Shift Boost": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 4,
+    "upgrade": "Shift Amp",
+    "limit": 30,
+    "description": "Attack up by 10% until end of turn when on the receiving end of a Shift."
+  },
+  "Single-Target Boost": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 4,
+    "upgrade": null,
+    "limit": null,
+    "description": "Increases power of attacks that target 1 foe by 15%."
+  },
+  "Survive Dark": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 4,
+    "upgrade": "Endure Dark",
+    "limit": null,
+    "description": "Medium chance to survive 1 Dark instakill attack with 1 HP remaining."
+  },
+  "Survive Light": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 4,
+    "upgrade": "Endure Light",
+    "limit": null,
+    "description": "Medium chance to survive 1 Light instakill attack with 1 HP remaining."
+  },
+  "Apt Pupil": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 5,
+    "upgrade": null,
+    "limit": null,
+    "description": "Doubles the chance of dealing a critical hit."
+  },
+  "Divine Grace": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 5,
+    "upgrade": null,
+    "limit": null,
+    "description": "Greatly increases the effect of healing skills."
+  },
+  "Endure Dark": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 5,
+    "upgrade": "Survival Trick",
+    "limit": null,
+    "description": "Automatically survive 1 Dark instakill attack with 1 HP remaining."
+  },
+  "Endure Light": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 5,
+    "upgrade": "Survival Trick",
+    "limit": null,
+    "description": "Automatically survive 1 Light instakill attack with 1 HP remaining."
+  },
+  "Evade Dark": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 5,
+    "upgrade": null,
+    "limit": null,
+    "description": "Greatly increase Evasion against non-instakill Dark skills by 40%. Does not stack."
+  },
+  "Evade Elec": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 5,
+    "upgrade": null,
+    "limit": null,
+    "description": "Greatly increase Evasion against Electric skills by 40%. Does not stack."
+  },
+  "Evade Fire": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 5,
+    "upgrade": null,
+    "limit": null,
+    "description": "Greatly increase Evasion against Fire skills by 40%. Does not stack."
+  },
+  "Evade Ice": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 5,
+    "upgrade": null,
+    "limit": null,
+    "description": "Greatly increase Evasion against Ice skills by 40%. Does not stack."
+  },
+  "Evade Light": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 5,
+    "upgrade": null,
+    "limit": null,
+    "description": "Greatly increase Evasion against non-instakill Light skills by 40%. Does not stack."
+  },
+  "Evade Pierce": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 5,
+    "upgrade": null,
+    "limit": null,
+    "description": "Greatly increase Evasion against Pierce skills by 40%. Does not stack."
+  },
+  "Evade Slash": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 5,
+    "upgrade": null,
+    "limit": null,
+    "description": "Greatly increase Evasion against Slash skills by 40%. Does not stack."
+  },
+  "Evade Strike": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 5,
+    "upgrade": null,
+    "limit": null,
+    "description": "Greatly increase Evasion against Strike skills by 40%. Does not stack."
+  },
+  "Evade Wind": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 5,
+    "upgrade": null,
+    "limit": null,
+    "description": "Greatly increase Evasion against Wind skills by 40%. Does not stack."
+  },
+  "Fast Heal": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 5,
+    "upgrade": "Insta-Heal",
+    "limit": 50,
+    "description": "Halves the time needed to recover from ailments."
+  },
+  "High Counter": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 5,
+    "upgrade": null,
+    "limit": null,
+    "description": "20% chance of reflecting physical skills. Does not stack."
+  },
+  "Invigorate 2": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 5,
+    "upgrade": "Invigorate 3",
+    "limit": null,
+    "description": "Automatically recover 5 SP each turn in battle."
+  },
+  "Life Aid": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 5,
+    "upgrade": null,
+    "limit": null,
+    "description": "Recover 8% of max HP and SP after winning a battle."
+  },
+  "Regenerate 2": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 5,
+    "upgrade": "Regenerate 3",
+    "limit": null,
+    "description": "Automatically recover 4% of max HP each turn in battle."
+  },
+  "Resist Dark": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 5,
+    "upgrade": "Null Dark",
+    "limit": null,
+    "description": "Increase resistance to Dark damage. Negates Dark weakness."
+  },
+  "Resist Elec": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 5,
+    "upgrade": "Null Elec",
+    "limit": null,
+    "description": "Increase resistance to Electric damage. Negates Electric weakness."
+  },
+  "Resist Fire": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 5,
+    "upgrade": "Null Fire",
+    "limit": null,
+    "description": "Increase resistance to Fire damage. Negates Fire weakness."
+  },
+  "Resist Ice": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 5,
+    "upgrade": "Null Ice",
+    "limit": null,
+    "description": "Increase resistance to Ice damage. Negates Ice weakness."
+  },
+  "Resist Light": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 5,
+    "upgrade": "Null Light",
+    "limit": null,
+    "description": "Increase resistance to Light damage. Negates Light weakness."
+  },
+  "Resist Pierce": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 5,
+    "upgrade": "Null Pierce",
+    "limit": null,
+    "description": "Increase resistance to Pierce damage. Negates Pierce weakness."
+  },
+  "Resist Slash": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 5,
+    "upgrade": "Null Slash",
+    "limit": null,
+    "description": "Increase resistance to Slash damage. Negates Slash weakness."
+  },
+  "Resist Strike": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 5,
+    "upgrade": "Null Strike",
+    "limit": null,
+    "description": "Increase resistance to Strike damage. Negates Strike weakness."
+  },
+  "Resist Wind": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 5,
+    "upgrade": "Null Wind",
+    "limit": null,
+    "description": "Increase resistance to Wind damage. Negates Wind weakness."
+  },
+  "Ailment Boost": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 6,
+    "upgrade": null,
+    "limit": null,
+    "description": "Increase chances of inflicting ailments by 50%."
+  },
+  "Almighty Boost": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 6,
+    "upgrade": "Almighty Amp",
+    "limit": 40,
+    "description": "Automatically strengthen Almighty skills by 25%."
+  },
+  "Auto Maraku": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 6,
+    "upgrade": null,
+    "limit": null,
+    "description": "Temporarily increases party's Defense at the start of battle."
+  },
+  "Auto Masuku": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 6,
+    "upgrade": null,
+    "limit": null,
+    "description": "Temporarily increases party's Accuracy/Evasion at the start of battle."
+  },
+  "Auto Mataru": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 6,
+    "upgrade": null,
+    "limit": null,
+    "description": "Temporarily increases party's Attack at the start of battle."
+  },
+  "Dark Amp": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 6,
+    "upgrade": null,
+    "limit": null,
+    "description": "Automatically strengthen Dark skills by 50%. Can stack."
+  },
+  "Elec Amp": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 6,
+    "upgrade": null,
+    "limit": null,
+    "description": "Automatically strengthen Electric skills by 50%. Can stack."
+  },
+  "Endure": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 6,
+    "upgrade": "Enduring Soul",
+    "limit": null,
+    "description": "Survive a fatal blow with 1 HP remaining."
+  },
+  "Fire Amp": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 6,
+    "upgrade": null,
+    "limit": null,
+    "description": "Automatically strengthen Fire skills by 50%. Can stack."
+  },
+  "Growth 3": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 6,
+    "upgrade": null,
+    "limit": null,
+    "description": "Earn 100% EXP, even when not participating in battle."
+  },
+  "Ice Amp": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 6,
+    "upgrade": null,
+    "limit": null,
+    "description": "Automatically strengthen Ice skills by 50%. Can stack."
+  },
+  "Invigorate 3": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 6,
+    "upgrade": null,
+    "limit": null,
+    "description": "Automatically recover 7 SP each turn in battle."
+  },
+  "Light Amp": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 6,
+    "upgrade": null,
+    "limit": null,
+    "description": "Automatically strengthen Light skills by 50%. Can stack."
+  },
+  "Null Dark": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 6,
+    "upgrade": "Repel Dark",
+    "limit": null,
+    "description": "Nullify Dark damage and instakills."
+  },
+  "Null Elec": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 6,
+    "upgrade": "Repel Elec",
+    "limit": null,
+    "description": "Nullify Electric damage."
+  },
+  "Null Fire": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 6,
+    "upgrade": "Repel Fire",
+    "limit": null,
+    "description": "Nullify Fire damage."
+  },
+  "Null Ice": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 6,
+    "upgrade": "Repel Ice",
+    "limit": null,
+    "description": "Nullify Ice damage."
+  },
+  "Null Light": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 6,
+    "upgrade": "Repel Light",
+    "limit": null,
+    "description": "Nullify Light damage and instakills."
+  },
+  "Null Pierce": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 6,
+    "upgrade": "Repel Pierce",
+    "limit": null,
+    "description": "Nullify Pierce damage."
+  },
+  "Null Slash": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 6,
+    "upgrade": "Repel Slash",
+    "limit": null,
+    "description": "Nullify Slash damage."
+  },
+  "Null Strike": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 6,
+    "upgrade": "Repel Strike",
+    "limit": null,
+    "description": "Nullify Strike damage."
+  },
+  "Null Wind": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 6,
+    "upgrade": "Repel Wind",
+    "limit": null,
+    "description": "Nullify Wind damage."
+  },
+  "Pierce Amp": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 6,
+    "upgrade": null,
+    "limit": null,
+    "description": "Automatically strengthen Pierce skills by 50%. Can stack."
+  },
+  "Regenerate 3": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 6,
+    "upgrade": null,
+    "limit": null,
+    "description": "Automatically recover 6% of max HP each turn in battle."
+  },
+  "Resist Ailments": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 6,
+    "upgrade": null,
+    "limit": null,
+    "description": "Decrease chances of being afflicted with any ailment except Dizzy."
+  },
+  "Slash Amp": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 6,
+    "upgrade": null,
+    "limit": null,
+    "description": "Automatically strengthen Slash skills by 50%. Can stack."
+  },
+  "Soul Chain": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 6,
+    "upgrade": "Soul Link",
+    "limit": 30,
+    "description": "Recover 5 SP when on the receiving end of a Shift."
+  },
+  "Soul Shift": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 6,
+    "upgrade": null,
+    "limit": null,
+    "description": "When Shifting to an ally, that ally recovers 5 SP."
+  },
+  "Strike Amp": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 6,
+    "upgrade": null,
+    "limit": null,
+    "description": "Automatically strengthen Strike skills by 50%. Can stack."
+  },
+  "Wind Amp": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 6,
+    "upgrade": null,
+    "limit": null,
+    "description": "Automatically strengthen Wind skills by 50%. Can stack."
+  },
+  "Angelic Grace": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 7,
+    "upgrade": null,
+    "limit": null,
+    "description": "Increases Evasion against Fire/Ice/Wind/Electric/Light/Dark skills."
+  },
+  "Insta-Heal": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 7,
+    "upgrade": null,
+    "limit": null,
+    "description": "Recover from ailments in 1 turn."
+  },
+  "Repel Dark": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 7,
+    "upgrade": "Drain Dark",
+    "limit": null,
+    "description": "Reflect Dark damage and instakills back to the foe."
+  },
+  "Repel Elec": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 7,
+    "upgrade": "Drain Elec",
+    "limit": null,
+    "description": "Reflect Electric damage back to the foe."
+  },
+  "Repel Fire": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 7,
+    "upgrade": "Drain Fire",
+    "limit": null,
+    "description": "Reflect Fire damage back to the foe."
+  },
+  "Repel Ice": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 7,
+    "upgrade": "Drain Ice",
+    "limit": null,
+    "description": "Reflect Ice damage back to the foe."
+  },
+  "Repel Light": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 7,
+    "upgrade": "Drain Light",
+    "limit": null,
+    "description": "Reflect Light damage and instakills back to the foe."
+  },
+  "Repel Pierce": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 7,
+    "upgrade": "Drain Pierce",
+    "limit": null,
+    "description": "Reflect Pierce damage back to the foe."
+  },
+  "Repel Slash": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 7,
+    "upgrade": "Drain Slash",
+    "limit": null,
+    "description": "Reflect Slash damage back to the foe."
+  },
+  "Repel Strike": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 7,
+    "upgrade": "Drain Strike",
+    "limit": null,
+    "description": "Reflect Strike damage back to the foe."
+  },
+  "Repel Wind": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 7,
+    "upgrade": "Drain Wind",
+    "limit": null,
+    "description": "Reflect Wind damage back to the foe."
+  },
+  "Resist Phys": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 7,
+    "upgrade": null,
+    "limit": null,
+    "description": "Increase resistance to physical damage. Negates physical weaknesses."
+  },
+  "Shift Amp": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 7,
+    "upgrade": null,
+    "limit": null,
+    "description": "Attack up by 20% until end of turn when on the receiving end of a Shift."
+  },
+  "Soul Link": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 7,
+    "upgrade": null,
+    "limit": null,
+    "description": "Recover 8 SP when on the receiving end of a Shift."
+  },
+  "Survival Trick": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 7,
+    "upgrade": null,
+    "limit": null,
+    "description": "Automatically survive 1 magic instakill attack with 1 HP remaining."
+  },
+  "Vidyaraja's Blessing": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 7,
+    "upgrade": null,
+    "limit": null,
+    "description": "Increases Evasion against Slash/Strike/Pierce skills."
+  },
+  "Ali Dance": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 8,
+    "upgrade": null,
+    "limit": null,
+    "description": "Greatly reduces the hit rate of incoming attacks."
+  },
+  "Almighty Amp": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 8,
+    "upgrade": null,
+    "limit": null,
+    "description": "Automatically strengthen Almighty skills by 50%. Can stack."
+  },
+  "Arms Master": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 8,
+    "upgrade": null,
+    "limit": null,
+    "description": "Reduces the HP cost of physical skills by half."
+  },
+  "Drain Dark": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 8,
+    "upgrade": null,
+    "limit": null,
+    "description": "Absorb incoming Dark damage so that it heals instead of harms."
+  },
+  "Drain Elec": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 8,
+    "upgrade": null,
+    "limit": null,
+    "description": "Absorb incoming Electric damage so that it heals instead of harms."
+  },
+  "Drain Fire": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 8,
+    "upgrade": null,
+    "limit": null,
+    "description": "Absorb incoming Fire damage so that it heals instead of harms."
+  },
+  "Drain Ice": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 8,
+    "upgrade": null,
+    "limit": null,
+    "description": "Absorb incoming Ice damage so that it heals instead of harms."
+  },
+  "Drain Light": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 8,
+    "upgrade": null,
+    "limit": null,
+    "description": "Absorb incoming Light damage so that it heals instead of harms."
+  },
+  "Drain Pierce": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 8,
+    "upgrade": null,
+    "limit": null,
+    "description": "Absorb incoming Pierce damage so that it heals instead of harms."
+  },
+  "Drain Slash": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 8,
+    "upgrade": null,
+    "limit": null,
+    "description": "Absorb incoming Slash damage so that it heals instead of harms."
+  },
+  "Drain Strike": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 8,
+    "upgrade": null,
+    "limit": null,
+    "description": "Absorb incoming Strike damage so that it heals instead of harms."
+  },
+  "Drain Wind": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 8,
+    "upgrade": null,
+    "limit": null,
+    "description": "Absorb incoming Wind damage so that it heals instead of harms."
+  },
+  "Enduring Soul": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 8,
+    "upgrade": null,
+    "limit": null,
+    "description": "Survive a fatal blow with HP fully recovered."
+  },
+  "Firm Stance": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 8,
+    "upgrade": null,
+    "limit": null,
+    "description": "Reduces incoming damage by half, but cannot dodge any attacks."
+  },
+  "Spell Master": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 8,
+    "upgrade": null,
+    "limit": null,
+    "description": "Reduces the SP cost of magic skills by half."
+  },
+  "Unshaken Will": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 8,
+    "upgrade": null,
+    "limit": null,
+    "description": "Protects completely from Confuse/Fear/Charm/Distress/Rage."
+  },
+  "Magic Ability": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 9,
+    "upgrade": null,
+    "limit": null,
+    "description": "Automatically strengthen non-Almighty magic skills by 25%. Can stack."
+  },
+  "Null Phys": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 9,
+    "upgrade": null,
+    "limit": null,
+    "description": "Nullify physical damage."
+  },
+  "Victory Cry": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 9,
+    "upgrade": null,
+    "limit": null,
+    "description": "Fully recover HP and SP after winning a battle."
+  },
+  "Ailment Burst": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "description": "Increases critical rate on foes with ailments (with Mitsuru in battle) by 7%."
+  },
+  "Ailment Surge": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "description": "Greatly increases critical rate on foes with ailments (with Mitsuru in battle) by 15%."
+  },
+  "Auto Bolster": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "description": "Temporarily increases Attack and Defense of self at the start of battle."
+  },
+  "Auto Heat Riser": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "description": "Temporarily increases all stats of self at the start of battle."
+  },
+  "Auto Masukunda": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "description": "Lowers Accuracy/Evasion of all foes for 3 turns when a battle starts."
+  },
+  "Auto Sukunda": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "description": "Lowers Accuracy/Evasion of 1 random foe for 3 turns when a battle starts."
+  },
+  "Buff Amp": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "description": "Greatly increases the effects of buffs on self by 30%."
+  },
+  "Buff Boost": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "description": "Increases the effects of buffs on self by 10%."
+  },
+  "Critical Amp": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "description": "Greatly increases critical rate by 10% and greatly increases critical hit strength by 40%."
+  },
+  "Critical Boost": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "description": "Increases critical rate by 5% and increases critical hit strength by 20%."
+  },
+  "Dark Driver": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "description": "Automatically strengthen Dark skills by 75%. Can stack."
+  },
+  "Elec Driver": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "description": "Automatically strengthen Electric skills by 75%. Can stack."
+  },
+  "Fire Driver": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "description": "Automatically strengthen Fire skills by 75%. Can stack."
+  },
+  "Healing Apex": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "description": "Reduces the SP cost of recovery skills to 25% of their normal SP cost."
+  },
+  "Healing Master": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "description": "Reduces the SP cost of recovery skills to 50% of their normal SP cost."
+  },
+  "Ice Driver": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "description": "Automatically strengthen Ice skills by 75%. Can stack."
+  },
+  "Light Driver": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "description": "Automatically strengthen Light skills by 75%. Can stack."
+  },
+  "Magic Mastery": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "description": "Automatically strengthen non-Almighty magic skills by 50%. Can stack."
+  },
+  "Phys Amp": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "description": "Greatly strengthens physical skills by 20%."
+  },
+  "Phys Boost": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "description": "Strengthens physical skills by 10%."
+  },
+  "Pierce Driver": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "description": "Automatically strengthen Pierce skills by 75%. Can stack."
+  },
+  "Slash Driver": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "description": "Automatically strengthen Slash skills by 75%. Can stack."
+  },
+  "Spirit Refresh": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "description": "Automatically recover 5 SP each turn in battle."
+  },
+  "Spirit Restore": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "description": "Automatically recover 10 SP each turn in battle."
+  },
+  "Strike Driver": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "description": "Automatically strengthen Strike skills by 75%. Can stack."
+  },
+  "Weakness Amp": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "description": "Greatly increases damage when striking a foe's weakness by 20%."
+  },
+  "Weakness Boost": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "description": "Increases damage when striking a foe's weakness by 10%."
+  },
+  "Weakness Buffer": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "description": "Reduces damage taken when an ally's weakness is struck by 10%."
+  },
+  "Weakness Mitigator": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "description": "Greatly reduces damage taken when an ally's weakness is struck by 15%."
+  },
+  "Wind Driver": {
+    "elem": "pas",
+    "col": [
+      "Sp"
+    ],
+    "rank": 99,
+    "upgrade": null,
+    "limit": null,
+    "description": "Automatically strengthen Wind skills by 75%. Can stack."
+  }
+}

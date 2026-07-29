@@ -1,0 +1,35 @@
+# Artefak berat yang TIDAK dibutuhkan saat runtime.
+# Model RF cuma dipakai layer scoring opsional; train.csv cuma untuk melatih
+# ulang. Keduanya 93 MB dan jalur default berjalan tanpa keduanya.
+pyton-ai/models/
+pyton-ai/data/train.csv
+
+# Repo upstream (ratusan MB, termasuk .git-nya) tidak dipakai saat runtime.
+# Dua berkas yang memang dibutuhkan sudah disalin ke pyton-ai/data/:
+#   combat_db.json   ← hasil `node export-db.js` dari combat.md
+#   skill_limit.tsv  ← tabel batas warisan milik game
+pyton-ai/Persona-3-Reload-Fusion-Custom/
+
+.venv/
+.venv-1/
+__pycache__/
+**/__pycache__/
+*.pyc
+
+vendor/
+node_modules/
+.git/
+.github/
+tests/
+storage/logs/*
+storage/framework/cache/data/*
+storage/framework/sessions/*
+storage/framework/views/*
+database/database.sqlite
+.env
+.env.*
+!.env.example
+*.md
+!README.md
+Dockerfile
+.dockerignore

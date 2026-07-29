@@ -1,0 +1,8 @@
+* text=auto eol=lf
+
+# Skrip yang dijalankan di dalam container HARUS berakhiran LF. Kalau git di
+# Windows mengubahnya jadi CRLF, shebang-nya rusak dan container gagal start
+# dengan "exec format error" yang tidak menyebut penyebabnya.
+*.sh text eol=lf
+docker/* text eol=lf
+Dockerfile text eol=lf

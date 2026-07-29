@@ -1,0 +1,26 @@
+# Render Blueprint — hubungkan repo ini di dashboard.render.com dan pilih
+# "New > Blueprint". Tidak ada yang perlu diisi manual.
+services:
+  - type: web
+    name: p3r-fusion
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /up
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: APP_DEBUG
+        value: "false"
+      - key: APP_KEY
+        generateValue: true      # sekali dibuat, tetap sama antar deploy
+      - key: LOG_CHANNEL
+        value: stderr
+      - key: PYTHON_BIN
+        value: python3
+      - key: FUSION_FAST_DEFAULT
+        value: "true"            # model RF sengaja tidak ikut di image
+      - key: SESSION_DRIVER
+        value: file
+      - key: CACHE_STORE
+        value: file

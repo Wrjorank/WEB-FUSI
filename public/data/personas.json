@@ -1,0 +1,9978 @@
+[
+  {
+    "name": "Orpheus",
+    "arcana": "Fool",
+    "level": 1,
+    "inherits": "Wind A",
+    "unlock": "-",
+    "innate": [
+      "Agi"
+    ],
+    "learned": [
+      {
+        "name": "Dia",
+        "level": 3
+      },
+      {
+        "name": "Bash",
+        "level": 4
+      },
+      {
+        "name": "Tarunda",
+        "level": 5
+      }
+    ],
+    "stats": {
+      "st": 2,
+      "ma": 2,
+      "en": 2,
+      "ag": 3,
+      "lu": 2
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "s",
+      "ic": "-",
+      "el": "w",
+      "wi": "-",
+      "li": "-",
+      "da": "w"
+    }
+  },
+  {
+    "name": "Slime",
+    "arcana": "Fool",
+    "level": 12,
+    "inherits": "Almighty",
+    "unlock": "-",
+    "innate": [
+      "Bash",
+      "Evil Touch",
+      "Raging Tiger"
+    ],
+    "learned": [
+      {
+        "name": "Mudo",
+        "level": 13
+      },
+      {
+        "name": "Fire Break",
+        "level": 15
+      },
+      {
+        "name": "Survive Light",
+        "level": 16
+      }
+    ],
+    "stats": {
+      "st": 10,
+      "ma": 6,
+      "en": 14,
+      "ag": 6,
+      "lu": 7
+    },
+    "resists": {
+      "sl": "s",
+      "st": "s",
+      "pi": "-",
+      "fi": "w",
+      "ic": "-",
+      "el": "-",
+      "wi": "w",
+      "li": "-",
+      "da": "s"
+    }
+  },
+  {
+    "name": "Arsene",
+    "arcana": "Fool",
+    "level": 23,
+    "inherits": "Dark A",
+    "unlock": "DLC",
+    "innate": [
+      "Eiga",
+      "Fatal End",
+      "Dark Driver"
+    ],
+    "learned": [
+      {
+        "name": "Evil Smile",
+        "level": 24
+      },
+      {
+        "name": "Vacuum Slash",
+        "level": 25
+      },
+      {
+        "name": "Maeiga",
+        "level": 27
+      },
+      {
+        "name": "Survival Trick",
+        "level": 29
+      }
+    ],
+    "stats": {
+      "st": 17,
+      "ma": 17,
+      "en": 14,
+      "ag": 18,
+      "lu": 11
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "-",
+      "ic": "-",
+      "el": "-",
+      "wi": "-",
+      "li": "w",
+      "da": "s"
+    }
+  },
+  {
+    "name": "Legion",
+    "arcana": "Fool",
+    "level": 26,
+    "inherits": "Almighty",
+    "unlock": "-",
+    "innate": [
+      "Assault Dive",
+      "Pulinpa",
+      "Rebellion"
+    ],
+    "learned": [
+      {
+        "name": "Null Distress",
+        "level": 27
+      },
+      {
+        "name": "Sexy Dance",
+        "level": 28
+      },
+      {
+        "name": "Confuse Boost",
+        "level": 30
+      },
+      {
+        "name": "Resist Pierce",
+        "level": 31
+      }
+    ],
+    "stats": {
+      "st": 16,
+      "ma": 14,
+      "en": 26,
+      "ag": 9,
+      "lu": 20
+    },
+    "resists": {
+      "sl": "s",
+      "st": "s",
+      "pi": "w",
+      "fi": "s",
+      "ic": "-",
+      "el": "-",
+      "wi": "-",
+      "li": "w",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Black Frost",
+    "arcana": "Fool",
+    "level": 37,
+    "inherits": "Almighty",
+    "unlock": "-",
+    "innate": [
+      "Maeiga",
+      "Bufula",
+      "Matarukaja"
+    ],
+    "learned": [
+      {
+        "name": "Agidyne",
+        "level": 38
+      },
+      {
+        "name": "Dark Boost",
+        "level": 39
+      },
+      {
+        "name": "Bufudyne",
+        "level": 40
+      },
+      {
+        "name": "Fast Heal",
+        "level": 42
+      },
+      {
+        "name": "Resist Light",
+        "level": 43
+      }
+    ],
+    "stats": {
+      "st": 22,
+      "ma": 34,
+      "en": 23,
+      "ag": 25,
+      "lu": 20
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "n",
+      "ic": "d",
+      "el": "-",
+      "wi": "-",
+      "li": "w",
+      "da": "r"
+    }
+  },
+  {
+    "name": "Ose",
+    "arcana": "Fool",
+    "level": 41,
+    "inherits": "Almighty",
+    "unlock": "-",
+    "innate": [
+      "Blade of Fury",
+      "Matarunda",
+      "Multi-Target Boost"
+    ],
+    "learned": [
+      {
+        "name": "Deathbound",
+        "level": 42
+      },
+      {
+        "name": "Null Rage",
+        "level": 43
+      },
+      {
+        "name": "Life Aid",
+        "level": 45
+      },
+      {
+        "name": "Tempest Slash",
+        "level": 47
+      }
+    ],
+    "stats": {
+      "st": 32,
+      "ma": 23,
+      "en": 28,
+      "ag": 25,
+      "lu": 22
+    },
+    "resists": {
+      "sl": "-",
+      "st": "s",
+      "pi": "-",
+      "fi": "s",
+      "ic": "-",
+      "el": "-",
+      "wi": "-",
+      "li": "w",
+      "da": "n"
+    }
+  },
+  {
+    "name": "Izanagi",
+    "arcana": "Fool",
+    "level": 46,
+    "inherits": "Elec A",
+    "unlock": "DLC",
+    "innate": [
+      "Cross Slash",
+      "Ziodyne",
+      "Marakukaja"
+    ],
+    "learned": [
+      {
+        "name": "Matarukaja",
+        "level": 47
+      },
+      {
+        "name": "Blade of Fury",
+        "level": 48
+      },
+      {
+        "name": "Evade Slash",
+        "level": 50
+      },
+      {
+        "name": "Soul Shift",
+        "level": 52
+      }
+    ],
+    "stats": {
+      "st": 31,
+      "ma": 30,
+      "en": 25,
+      "ag": 31,
+      "lu": 28
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "-",
+      "ic": "-",
+      "el": "s",
+      "wi": "w",
+      "li": "-",
+      "da": "n"
+    }
+  },
+  {
+    "name": "Decarabia",
+    "arcana": "Fool",
+    "level": 54,
+    "inherits": "Almighty",
+    "unlock": "Tziah I 143",
+    "innate": [
+      "Megido",
+      "Tetrakarn",
+      "Invigorate 2"
+    ],
+    "learned": [
+      {
+        "name": "Agidyne",
+        "level": 55
+      },
+      {
+        "name": "Fast Heal",
+        "level": 56
+      },
+      {
+        "name": "Megidola",
+        "level": 58
+      },
+      {
+        "name": "Null Slash",
+        "level": 60
+      }
+    ],
+    "stats": {
+      "st": 35,
+      "ma": 35,
+      "en": 35,
+      "ag": 35,
+      "lu": 35
+    },
+    "resists": {
+      "sl": "w",
+      "st": "-",
+      "pi": "-",
+      "fi": "-",
+      "ic": "-",
+      "el": "-",
+      "wi": "-",
+      "li": "-",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Loki",
+    "arcana": "Fool",
+    "level": 69,
+    "inherits": "Almighty",
+    "unlock": "-",
+    "innate": [
+      "Agidyne",
+      "Bufudyne",
+      "Ziodyne",
+      "Garudyne"
+    ],
+    "learned": [
+      {
+        "name": "Megidola",
+        "level": 72
+      },
+      {
+        "name": "Single-Target Boost",
+        "level": 73
+      },
+      {
+        "name": "Soul Shift",
+        "level": 74
+      },
+      {
+        "name": "Spell Master",
+        "level": 76
+      }
+    ],
+    "stats": {
+      "st": 48,
+      "ma": 60,
+      "en": 45,
+      "ag": 42,
+      "lu": 28
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "w",
+      "ic": "n",
+      "el": "-",
+      "wi": "d",
+      "li": "-",
+      "da": "s"
+    }
+  },
+  {
+    "name": "Susano-o",
+    "arcana": "Fool",
+    "level": 77,
+    "inherits": "Pierce B",
+    "unlock": "Fool Rank 10",
+    "innate": [
+      "Brave Blade",
+      "Vorpal Blade",
+      "Charge"
+    ],
+    "learned": [
+      {
+        "name": "Auto Mataru",
+        "level": 78
+      },
+      {
+        "name": "High Counter",
+        "level": 79
+      },
+      {
+        "name": "Slash Amp",
+        "level": 81
+      },
+      {
+        "name": "Repel Light",
+        "level": 84
+      }
+    ],
+    "stats": {
+      "st": 71,
+      "ma": 35,
+      "en": 43,
+      "ag": 49,
+      "lu": 55
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "r",
+      "fi": "-",
+      "ic": "-",
+      "el": "w",
+      "wi": "n",
+      "li": "w",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Satanael",
+    "arcana": "Fool",
+    "level": 89,
+    "inherits": "Almighty",
+    "unlock": "DLC",
+    "innate": [
+      "Sinful Shell",
+      "Maeigaon",
+      "Survival Trick"
+    ],
+    "learned": [
+      {
+        "name": "Primal Force",
+        "level": 90
+      },
+      {
+        "name": "Life Aid",
+        "level": 91
+      },
+      {
+        "name": "Heat Riser",
+        "level": 93
+      },
+      {
+        "name": "Almighty Boost",
+        "level": 95
+      }
+    ],
+    "stats": {
+      "st": 63,
+      "ma": 60,
+      "en": 57,
+      "ag": 56,
+      "lu": 56
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "s",
+      "ic": "s",
+      "el": "s",
+      "wi": "s",
+      "li": "n",
+      "da": "d"
+    }
+  },
+  {
+    "name": "Orpheus Telos",
+    "arcana": "Fool",
+    "level": 91,
+    "inherits": "Almighty",
+    "unlock": "Max all Social Links",
+    "innate": [
+      "Victory Cry"
+    ],
+    "learned": [],
+    "stats": {
+      "st": 63,
+      "ma": 63,
+      "en": 63,
+      "ag": 63,
+      "lu": 63
+    },
+    "resists": {
+      "sl": "s",
+      "st": "s",
+      "pi": "s",
+      "fi": "s",
+      "ic": "s",
+      "el": "s",
+      "wi": "s",
+      "li": "s",
+      "da": "s"
+    }
+  },
+  {
+    "name": "Hermes",
+    "arcana": "Magician",
+    "level": 1,
+    "inherits": "Slash A",
+    "unlock": "Junpei's initial persona",
+    "innate": [
+      "Power Slash"
+    ],
+    "learned": [
+      {
+        "name": "Agi",
+        "level": 4
+      },
+      {
+        "name": "Bash",
+        "level": 6
+      },
+      {
+        "name": "Rakukaja",
+        "level": 9
+      },
+      {
+        "name": "Vacuum Slash",
+        "level": 13
+      },
+      {
+        "name": "Counter",
+        "level": 16
+      },
+      {
+        "name": "Assault Dive",
+        "level": 18
+      },
+      {
+        "name": "Maragi",
+        "level": 22
+      },
+      {
+        "name": "Torrent Shot",
+        "level": 25
+      },
+      {
+        "name": "Agilao",
+        "level": 29
+      },
+      {
+        "name": "Counterstrike",
+        "level": 33
+      },
+      {
+        "name": "Fire Break",
+        "level": 36
+      },
+      {
+        "name": "Blade of Fury",
+        "level": 40
+      },
+      {
+        "name": "Shift Boost",
+        "level": 44
+      },
+      {
+        "name": "Gigantic Fist",
+        "level": 47
+      },
+      {
+        "name": "Marakukaja",
+        "level": 51
+      },
+      {
+        "name": "Deathbound",
+        "level": 54
+      },
+      {
+        "name": "High Counter",
+        "level": 57
+      },
+      {
+        "name": "Vile Assault",
+        "level": 60
+      },
+      {
+        "name": "Agidyne",
+        "level": 64
+      },
+      {
+        "name": "Regenerate 3",
+        "level": 67
+      },
+      {
+        "name": "Brave Blade",
+        "level": 71
+      },
+      {
+        "name": "Vorpal Blade",
+        "level": 75
+      }
+    ],
+    "stats": {
+      "st": 3,
+      "ma": 1,
+      "en": 2,
+      "ag": 3,
+      "lu": 1
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "s",
+      "ic": "-",
+      "el": "-",
+      "wi": "w",
+      "li": "-",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Nekomata",
+    "arcana": "Magician",
+    "level": 3,
+    "inherits": "Wind A",
+    "unlock": "-",
+    "innate": [
+      "Agi",
+      "Rakunda"
+    ],
+    "learned": [
+      {
+        "name": "Power Slash",
+        "level": 4
+      },
+      {
+        "name": "Resist Distress",
+        "level": 5
+      },
+      {
+        "name": "Marin Karin",
+        "level": 6
+      },
+      {
+        "name": "Maragi",
+        "level": 8
+      }
+    ],
+    "stats": {
+      "st": 4,
+      "ma": 4,
+      "en": 2,
+      "ag": 5,
+      "lu": 2
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "-",
+      "ic": "-",
+      "el": "w",
+      "wi": "s",
+      "li": "-",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Jack Frost",
+    "arcana": "Magician",
+    "level": 8,
+    "inherits": "Ice A",
+    "unlock": "-",
+    "innate": [
+      "Bufu",
+      "Pulinpa"
+    ],
+    "learned": [
+      {
+        "name": "Mabufu",
+        "level": 10
+      },
+      {
+        "name": "Sonic Punch",
+        "level": 11
+      },
+      {
+        "name": "Freeze Boost",
+        "level": 12
+      },
+      {
+        "name": "Ice Boost",
+        "level": 13
+      }
+    ],
+    "stats": {
+      "st": 5,
+      "ma": 9,
+      "en": 8,
+      "ag": 6,
+      "lu": 4
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "w",
+      "ic": "n",
+      "el": "-",
+      "wi": "-",
+      "li": "-",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Jack-o'-Lantern",
+    "arcana": "Magician",
+    "level": 15,
+    "inherits": "Fire A",
+    "unlock": "-",
+    "innate": [
+      "Agi",
+      "Maragi",
+      "Provoke"
+    ],
+    "learned": [
+      {
+        "name": "Rage Boost",
+        "level": 17
+      },
+      {
+        "name": "Dodge Ice",
+        "level": 19
+      },
+      {
+        "name": "Agilao",
+        "level": 21
+      }
+    ],
+    "stats": {
+      "st": 8,
+      "ma": 15,
+      "en": 9,
+      "ag": 9,
+      "lu": 11
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "n",
+      "ic": "w",
+      "el": "-",
+      "wi": "-",
+      "li": "-",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Hua Po",
+    "arcana": "Magician",
+    "level": 19,
+    "inherits": "Fire A",
+    "unlock": "Request #77",
+    "innate": [
+      "Maragi",
+      "Baisudi",
+      "Rakunda"
+    ],
+    "learned": [
+      {
+        "name": "Agilao",
+        "level": 20
+      },
+      {
+        "name": "Resist Freeze",
+        "level": 21
+      },
+      {
+        "name": "Fire Boost",
+        "level": 23
+      }
+    ],
+    "stats": {
+      "st": 8,
+      "ma": 21,
+      "en": 13,
+      "ag": 17,
+      "lu": 11
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "n",
+      "ic": "w",
+      "el": "-",
+      "wi": "-",
+      "li": "-",
+      "da": "n"
+    }
+  },
+  {
+    "name": "Zorro",
+    "arcana": "Magician",
+    "level": 22,
+    "inherits": "Wind A",
+    "unlock": "DLC",
+    "innate": [
+      "Magaru",
+      "Media",
+      "Wind Driver"
+    ],
+    "learned": [
+      {
+        "name": "Garula",
+        "level": 23
+      },
+      {
+        "name": "Recarm",
+        "level": 24
+      },
+      {
+        "name": "Divine Grace",
+        "level": 25
+      },
+      {
+        "name": "Magarula",
+        "level": 27
+      }
+    ],
+    "stats": {
+      "st": 13,
+      "ma": 17,
+      "en": 13,
+      "ag": 15,
+      "lu": 15
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "-",
+      "ic": "-",
+      "el": "w",
+      "wi": "s",
+      "li": "-",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Sati",
+    "arcana": "Magician",
+    "level": 29,
+    "inherits": "Fire A",
+    "unlock": "-",
+    "innate": [
+      "Agilao",
+      "Maragi",
+      "Media"
+    ],
+    "learned": [
+      {
+        "name": "Baisudi",
+        "level": 30
+      },
+      {
+        "name": "Maragion",
+        "level": 32
+      },
+      {
+        "name": "Anti-Fire Master",
+        "level": 33
+      },
+      {
+        "name": "Evade Ice",
+        "level": 35
+      }
+    ],
+    "stats": {
+      "st": 13,
+      "ma": 27,
+      "en": 13,
+      "ag": 21,
+      "lu": 20
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "n",
+      "ic": "w",
+      "el": "-",
+      "wi": "-",
+      "li": "-",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Orobas",
+    "arcana": "Magician",
+    "level": 39,
+    "inherits": "Fire A",
+    "unlock": "-",
+    "innate": [
+      "Magarula",
+      "Torrent Shot",
+      "Wind Break"
+    ],
+    "learned": [
+      {
+        "name": "Wind Boost",
+        "level": 40
+      },
+      {
+        "name": "Masukukaja",
+        "level": 42
+      },
+      {
+        "name": "Resist Ice",
+        "level": 44
+      },
+      {
+        "name": "Survival Trick",
+        "level": 45
+      }
+    ],
+    "stats": {
+      "st": 22,
+      "ma": 33,
+      "en": 22,
+      "ag": 28,
+      "lu": 19
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "-",
+      "ic": "w",
+      "el": "-",
+      "wi": "n",
+      "li": "-",
+      "da": "s"
+    }
+  },
+  {
+    "name": "Mercurius",
+    "arcana": "Magician",
+    "level": 43,
+    "inherits": "Wind A",
+    "unlock": "DLC",
+    "innate": [
+      "Vacuum Wave",
+      "Mediarama",
+      "Masukunda"
+    ],
+    "learned": [
+      {
+        "name": "Samarecarm",
+        "level": 44
+      },
+      {
+        "name": "Garudyne",
+        "level": 45
+      },
+      {
+        "name": "Anti-Electric Master",
+        "level": 47
+      },
+      {
+        "name": "Salvation",
+        "level": 49
+      }
+    ],
+    "stats": {
+      "st": 23,
+      "ma": 31,
+      "en": 22,
+      "ag": 33,
+      "lu": 27
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "-",
+      "ic": "-",
+      "el": "w",
+      "wi": "n",
+      "li": "s",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Rangda",
+    "arcana": "Magician",
+    "level": 50,
+    "inherits": "Fire D",
+    "unlock": "-",
+    "innate": [
+      "Myriad Arrows",
+      "Matarunda",
+      "Counterstrike"
+    ],
+    "learned": [
+      {
+        "name": "Agidyne",
+        "level": 51
+      },
+      {
+        "name": "High Counter",
+        "level": 53
+      },
+      {
+        "name": "Maeiga",
+        "level": 54
+      },
+      {
+        "name": "Evade Ice",
+        "level": 56
+      }
+    ],
+    "stats": {
+      "st": 33,
+      "ma": 39,
+      "en": 28,
+      "ag": 30,
+      "lu": 30
+    },
+    "resists": {
+      "sl": "-",
+      "st": "r",
+      "pi": "-",
+      "fi": "s",
+      "ic": "w",
+      "el": "w",
+      "wi": "-",
+      "li": "-",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Surt",
+    "arcana": "Magician",
+    "level": 60,
+    "inherits": "Fire A",
+    "unlock": "Junpei Max Link",
+    "innate": [
+      "Agidyne",
+      "Deathbound",
+      "Auto Tarukaja"
+    ],
+    "learned": [
+      {
+        "name": "Maragidyne",
+        "level": 61
+      },
+      {
+        "name": "Marakunda",
+        "level": 62
+      },
+      {
+        "name": "Inferno",
+        "level": 64
+      },
+      {
+        "name": "Fire Amp",
+        "level": 66
+      }
+    ],
+    "stats": {
+      "st": 43,
+      "ma": 51,
+      "en": 40,
+      "ag": 28,
+      "lu": 34
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "d",
+      "ic": "w",
+      "el": "-",
+      "wi": "-",
+      "li": "-",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Futsunushi",
+    "arcana": "Magician",
+    "level": 74,
+    "inherits": "Slash B",
+    "unlock": "Magician Rank 10",
+    "innate": [
+      "Vorpal Blade",
+      "Bloody Charge",
+      "Apt Pupil"
+    ],
+    "learned": [
+      {
+        "name": "Matarukaja",
+        "level": 75
+      },
+      {
+        "name": "Sharp Student",
+        "level": 76
+      },
+      {
+        "name": "Brave Blade",
+        "level": 78
+      },
+      {
+        "name": "Unshaken Will",
+        "level": 81
+      }
+    ],
+    "stats": {
+      "st": 62,
+      "ma": 49,
+      "en": 50,
+      "ag": 42,
+      "lu": 35
+    },
+    "resists": {
+      "sl": "n",
+      "st": "s",
+      "pi": "-",
+      "fi": "-",
+      "ic": "-",
+      "el": "s",
+      "wi": "-",
+      "li": "-",
+      "da": "w"
+    }
+  },
+  {
+    "name": "Apsaras",
+    "arcana": "Priestess",
+    "level": 2,
+    "inherits": "Ice B",
+    "unlock": "-",
+    "innate": [
+      "Bufu"
+    ],
+    "learned": [
+      {
+        "name": "Baisudi",
+        "level": 3
+      },
+      {
+        "name": "Sukunda",
+        "level": 4
+      },
+      {
+        "name": "Patra",
+        "level": 5
+      },
+      {
+        "name": "Resist Freeze",
+        "level": 7
+      }
+    ],
+    "stats": {
+      "st": 2,
+      "ma": 4,
+      "en": 2,
+      "ag": 3,
+      "lu": 2
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "w",
+      "ic": "s",
+      "el": "-",
+      "wi": "-",
+      "li": "-",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Unicorn",
+    "arcana": "Priestess",
+    "level": 11,
+    "inherits": "Recovery",
+    "unlock": "-",
+    "innate": [
+      "Kouha",
+      "Dia"
+    ],
+    "learned": [
+      {
+        "name": "Hama",
+        "level": 12
+      },
+      {
+        "name": "Patra",
+        "level": 13
+      },
+      {
+        "name": "Auto Rakukaja",
+        "level": 15
+      },
+      {
+        "name": "Resist Rage",
+        "level": 16
+      }
+    ],
+    "stats": {
+      "st": 5,
+      "ma": 10,
+      "en": 12,
+      "ag": 8,
+      "lu": 7
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "-",
+      "ic": "n",
+      "el": "-",
+      "wi": "w",
+      "li": "n",
+      "da": "w"
+    }
+  },
+  {
+    "name": "Lucia",
+    "arcana": "Priestess",
+    "level": 18,
+    "inherits": "Lidark A",
+    "unlock": "Fuuka's initial persona",
+    "innate": [
+      "Full Analysis",
+      "Jamming"
+    ],
+    "learned": [
+      {
+        "name": "Sylphid Aura",
+        "level": 26
+      },
+      {
+        "name": "Shock Noise",
+        "level": 38
+      },
+      {
+        "name": "Escape Route",
+        "level": 51
+      },
+      {
+        "name": "Tartarus Search",
+        "level": 64
+      }
+    ],
+    "stats": {
+      "st": 9,
+      "ma": 15,
+      "en": 12,
+      "ag": 13,
+      "lu": 12
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "-",
+      "ic": "-",
+      "el": "-",
+      "wi": "-",
+      "li": "-",
+      "da": "-"
+    }
+  },
+  {
+    "name": "High Pixie",
+    "arcana": "Priestess",
+    "level": 20,
+    "inherits": "Elec A",
+    "unlock": "-",
+    "innate": [
+      "Arrow Rain",
+      "Mabufu",
+      "Media"
+    ],
+    "learned": [
+      {
+        "name": "Bufula",
+        "level": 22
+      },
+      {
+        "name": "Tarukaja",
+        "level": 23
+      },
+      {
+        "name": "Dodge Wind",
+        "level": 25
+      }
+    ],
+    "stats": {
+      "st": 11,
+      "ma": 20,
+      "en": 10,
+      "ag": 13,
+      "lu": 13
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "-",
+      "ic": "n",
+      "el": "-",
+      "wi": "w",
+      "li": "-",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Johanna",
+    "arcana": "Priestess",
+    "level": 28,
+    "inherits": "Wind A",
+    "unlock": "DLC",
+    "innate": [
+      "Herculean Strike",
+      "Diarama",
+      "Strike Driver"
+    ],
+    "learned": [
+      {
+        "name": "Marakukaja",
+        "level": 29
+      },
+      {
+        "name": "Dekunda",
+        "level": 30
+      },
+      {
+        "name": "Megido",
+        "level": 32
+      },
+      {
+        "name": "Gigantic Fist",
+        "level": 33
+      }
+    ],
+    "stats": {
+      "st": 19,
+      "ma": 19,
+      "en": 17,
+      "ag": 21,
+      "lu": 15
+    },
+    "resists": {
+      "sl": "-",
+      "st": "s",
+      "pi": "-",
+      "fi": "-",
+      "ic": "-",
+      "el": "w",
+      "wi": "-",
+      "li": "-",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Sarasvati",
+    "arcana": "Priestess",
+    "level": 32,
+    "inherits": "Recovery",
+    "unlock": "-",
+    "innate": [
+      "Diarama",
+      "Mabaisudi",
+      "Bufula"
+    ],
+    "learned": [
+      {
+        "name": "Dodge Elec",
+        "level": 33
+      },
+      {
+        "name": "Anti-Wind Master",
+        "level": 34
+      },
+      {
+        "name": "Mediarama",
+        "level": 35
+      },
+      {
+        "name": "Masukukaja",
+        "level": 36
+      }
+    ],
+    "stats": {
+      "st": 17,
+      "ma": 26,
+      "en": 16,
+      "ag": 24,
+      "lu": 22
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "-",
+      "ic": "n",
+      "el": "w",
+      "wi": "-",
+      "li": "s",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Ganga",
+    "arcana": "Priestess",
+    "level": 41,
+    "inherits": "Ice A",
+    "unlock": "-",
+    "innate": [
+      "Tentarafoo",
+      "Confuse Boost",
+      "Media"
+    ],
+    "learned": [
+      {
+        "name": "Neuro Slash",
+        "level": 42
+      },
+      {
+        "name": "Bufula",
+        "level": 43
+      },
+      {
+        "name": "Diarama",
+        "level": 44
+      },
+      {
+        "name": "Endure Dark",
+        "level": 46
+      }
+    ],
+    "stats": {
+      "st": 24,
+      "ma": 30,
+      "en": 26,
+      "ag": 22,
+      "lu": 28
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "s",
+      "fi": "w",
+      "ic": "s",
+      "el": "-",
+      "wi": "-",
+      "li": "s",
+      "da": "w"
+    }
+  },
+  {
+    "name": "Parvati",
+    "arcana": "Priestess",
+    "level": 48,
+    "inherits": "Lidark A",
+    "unlock": "-",
+    "innate": [
+      "Mabufula",
+      "Diarama",
+      "Mabaisudi"
+    ],
+    "learned": [
+      {
+        "name": "Amrita Drop",
+        "level": 49
+      },
+      {
+        "name": "Mediarama",
+        "level": 50
+      },
+      {
+        "name": "Divine Grace",
+        "level": 52
+      },
+      {
+        "name": "Bufudyne",
+        "level": 53
+      }
+    ],
+    "stats": {
+      "st": 26,
+      "ma": 40,
+      "en": 26,
+      "ag": 31,
+      "lu": 31
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "w",
+      "ic": "n",
+      "el": "-",
+      "wi": "-",
+      "li": "-",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Anat",
+    "arcana": "Priestess",
+    "level": 53,
+    "inherits": "Wind A",
+    "unlock": "DLC",
+    "innate": [
+      "Cosmic Flare",
+      "Neuro Slash",
+      "Diarahan"
+    ],
+    "learned": [
+      {
+        "name": "Auto Maraku",
+        "level": 54
+      },
+      {
+        "name": "Samarecarm",
+        "level": 55
+      },
+      {
+        "name": "Mediarahan",
+        "level": 57
+      },
+      {
+        "name": "Enduring Soul",
+        "level": 59
+      }
+    ],
+    "stats": {
+      "st": 36,
+      "ma": 39,
+      "en": 33,
+      "ag": 37,
+      "lu": 23
+    },
+    "resists": {
+      "sl": "-",
+      "st": "n",
+      "pi": "-",
+      "fi": "-",
+      "ic": "s",
+      "el": "w",
+      "wi": "-",
+      "li": "-",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Kikuri-Hime",
+    "arcana": "Priestess",
+    "level": 61,
+    "inherits": "Lidark A",
+    "unlock": "-",
+    "innate": [
+      "Bufudyne",
+      "Mabufula",
+      "Mediarama"
+    ],
+    "learned": [
+      {
+        "name": "Amrita Shower",
+        "level": 62
+      },
+      {
+        "name": "Marakukaja",
+        "level": 63
+      },
+      {
+        "name": "Samarecarm",
+        "level": 65
+      },
+      {
+        "name": "Mediarahan",
+        "level": 67
+      }
+    ],
+    "stats": {
+      "st": 29,
+      "ma": 50,
+      "en": 34,
+      "ag": 41,
+      "lu": 39
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "w",
+      "ic": "n",
+      "el": "-",
+      "wi": "s",
+      "li": "s",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Scathach",
+    "arcana": "Priestess",
+    "level": 75,
+    "inherits": "Ice A",
+    "unlock": "Priestess Rank 10",
+    "innate": [
+      "Mabufudyne",
+      "Magarudyne",
+      "Myriad Arrows"
+    ],
+    "learned": [
+      {
+        "name": "Auto Masuku",
+        "level": 76
+      },
+      {
+        "name": "Freeze Boost",
+        "level": 77
+      },
+      {
+        "name": "Invigorate 3",
+        "level": 79
+      },
+      {
+        "name": "Auto Mataru",
+        "level": 81
+      }
+    ],
+    "stats": {
+      "st": 55,
+      "ma": 58,
+      "en": 40,
+      "ag": 49,
+      "lu": 42
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "n",
+      "fi": "w",
+      "ic": "n",
+      "el": "-",
+      "wi": "s",
+      "li": "s",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Penthesilea",
+    "arcana": "Empress",
+    "level": 20,
+    "inherits": "Ice A",
+    "unlock": "Mitsuru's initial persona",
+    "innate": [
+      "Bufu",
+      "Mabufu",
+      "Rakunda",
+      "Marin Karin"
+    ],
+    "learned": [
+      {
+        "name": "Bufula",
+        "level": 21
+      },
+      {
+        "name": "Eerie Sound",
+        "level": 24
+      },
+      {
+        "name": "Fatal End",
+        "level": 27
+      },
+      {
+        "name": "Spirit Drain",
+        "level": 30
+      },
+      {
+        "name": "Ice Break",
+        "level": 33
+      },
+      {
+        "name": "Tentarafoo",
+        "level": 35
+      },
+      {
+        "name": "Mabufula",
+        "level": 38
+      },
+      {
+        "name": "Ice Boost",
+        "level": 41
+      },
+      {
+        "name": "Neuro Slash",
+        "level": 44
+      },
+      {
+        "name": "Freeze Boost",
+        "level": 47
+      },
+      {
+        "name": "Bufudyne",
+        "level": 51
+      },
+      {
+        "name": "Concentrate",
+        "level": 55
+      },
+      {
+        "name": "Marakunda",
+        "level": 59
+      },
+      {
+        "name": "Ailment Boost",
+        "level": 63
+      },
+      {
+        "name": "Mabufudyne",
+        "level": 67
+      },
+      {
+        "name": "Diamond Dust",
+        "level": 73
+      }
+    ],
+    "stats": {
+      "st": 13,
+      "ma": 17,
+      "en": 11,
+      "ag": 15,
+      "lu": 11
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "w",
+      "ic": "s",
+      "el": "-",
+      "wi": "-",
+      "li": "-",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Leanan Sidhe",
+    "arcana": "Empress",
+    "level": 21,
+    "inherits": "Recovery",
+    "unlock": "-",
+    "innate": [
+      "Media",
+      "Diarama",
+      "Patra"
+    ],
+    "learned": [
+      {
+        "name": "Spirit Drain",
+        "level": 22
+      },
+      {
+        "name": "Me Patra",
+        "level": 24
+      },
+      {
+        "name": "Marin Karin",
+        "level": 25
+      },
+      {
+        "name": "Null Charm",
+        "level": 26
+      }
+    ],
+    "stats": {
+      "st": 12,
+      "ma": 22,
+      "en": 13,
+      "ag": 15,
+      "lu": 14
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "w",
+      "ic": "-",
+      "el": "-",
+      "wi": "s",
+      "li": "-",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Yakshini",
+    "arcana": "Empress",
+    "level": 32,
+    "inherits": "Ice A",
+    "unlock": "-",
+    "innate": [
+      "Sexy Dance",
+      "Fatal End"
+    ],
+    "learned": [
+      {
+        "name": "Blade of Fury",
+        "level": 33
+      },
+      {
+        "name": "Charm Boost",
+        "level": 35
+      },
+      {
+        "name": "Multi-Target Boost",
+        "level": 36
+      },
+      {
+        "name": "Deathbound",
+        "level": 37
+      }
+    ],
+    "stats": {
+      "st": 33,
+      "ma": 16,
+      "en": 13,
+      "ag": 25,
+      "lu": 18
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "s",
+      "fi": "w",
+      "ic": "n",
+      "el": "-",
+      "wi": "-",
+      "li": "-",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Milady",
+    "arcana": "Empress",
+    "level": 36,
+    "inherits": "Ice A",
+    "unlock": "DLC",
+    "innate": [
+      "Torrent Shot",
+      "Amrita Drop",
+      "Pierce Driver"
+    ],
+    "learned": [
+      {
+        "name": "Fast Heal",
+        "level": 37
+      },
+      {
+        "name": "Tentarafoo",
+        "level": 38
+      },
+      {
+        "name": "Tetrakarn",
+        "level": 40
+      },
+      {
+        "name": "Makarakarn",
+        "level": 41
+      }
+    ],
+    "stats": {
+      "st": 27,
+      "ma": 24,
+      "en": 22,
+      "ag": 22,
+      "lu": 20
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "s",
+      "fi": "w",
+      "ic": "-",
+      "el": "-",
+      "wi": "-",
+      "li": "-",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Hariti",
+    "arcana": "Empress",
+    "level": 48,
+    "inherits": "Recovery",
+    "unlock": "-",
+    "innate": [
+      "Mediarama",
+      "Samarecarm",
+      "Me Patra"
+    ],
+    "learned": [
+      {
+        "name": "Diarahan",
+        "level": 50
+      },
+      {
+        "name": "Amrita Shower",
+        "level": 52
+      },
+      {
+        "name": "Invigorate 3",
+        "level": 54
+      }
+    ],
+    "stats": {
+      "st": 24,
+      "ma": 42,
+      "en": 31,
+      "ag": 28,
+      "lu": 33
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "-",
+      "ic": "d",
+      "el": "w",
+      "wi": "-",
+      "li": "d",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Astarte",
+    "arcana": "Empress",
+    "level": 54,
+    "inherits": "Ice A",
+    "unlock": "DLC",
+    "innate": [
+      "One-shot Kill",
+      "Tetrakarn",
+      "Makarakarn"
+    ],
+    "learned": [
+      {
+        "name": "Insta-Heal",
+        "level": 55
+      },
+      {
+        "name": "Amrita Shower",
+        "level": 56
+      },
+      {
+        "name": "Single-Target Boost",
+        "level": 58
+      },
+      {
+        "name": "Myriad Arrows",
+        "level": 60
+      }
+    ],
+    "stats": {
+      "st": 42,
+      "ma": 36,
+      "en": 33,
+      "ag": 33,
+      "lu": 31
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "n",
+      "fi": "w",
+      "ic": "-",
+      "el": "-",
+      "wi": "-",
+      "li": "-",
+      "da": "s"
+    }
+  },
+  {
+    "name": "Gabriel",
+    "arcana": "Empress",
+    "level": 62,
+    "inherits": "Elec L",
+    "unlock": "-",
+    "innate": [
+      "Mabufudyne",
+      "Ziodyne",
+      "Diarahan"
+    ],
+    "learned": [
+      {
+        "name": "Divine Judgment",
+        "level": 64
+      },
+      {
+        "name": "Evade Wind",
+        "level": 65
+      },
+      {
+        "name": "Ice Amp",
+        "level": 66
+      },
+      {
+        "name": "Diamond Dust",
+        "level": 68
+      }
+    ],
+    "stats": {
+      "st": 40,
+      "ma": 52,
+      "en": 35,
+      "ag": 41,
+      "lu": 37
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "-",
+      "ic": "d",
+      "el": "-",
+      "wi": "w",
+      "li": "n",
+      "da": "w"
+    }
+  },
+  {
+    "name": "Skadi",
+    "arcana": "Empress",
+    "level": 68,
+    "inherits": "Ice A",
+    "unlock": "-",
+    "innate": [
+      "Mabufudyne",
+      "Tetrakarn",
+      "Vorpal Blade"
+    ],
+    "learned": [
+      {
+        "name": "Diamond Dust",
+        "level": 69
+      },
+      {
+        "name": "Maeigaon",
+        "level": 70
+      },
+      {
+        "name": "Ice Amp",
+        "level": 72
+      },
+      {
+        "name": "Drain Fire",
+        "level": 75
+      }
+    ],
+    "stats": {
+      "st": 52,
+      "ma": 58,
+      "en": 33,
+      "ag": 40,
+      "lu": 40
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "w",
+      "ic": "d",
+      "el": "-",
+      "wi": "s",
+      "li": "-",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Mother Harlot",
+    "arcana": "Empress",
+    "level": 77,
+    "inherits": "Ice A",
+    "unlock": "-",
+    "innate": [
+      "Mamudoon",
+      "Ziodyne",
+      "Sexy Dance"
+    ],
+    "learned": [
+      {
+        "name": "Mudo Boost",
+        "level": 78
+      },
+      {
+        "name": "Maziodyne",
+        "level": 80
+      },
+      {
+        "name": "Debilitate",
+        "level": 82
+      },
+      {
+        "name": "Diamond Dust",
+        "level": 83
+      }
+    ],
+    "stats": {
+      "st": 44,
+      "ma": 65,
+      "en": 60,
+      "ag": 36,
+      "lu": 42
+    },
+    "resists": {
+      "sl": "-",
+      "st": "n",
+      "pi": "-",
+      "fi": "w",
+      "ic": "-",
+      "el": "r",
+      "wi": "w",
+      "li": "-",
+      "da": "n"
+    }
+  },
+  {
+    "name": "Alilat",
+    "arcana": "Empress",
+    "level": 84,
+    "inherits": "Recovery",
+    "unlock": "Empress Rank 10",
+    "innate": [
+      "Mabufudyne",
+      "Maziodyne",
+      "Makarakarn"
+    ],
+    "learned": [
+      {
+        "name": "Repel Fire",
+        "level": 86
+      },
+      {
+        "name": "Diamond Dust",
+        "level": 87
+      },
+      {
+        "name": "Inferno",
+        "level": 89
+      },
+      {
+        "name": "Repel Pierce",
+        "level": 91
+      }
+    ],
+    "stats": {
+      "st": 51,
+      "ma": 70,
+      "en": 60,
+      "ag": 51,
+      "lu": 51
+    },
+    "resists": {
+      "sl": "r",
+      "st": "r",
+      "pi": "-",
+      "fi": "w",
+      "ic": "n",
+      "el": "-",
+      "wi": "s",
+      "li": "-",
+      "da": "w"
+    }
+  },
+  {
+    "name": "Forneus",
+    "arcana": "Emperor",
+    "level": 7,
+    "inherits": "Wind A",
+    "unlock": "-",
+    "innate": [
+      "Bufu",
+      "Bash",
+      "Tarukaja"
+    ],
+    "learned": [
+      {
+        "name": "Single Shot",
+        "level": 9
+      },
+      {
+        "name": "Sharp Student",
+        "level": 10
+      },
+      {
+        "name": "Dodge Ice",
+        "level": 12
+      }
+    ],
+    "stats": {
+      "st": 5,
+      "ma": 6,
+      "en": 7,
+      "ag": 6,
+      "lu": 4
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "-",
+      "ic": "s",
+      "el": "w",
+      "wi": "-",
+      "li": "-",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Polydeuces",
+    "arcana": "Emperor",
+    "level": 14,
+    "inherits": "Elec A",
+    "unlock": "Akihiko's initial persona",
+    "innate": [
+      "Zio",
+      "Dia",
+      "Sonic Punch",
+      "Mazio"
+    ],
+    "learned": [
+      {
+        "name": "Tarunda",
+        "level": 15
+      },
+      {
+        "name": "Shock Boost",
+        "level": 17
+      },
+      {
+        "name": "Sukukaja",
+        "level": 21
+      },
+      {
+        "name": "Diarama",
+        "level": 24
+      },
+      {
+        "name": "Zionga",
+        "level": 28
+      },
+      {
+        "name": "Elec Boost",
+        "level": 32
+      },
+      {
+        "name": "Elec Break",
+        "level": 35
+      },
+      {
+        "name": "Gigantic Fist",
+        "level": 39
+      },
+      {
+        "name": "Mazionga",
+        "level": 42
+      },
+      {
+        "name": "Matarunda",
+        "level": 46
+      },
+      {
+        "name": "Masukukaja",
+        "level": 50
+      },
+      {
+        "name": "Ziodyne",
+        "level": 54
+      },
+      {
+        "name": "Diarahan",
+        "level": 58
+      },
+      {
+        "name": "Evade Ice",
+        "level": 62
+      },
+      {
+        "name": "Maziodyne",
+        "level": 67
+      },
+      {
+        "name": "God's Hand",
+        "level": 72
+      },
+      {
+        "name": "Elec Amp",
+        "level": 75
+      }
+    ],
+    "stats": {
+      "st": 12,
+      "ma": 10,
+      "en": 9,
+      "ag": 11,
+      "lu": 7
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "-",
+      "ic": "w",
+      "el": "s",
+      "wi": "-",
+      "li": "-",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Oberon",
+    "arcana": "Emperor",
+    "level": 16,
+    "inherits": "Fire A",
+    "unlock": "-",
+    "innate": [
+      "Zio",
+      "Media"
+    ],
+    "learned": [
+      {
+        "name": "Mazio",
+        "level": 17
+      },
+      {
+        "name": "Zan-ei",
+        "level": 18
+      },
+      {
+        "name": "Survive Dark",
+        "level": 19
+      },
+      {
+        "name": "Zionga",
+        "level": 21
+      }
+    ],
+    "stats": {
+      "st": 11,
+      "ma": 15,
+      "en": 9,
+      "ag": 12,
+      "lu": 8
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "-",
+      "ic": "w",
+      "el": "n",
+      "wi": "-",
+      "li": "s",
+      "da": "s"
+    }
+  },
+  {
+    "name": "Take-Mikazuchi",
+    "arcana": "Emperor",
+    "level": 23,
+    "inherits": "Elec B",
+    "unlock": "-",
+    "innate": [
+      "Mazio",
+      "Fatal End",
+      "Elec Break"
+    ],
+    "learned": [
+      {
+        "name": "Zionga",
+        "level": 24
+      },
+      {
+        "name": "Auto Tarukaja",
+        "level": 26
+      },
+      {
+        "name": "Getsu-ei",
+        "level": 27
+      },
+      {
+        "name": "Mazionga",
+        "level": 28
+      }
+    ],
+    "stats": {
+      "st": 18,
+      "ma": 17,
+      "en": 13,
+      "ag": 15,
+      "lu": 14
+    },
+    "resists": {
+      "sl": "s",
+      "st": "-",
+      "pi": "-",
+      "fi": "-",
+      "ic": "-",
+      "el": "n",
+      "wi": "w",
+      "li": "-",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Goemon",
+    "arcana": "Emperor",
+    "level": 27,
+    "inherits": "Ice A",
+    "unlock": "DLC",
+    "innate": [
+      "Bufula",
+      "Getsu-ei",
+      "Ice Driver"
+    ],
+    "learned": [
+      {
+        "name": "Shift Boost",
+        "level": 28
+      },
+      {
+        "name": "Counterstrike",
+        "level": 29
+      },
+      {
+        "name": "Blade of Fury",
+        "level": 31
+      },
+      {
+        "name": "Mabufula",
+        "level": 32
+      }
+    ],
+    "stats": {
+      "st": 24,
+      "ma": 16,
+      "en": 18,
+      "ag": 17,
+      "lu": 13
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "w",
+      "ic": "s",
+      "el": "-",
+      "wi": "-",
+      "li": "-",
+      "da": "-"
+    }
+  },
+  {
+    "name": "King Frost",
+    "arcana": "Emperor",
+    "level": 34,
+    "inherits": "Ice A",
+    "unlock": "Request #24",
+    "innate": [
+      "Bufula",
+      "Freeze Boost",
+      "Rakukaja"
+    ],
+    "learned": [
+      {
+        "name": "Mabufula",
+        "level": 35
+      },
+      {
+        "name": "Ice Break",
+        "level": 36
+      },
+      {
+        "name": "Marakukaja",
+        "level": 37
+      },
+      {
+        "name": "Null Ice",
+        "level": 39
+      }
+    ],
+    "stats": {
+      "st": 18,
+      "ma": 31,
+      "en": 26,
+      "ag": 14,
+      "lu": 20
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "w",
+      "ic": "d",
+      "el": "-",
+      "wi": "-",
+      "li": "-",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Naga Raja",
+    "arcana": "Emperor",
+    "level": 43,
+    "inherits": "Ice A",
+    "unlock": "-",
+    "innate": [
+      "Mazionga",
+      "Cruel Attack",
+      "Tentarafoo"
+    ],
+    "learned": [
+      {
+        "name": "Revolution",
+        "level": 44
+      },
+      {
+        "name": "Elec Break",
+        "level": 45
+      },
+      {
+        "name": "Confuse Boost",
+        "level": 46
+      },
+      {
+        "name": "Null Pierce",
+        "level": 48
+      }
+    ],
+    "stats": {
+      "st": 33,
+      "ma": 31,
+      "en": 22,
+      "ag": 27,
+      "lu": 23
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "s",
+      "fi": "w",
+      "ic": "-",
+      "el": "n",
+      "wi": "-",
+      "li": "-",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Kamu Susano-o",
+    "arcana": "Emperor",
+    "level": 47,
+    "inherits": "Ice A",
+    "unlock": "DLC",
+    "innate": [
+      "Ice Age",
+      "Tempest Slash",
+      "Masukukaja"
+    ],
+    "learned": [
+      {
+        "name": "Bufudyne",
+        "level": 48
+      },
+      {
+        "name": "High Counter",
+        "level": 49
+      },
+      {
+        "name": "Shift Amp",
+        "level": 51
+      },
+      {
+        "name": "Vorpal Blade",
+        "level": 53
+      }
+    ],
+    "stats": {
+      "st": 40,
+      "ma": 25,
+      "en": 30,
+      "ag": 30,
+      "lu": 23
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "w",
+      "ic": "n",
+      "el": "-",
+      "wi": "s",
+      "li": "-",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Belphegor",
+    "arcana": "Emperor",
+    "level": 53,
+    "inherits": "Ice D",
+    "unlock": "-",
+    "innate": [
+      "Mabufula",
+      "Maeiga",
+      "Dodge Light"
+    ],
+    "learned": [
+      {
+        "name": "Mudoon",
+        "level": 54
+      },
+      {
+        "name": "Stagnant Air",
+        "level": 55
+      },
+      {
+        "name": "Endure Light",
+        "level": 57
+      },
+      {
+        "name": "Maeigaon",
+        "level": 59
+      }
+    ],
+    "stats": {
+      "st": 34,
+      "ma": 43,
+      "en": 38,
+      "ag": 28,
+      "lu": 29
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "w",
+      "ic": "s",
+      "el": "s",
+      "wi": "-",
+      "li": "w",
+      "da": "d"
+    }
+  },
+  {
+    "name": "Barong",
+    "arcana": "Emperor",
+    "level": 63,
+    "inherits": "Elec A",
+    "unlock": "-",
+    "innate": [
+      "Ziodyne",
+      "Elec Boost",
+      "Elec Break"
+    ],
+    "learned": [
+      {
+        "name": "Maziodyne",
+        "level": 64
+      },
+      {
+        "name": "Eerie Sound",
+        "level": 65
+      },
+      {
+        "name": "Auto Masuku",
+        "level": 67
+      },
+      {
+        "name": "Drain Elec",
+        "level": 69
+      }
+    ],
+    "stats": {
+      "st": 43,
+      "ma": 55,
+      "en": 41,
+      "ag": 31,
+      "lu": 32
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "-",
+      "ic": "-",
+      "el": "n",
+      "wi": "w",
+      "li": "n",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Odin",
+    "arcana": "Emperor",
+    "level": 74,
+    "inherits": "Elec A",
+    "unlock": "Emperor Rank 10",
+    "innate": [
+      "Maziodyne",
+      "Primal Force",
+      "Marakunda"
+    ],
+    "learned": [
+      {
+        "name": "Thunder Reign",
+        "level": 75
+      },
+      {
+        "name": "Elec Amp",
+        "level": 76
+      },
+      {
+        "name": "Concentrate",
+        "level": 78
+      },
+      {
+        "name": "Spell Master",
+        "level": 80
+      }
+    ],
+    "stats": {
+      "st": 44,
+      "ma": 63,
+      "en": 42,
+      "ag": 46,
+      "lu": 49
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "-",
+      "ic": "-",
+      "el": "d",
+      "wi": "w",
+      "li": "-",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Omoikane",
+    "arcana": "Hierophant",
+    "level": 7,
+    "inherits": "Elec L",
+    "unlock": "-",
+    "innate": [
+      "Zio",
+      "Dia"
+    ],
+    "learned": [
+      {
+        "name": "Rebellion",
+        "level": 8
+      },
+      {
+        "name": "Resist Shock",
+        "level": 10
+      },
+      {
+        "name": "Auto Rakukaja",
+        "level": 12
+      }
+    ],
+    "stats": {
+      "st": 4,
+      "ma": 8,
+      "en": 6,
+      "ag": 4,
+      "lu": 6
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "-",
+      "ic": "-",
+      "el": "s",
+      "wi": "-",
+      "li": "-",
+      "da": "w"
+    }
+  },
+  {
+    "name": "Berith",
+    "arcana": "Hierophant",
+    "level": 13,
+    "inherits": "Wind A",
+    "unlock": "-",
+    "innate": [
+      "Single Shot",
+      "Agi",
+      "Rakukaja"
+    ],
+    "learned": [
+      {
+        "name": "Power Slash",
+        "level": 14
+      },
+      {
+        "name": "Dodge Fire",
+        "level": 16
+      },
+      {
+        "name": "Assault Dive",
+        "level": 18
+      }
+    ],
+    "stats": {
+      "st": 12,
+      "ma": 7,
+      "en": 10,
+      "ag": 11,
+      "lu": 6
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "s",
+      "ic": "-",
+      "el": "w",
+      "wi": "s",
+      "li": "-",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Shiisaa",
+    "arcana": "Hierophant",
+    "level": 23,
+    "inherits": "Ice L",
+    "unlock": "-",
+    "innate": [
+      "Mabufu",
+      "Assault Dive"
+    ],
+    "learned": [
+      {
+        "name": "Rakukaja",
+        "level": 24
+      },
+      {
+        "name": "Ice Boost",
+        "level": 26
+      },
+      {
+        "name": "Dodge Fire",
+        "level": 27
+      },
+      {
+        "name": "Herculean Strike",
+        "level": 29
+      }
+    ],
+    "stats": {
+      "st": 15,
+      "ma": 15,
+      "en": 19,
+      "ag": 16,
+      "lu": 11
+    },
+    "resists": {
+      "sl": "-",
+      "st": "s",
+      "pi": "-",
+      "fi": "w",
+      "ic": "n",
+      "el": "-",
+      "wi": "-",
+      "li": "s",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Flauros",
+    "arcana": "Hierophant",
+    "level": 33,
+    "inherits": "Fire A",
+    "unlock": "-",
+    "innate": [
+      "Agilao",
+      "Swift Strike",
+      "Auto Sukukaja"
+    ],
+    "learned": [
+      {
+        "name": "Crit Rate Boost",
+        "level": 34
+      },
+      {
+        "name": "Apt Pupil",
+        "level": 35
+      },
+      {
+        "name": "Herculean Strike",
+        "level": 36
+      },
+      {
+        "name": "Evade Wind",
+        "level": 38
+      }
+    ],
+    "stats": {
+      "st": 27,
+      "ma": 25,
+      "en": 20,
+      "ag": 18,
+      "lu": 16
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "n",
+      "ic": "w",
+      "el": "-",
+      "wi": "s",
+      "li": "-",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Castor",
+    "arcana": "Hierophant",
+    "level": 39,
+    "inherits": "Strike A",
+    "unlock": "Shinjiro's initial persona",
+    "innate": [
+      "Fatal End",
+      "Blade of Fury",
+      "Heat Wave",
+      "Bloody Charge",
+      "Endure"
+    ],
+    "learned": [
+      {
+        "name": "Counterstrike",
+        "level": 41
+      },
+      {
+        "name": "Regenerate 3",
+        "level": 44
+      },
+      {
+        "name": "Deathbound",
+        "level": 46
+      },
+      {
+        "name": "High Counter",
+        "level": 51
+      },
+      {
+        "name": "Brave Blade",
+        "level": 55
+      },
+      {
+        "name": "Debilitate",
+        "level": 59
+      },
+      {
+        "name": "God's Hand",
+        "level": 63
+      },
+      {
+        "name": "Akasha Arts",
+        "level": 66
+      },
+      {
+        "name": "Firm Stance",
+        "level": 70
+      }
+    ],
+    "stats": {
+      "st": 42,
+      "ma": 18,
+      "en": 37,
+      "ag": 23,
+      "lu": 17
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "-",
+      "ic": "-",
+      "el": "-",
+      "wi": "-",
+      "li": "-",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Thoth",
+    "arcana": "Hierophant",
+    "level": 40,
+    "inherits": "Lidark A",
+    "unlock": "Request #78",
+    "innate": [
+      "Zionga",
+      "Mahama",
+      "Diarama"
+    ],
+    "learned": [
+      {
+        "name": "Mazionga",
+        "level": 41
+      },
+      {
+        "name": "Soul Shift",
+        "level": 43
+      },
+      {
+        "name": "Megido",
+        "level": 44
+      },
+      {
+        "name": "Concentrate",
+        "level": 45
+      }
+    ],
+    "stats": {
+      "st": 20,
+      "ma": 40,
+      "en": 20,
+      "ag": 25,
+      "lu": 25
+    },
+    "resists": {
+      "sl": "-",
+      "st": "w",
+      "pi": "-",
+      "fi": "-",
+      "ic": "-",
+      "el": "n",
+      "wi": "-",
+      "li": "n",
+      "da": "w"
+    }
+  },
+  {
+    "name": "Mishaguji",
+    "arcana": "Hierophant",
+    "level": 48,
+    "inherits": "Fire A",
+    "unlock": "-",
+    "innate": [
+      "Mazionga",
+      "Deathbound",
+      "Marin Karin"
+    ],
+    "learned": [
+      {
+        "name": "Ziodyne",
+        "level": 49
+      },
+      {
+        "name": "Matarukaja",
+        "level": 50
+      },
+      {
+        "name": "Vile Assault",
+        "level": 52
+      },
+      {
+        "name": "Null Strike",
+        "level": 54
+      }
+    ],
+    "stats": {
+      "st": 36,
+      "ma": 35,
+      "en": 30,
+      "ag": 24,
+      "lu": 26
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "-",
+      "ic": "w",
+      "el": "n",
+      "wi": "-",
+      "li": "-",
+      "da": "n"
+    }
+  },
+  {
+    "name": "Daisoujou",
+    "arcana": "Hierophant",
+    "level": 59,
+    "inherits": "Almighty",
+    "unlock": "-",
+    "innate": [
+      "Hamaon",
+      "Diarahan",
+      "Growth 3"
+    ],
+    "learned": [
+      {
+        "name": "Samsara",
+        "level": 60
+      },
+      {
+        "name": "Invigorate 3",
+        "level": 61
+      },
+      {
+        "name": "Hama Boost",
+        "level": 63
+      },
+      {
+        "name": "Null Dark",
+        "level": 65
+      }
+    ],
+    "stats": {
+      "st": 33,
+      "ma": 49,
+      "en": 38,
+      "ag": 31,
+      "lu": 42
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "-",
+      "ic": "-",
+      "el": "-",
+      "wi": "-",
+      "li": "n",
+      "da": "w"
+    }
+  },
+  {
+    "name": "Kohryu",
+    "arcana": "Hierophant",
+    "level": 71,
+    "inherits": "Light A",
+    "unlock": "Hierophant Rank 10",
+    "innate": [
+      "Makougaon",
+      "Mediarahan",
+      "Invigorate 3"
+    ],
+    "learned": [
+      {
+        "name": "Concentrate",
+        "level": 73
+      },
+      {
+        "name": "Makarakarn",
+        "level": 74
+      },
+      {
+        "name": "Tetrakarn",
+        "level": 75
+      },
+      {
+        "name": "Spell Master",
+        "level": 77
+      }
+    ],
+    "stats": {
+      "st": 44,
+      "ma": 53,
+      "en": 58,
+      "ag": 31,
+      "lu": 40
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "-",
+      "ic": "-",
+      "el": "r",
+      "wi": "-",
+      "li": "n",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Io",
+    "arcana": "Lovers",
+    "level": 1,
+    "inherits": "Wind A",
+    "unlock": "Yukari's initial persona",
+    "innate": [
+      "Garu",
+      "Dia"
+    ],
+    "learned": [
+      {
+        "name": "Patra",
+        "level": 5
+      },
+      {
+        "name": "Pulinpa",
+        "level": 8
+      },
+      {
+        "name": "Media",
+        "level": 11
+      },
+      {
+        "name": "Magaru",
+        "level": 14
+      },
+      {
+        "name": "Sukunda",
+        "level": 17
+      },
+      {
+        "name": "Diarama",
+        "level": 21
+      },
+      {
+        "name": "Garula",
+        "level": 24
+      },
+      {
+        "name": "Recarm",
+        "level": 27
+      },
+      {
+        "name": "Wind Break",
+        "level": 30
+      },
+      {
+        "name": "Me Patra",
+        "level": 33
+      },
+      {
+        "name": "Magarula",
+        "level": 37
+      },
+      {
+        "name": "Mediarama",
+        "level": 40
+      },
+      {
+        "name": "Poison Mist",
+        "level": 43
+      },
+      {
+        "name": "Amrita Drop",
+        "level": 46
+      },
+      {
+        "name": "Garudyne",
+        "level": 50
+      },
+      {
+        "name": "Diarahan",
+        "level": 53
+      },
+      {
+        "name": "Samarecarm",
+        "level": 56
+      },
+      {
+        "name": "Masukunda",
+        "level": 59
+      },
+      {
+        "name": "Amrita Shower",
+        "level": 62
+      },
+      {
+        "name": "Magarudyne",
+        "level": 66
+      },
+      {
+        "name": "Mediarahan",
+        "level": 70
+      },
+      {
+        "name": "Wind Amp",
+        "level": 74
+      }
+    ],
+    "stats": {
+      "st": 2,
+      "ma": 3,
+      "en": 1,
+      "ag": 2,
+      "lu": 2
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "-",
+      "ic": "-",
+      "el": "w",
+      "wi": "s",
+      "li": "-",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Pixie",
+    "arcana": "Lovers",
+    "level": 2,
+    "inherits": "Recovery",
+    "unlock": "-",
+    "innate": [
+      "Dia",
+      "Pulinpa"
+    ],
+    "learned": [
+      {
+        "name": "Zio",
+        "level": 4
+      },
+      {
+        "name": "Tarukaja",
+        "level": 5
+      },
+      {
+        "name": "Resist Confuse",
+        "level": 6
+      }
+    ],
+    "stats": {
+      "st": 2,
+      "ma": 2,
+      "en": 2,
+      "ag": 4,
+      "lu": 3
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "-",
+      "ic": "w",
+      "el": "s",
+      "wi": "-",
+      "li": "-",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Silky",
+    "arcana": "Lovers",
+    "level": 5,
+    "inherits": "Ice A",
+    "unlock": "-",
+    "innate": [
+      "Bewilder",
+      "Bufu"
+    ],
+    "learned": [
+      {
+        "name": "Dia",
+        "level": 6
+      },
+      {
+        "name": "Baisudi",
+        "level": 7
+      },
+      {
+        "name": "Sharp Student",
+        "level": 9
+      }
+    ],
+    "stats": {
+      "st": 3,
+      "ma": 7,
+      "en": 3,
+      "ag": 4,
+      "lu": 5
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "w",
+      "ic": "s",
+      "el": "w",
+      "wi": "-",
+      "li": "-",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Tam Lin",
+    "arcana": "Lovers",
+    "level": 13,
+    "inherits": "Light A",
+    "unlock": "-",
+    "innate": [
+      "Power Slash",
+      "Zio",
+      "Sukukaja"
+    ],
+    "learned": [
+      {
+        "name": "Fatal End",
+        "level": 15
+      },
+      {
+        "name": "Mazio",
+        "level": 17
+      },
+      {
+        "name": "Survive Dark",
+        "level": 18
+      }
+    ],
+    "stats": {
+      "st": 12,
+      "ma": 11,
+      "en": 8,
+      "ag": 10,
+      "lu": 5
+    },
+    "resists": {
+      "sl": "s",
+      "st": "-",
+      "pi": "-",
+      "fi": "-",
+      "ic": "-",
+      "el": "n",
+      "wi": "-",
+      "li": "s",
+      "da": "w"
+    }
+  },
+  {
+    "name": "Carmen",
+    "arcana": "Lovers",
+    "level": 19,
+    "inherits": "Fire A",
+    "unlock": "DLC",
+    "innate": [
+      "Agilao",
+      "Tarunda",
+      "Fire Driver"
+    ],
+    "learned": [
+      {
+        "name": "Sexy Dance",
+        "level": 20
+      },
+      {
+        "name": "Diarama",
+        "level": 21
+      },
+      {
+        "name": "Charm Boost",
+        "level": 22
+      },
+      {
+        "name": "Maragion",
+        "level": 24
+      }
+    ],
+    "stats": {
+      "st": 8,
+      "ma": 18,
+      "en": 12,
+      "ag": 14,
+      "lu": 12
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "s",
+      "ic": "w",
+      "el": "-",
+      "wi": "-",
+      "li": "-",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Narcissus",
+    "arcana": "Lovers",
+    "level": 23,
+    "inherits": "Ailment",
+    "unlock": "-",
+    "innate": [
+      "Marin Karin",
+      "Charm Boost",
+      "Magaru"
+    ],
+    "learned": [
+      {
+        "name": "Sexy Dance",
+        "level": 24
+      },
+      {
+        "name": "Sharp Student",
+        "level": 25
+      },
+      {
+        "name": "Growth 1",
+        "level": 27
+      },
+      {
+        "name": "Dodge Slash",
+        "level": 28
+      }
+    ],
+    "stats": {
+      "st": 12,
+      "ma": 18,
+      "en": 10,
+      "ag": 17,
+      "lu": 20
+    },
+    "resists": {
+      "sl": "w",
+      "st": "-",
+      "pi": "-",
+      "fi": "-",
+      "ic": "s",
+      "el": "s",
+      "wi": "s",
+      "li": "-",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Queen Medb",
+    "arcana": "Lovers",
+    "level": 28,
+    "inherits": "Lidark A",
+    "unlock": "-",
+    "innate": [
+      "Me Patra",
+      "Mazio",
+      "Maragi"
+    ],
+    "learned": [
+      {
+        "name": "Multi-Target Boost",
+        "level": 29
+      },
+      {
+        "name": "Dodge Strike",
+        "level": 30
+      },
+      {
+        "name": "Dodge Pierce",
+        "level": 31
+      },
+      {
+        "name": "Matarunda",
+        "level": 33
+      }
+    ],
+    "stats": {
+      "st": 14,
+      "ma": 26,
+      "en": 15,
+      "ag": 19,
+      "lu": 17
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "s",
+      "ic": "-",
+      "el": "n",
+      "wi": "w",
+      "li": "-",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Saki Mitama",
+    "arcana": "Lovers",
+    "level": 36,
+    "inherits": "Recovery",
+    "unlock": "-",
+    "innate": [
+      "Diarama",
+      "Mabufu",
+      "Ice Break"
+    ],
+    "learned": [
+      {
+        "name": "Mediarama",
+        "level": 37
+      },
+      {
+        "name": "Dekunda",
+        "level": 38
+      },
+      {
+        "name": "Null Shock",
+        "level": 39
+      },
+      {
+        "name": "Divine Grace",
+        "level": 41
+      }
+    ],
+    "stats": {
+      "st": 16,
+      "ma": 30,
+      "en": 20,
+      "ag": 22,
+      "lu": 28
+    },
+    "resists": {
+      "sl": "-",
+      "st": "w",
+      "pi": "-",
+      "fi": "s",
+      "ic": "s",
+      "el": "s",
+      "wi": "s",
+      "li": "-",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Hecate",
+    "arcana": "Lovers",
+    "level": 42,
+    "inherits": "Fire A",
+    "unlock": "DLC",
+    "innate": [
+      "Blazing Hell",
+      "Sexy Dance",
+      "Matarunda"
+    ],
+    "learned": [
+      {
+        "name": "Stagnant Air",
+        "level": 43
+      },
+      {
+        "name": "Agidyne",
+        "level": 44
+      },
+      {
+        "name": "Concentrate",
+        "level": 46
+      },
+      {
+        "name": "Drain Fire",
+        "level": 48
+      }
+    ],
+    "stats": {
+      "st": 22,
+      "ma": 35,
+      "en": 24,
+      "ag": 26,
+      "lu": 26
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "n",
+      "ic": "w",
+      "el": "s",
+      "wi": "-",
+      "li": "-",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Titania",
+    "arcana": "Lovers",
+    "level": 49,
+    "inherits": "Lidark A",
+    "unlock": "-",
+    "innate": [
+      "Bufudyne",
+      "Mabufula"
+    ],
+    "learned": [
+      {
+        "name": "Magarula",
+        "level": 50
+      },
+      {
+        "name": "Freeze Boost",
+        "level": 51
+      },
+      {
+        "name": "Concentrate",
+        "level": 53
+      },
+      {
+        "name": "Mabufudyne",
+        "level": 55
+      }
+    ],
+    "stats": {
+      "st": 19,
+      "ma": 45,
+      "en": 23,
+      "ag": 34,
+      "lu": 36
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "w",
+      "ic": "n",
+      "el": "-",
+      "wi": "-",
+      "li": "s",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Raphael",
+    "arcana": "Lovers",
+    "level": 60,
+    "inherits": "Wind L",
+    "unlock": "-",
+    "innate": [
+      "Tempest Slash",
+      "Mediarama",
+      "Dekaja"
+    ],
+    "learned": [
+      {
+        "name": "Auto Maraku",
+        "level": 61
+      },
+      {
+        "name": "Magarudyne",
+        "level": 62
+      },
+      {
+        "name": "Angelic Grace",
+        "level": 64
+      },
+      {
+        "name": "Heat Riser",
+        "level": 66
+      }
+    ],
+    "stats": {
+      "st": 46,
+      "ma": 42,
+      "en": 37,
+      "ag": 31,
+      "lu": 40
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "s",
+      "ic": "-",
+      "el": "w",
+      "wi": "n",
+      "li": "n",
+      "da": "w"
+    }
+  },
+  {
+    "name": "Cybele",
+    "arcana": "Lovers",
+    "level": 67,
+    "inherits": "Wind A",
+    "unlock": "Lovers Rank 10",
+    "innate": [
+      "Makougaon",
+      "Garudyne",
+      "Diarahan"
+    ],
+    "learned": [
+      {
+        "name": "Mediarahan",
+        "level": 68
+      },
+      {
+        "name": "Auto Maraku",
+        "level": 69
+      },
+      {
+        "name": "Light Amp",
+        "level": 71
+      },
+      {
+        "name": "Spell Master",
+        "level": 73
+      }
+    ],
+    "stats": {
+      "st": 39,
+      "ma": 54,
+      "en": 40,
+      "ag": 42,
+      "lu": 45
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "s",
+      "ic": "n",
+      "el": "w",
+      "wi": "-",
+      "li": "s",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Ara Mitama",
+    "arcana": "Chariot",
+    "level": 6,
+    "inherits": "Elec A",
+    "unlock": "-",
+    "innate": [
+      "Bash",
+      "Rakukaja",
+      "Provoke"
+    ],
+    "learned": [
+      {
+        "name": "Agi",
+        "level": 7
+      },
+      {
+        "name": "Rakunda",
+        "level": 8
+      },
+      {
+        "name": "Rage Boost",
+        "level": 10
+      }
+    ],
+    "stats": {
+      "st": 8,
+      "ma": 3,
+      "en": 4,
+      "ag": 5,
+      "lu": 5
+    },
+    "resists": {
+      "sl": "-",
+      "st": "s",
+      "pi": "-",
+      "fi": "s",
+      "ic": "-",
+      "el": "-",
+      "wi": "w",
+      "li": "-",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Chimera",
+    "arcana": "Chariot",
+    "level": 9,
+    "inherits": "Fire B",
+    "unlock": "-",
+    "innate": [
+      "Power Slash",
+      "Bewilder"
+    ],
+    "learned": [
+      {
+        "name": "Agi",
+        "level": 10
+      },
+      {
+        "name": "Sonic Punch",
+        "level": 11
+      },
+      {
+        "name": "Sukunda",
+        "level": 12
+      },
+      {
+        "name": "Auto Tarukaja",
+        "level": 14
+      }
+    ],
+    "stats": {
+      "st": 8,
+      "ma": 4,
+      "en": 12,
+      "ag": 4,
+      "lu": 6
+    },
+    "resists": {
+      "sl": "-",
+      "st": "s",
+      "pi": "-",
+      "fi": "s",
+      "ic": "-",
+      "el": "-",
+      "wi": "-",
+      "li": "-",
+      "da": "w"
+    }
+  },
+  {
+    "name": "Zouchouten",
+    "arcana": "Chariot",
+    "level": 14,
+    "inherits": "Elec B",
+    "unlock": "-",
+    "innate": [
+      "Bash",
+      "Zio",
+      "Crit Rate Boost"
+    ],
+    "learned": [
+      {
+        "name": "Auto Tarukaja",
+        "level": 15
+      },
+      {
+        "name": "Assault Dive",
+        "level": 16
+      },
+      {
+        "name": "Rebellion",
+        "level": 18
+      },
+      {
+        "name": "Swift Strike",
+        "level": 19
+      }
+    ],
+    "stats": {
+      "st": 14,
+      "ma": 7,
+      "en": 13,
+      "ag": 6,
+      "lu": 10
+    },
+    "resists": {
+      "sl": "-",
+      "st": "s",
+      "pi": "-",
+      "fi": "-",
+      "ic": "-",
+      "el": "-",
+      "wi": "w",
+      "li": "-",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Captain Kidd",
+    "arcana": "Chariot",
+    "level": 18,
+    "inherits": "Elec A",
+    "unlock": "DLC",
+    "innate": [
+      "Mazio",
+      "Assault Dive",
+      "Elec Driver"
+    ],
+    "learned": [
+      {
+        "name": "Tarukaja",
+        "level": 19
+      },
+      {
+        "name": "Shock Boost",
+        "level": 20
+      },
+      {
+        "name": "Zionga",
+        "level": 21
+      },
+      {
+        "name": "Swift Strike",
+        "level": 23
+      }
+    ],
+    "stats": {
+      "st": 14,
+      "ma": 8,
+      "en": 16,
+      "ag": 12,
+      "lu": 11
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "-",
+      "ic": "-",
+      "el": "s",
+      "wi": "w",
+      "li": "-",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Mithras",
+    "arcana": "Chariot",
+    "level": 24,
+    "inherits": "Wind A",
+    "unlock": "-",
+    "innate": [
+      "Makouha",
+      "Zan-ei",
+      "Rakunda"
+    ],
+    "learned": [
+      {
+        "name": "Agilao",
+        "level": 25
+      },
+      {
+        "name": "Hama",
+        "level": 26
+      },
+      {
+        "name": "Tentarafoo",
+        "level": 27
+      },
+      {
+        "name": "Swift Strike",
+        "level": 29
+      }
+    ],
+    "stats": {
+      "st": 16,
+      "ma": 19,
+      "en": 15,
+      "ag": 14,
+      "lu": 15
+    },
+    "resists": {
+      "sl": "s",
+      "st": "-",
+      "pi": "-",
+      "fi": "d",
+      "ic": "-",
+      "el": "w",
+      "wi": "-",
+      "li": "-",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Palladion",
+    "arcana": "Chariot",
+    "level": 27,
+    "inherits": "Pierce A",
+    "unlock": "Aigis's initial persona",
+    "innate": [
+      "Arrow Rain",
+      "Swift Strike",
+      "Tarukaja",
+      "Rakukaja",
+      "Dekunda"
+    ],
+    "learned": [
+      {
+        "name": "Cruel Attack",
+        "level": 30
+      },
+      {
+        "name": "Diarama",
+        "level": 33
+      },
+      {
+        "name": "Fast Heal",
+        "level": 37
+      },
+      {
+        "name": "Marakukaja",
+        "level": 40
+      },
+      {
+        "name": "Myriad Arrows",
+        "level": 43
+      },
+      {
+        "name": "Null Dizzy",
+        "level": 46
+      },
+      {
+        "name": "Matarukaja",
+        "level": 49
+      },
+      {
+        "name": "Heat Wave",
+        "level": 53
+      },
+      {
+        "name": "Diarahan",
+        "level": 56
+      },
+      {
+        "name": "Insta-Heal",
+        "level": 60
+      },
+      {
+        "name": "Primal Force",
+        "level": 64
+      },
+      {
+        "name": "Enduring Soul",
+        "level": 68
+      },
+      {
+        "name": "Akasha Arts",
+        "level": 72
+      },
+      {
+        "name": "Resist Phys",
+        "level": 76
+      }
+    ],
+    "stats": {
+      "st": 21,
+      "ma": 15,
+      "en": 24,
+      "ag": 15,
+      "lu": 13
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "s",
+      "fi": "-",
+      "ic": "-",
+      "el": "w",
+      "wi": "-",
+      "li": "-",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Oni",
+    "arcana": "Chariot",
+    "level": 31,
+    "inherits": "Slash B",
+    "unlock": "-",
+    "innate": [
+      "Bash",
+      "Counter",
+      "Regenerate 1"
+    ],
+    "learned": [
+      {
+        "name": "Swift Strike",
+        "level": 32
+      },
+      {
+        "name": "Anti-Electric Master",
+        "level": 33
+      },
+      {
+        "name": "Counterstrike",
+        "level": 34
+      },
+      {
+        "name": "Dizzy Boost",
+        "level": 36
+      }
+    ],
+    "stats": {
+      "st": 30,
+      "ma": 13,
+      "en": 26,
+      "ag": 21,
+      "lu": 19
+    },
+    "resists": {
+      "sl": "-",
+      "st": "s",
+      "pi": "-",
+      "fi": "-",
+      "ic": "-",
+      "el": "-",
+      "wi": "-",
+      "li": "-",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Seiten Taisei",
+    "arcana": "Chariot",
+    "level": 40,
+    "inherits": "Elec A",
+    "unlock": "DLC",
+    "innate": [
+      "Wild Thunder",
+      "Deathbound",
+      "Auto Tarukaja"
+    ],
+    "learned": [
+      {
+        "name": "Auto Rebellion",
+        "level": 41
+      },
+      {
+        "name": "Charge",
+        "level": 43
+      },
+      {
+        "name": "Gigantic Fist",
+        "level": 44
+      },
+      {
+        "name": "Auto Mataru",
+        "level": 46
+      }
+    ],
+    "stats": {
+      "st": 30,
+      "ma": 20,
+      "en": 33,
+      "ag": 24,
+      "lu": 20
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "s",
+      "ic": "-",
+      "el": "n",
+      "wi": "w",
+      "li": "-",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Shiki-Ouji",
+    "arcana": "Chariot",
+    "level": 45,
+    "inherits": "Ice A",
+    "unlock": "-",
+    "innate": [
+      "Torrent Shot",
+      "Dekaja",
+      "Kouga"
+    ],
+    "learned": [
+      {
+        "name": "Tetrakarn",
+        "level": 46
+      },
+      {
+        "name": "Matarukaja",
+        "level": 47
+      },
+      {
+        "name": "Evade Wind",
+        "level": 49
+      },
+      {
+        "name": "Null Fire",
+        "level": 51
+      }
+    ],
+    "stats": {
+      "st": 33,
+      "ma": 28,
+      "en": 28,
+      "ag": 25,
+      "lu": 28
+    },
+    "resists": {
+      "sl": "-",
+      "st": "r",
+      "pi": "n",
+      "fi": "w",
+      "ic": "-",
+      "el": "-",
+      "wi": "w",
+      "li": "s",
+      "da": "s"
+    }
+  },
+  {
+    "name": "Koumokuten",
+    "arcana": "Chariot",
+    "level": 52,
+    "inherits": "Wind B",
+    "unlock": "-",
+    "innate": [
+      "Herculean Strike",
+      "Magarula",
+      "Masukukaja"
+    ],
+    "learned": [
+      {
+        "name": "Gigantic Fist",
+        "level": 53
+      },
+      {
+        "name": "Auto Tarukaja",
+        "level": 54
+      },
+      {
+        "name": "Vile Assault",
+        "level": 56
+      },
+      {
+        "name": "Enduring Soul",
+        "level": 57
+      }
+    ],
+    "stats": {
+      "st": 40,
+      "ma": 35,
+      "en": 40,
+      "ag": 25,
+      "lu": 29
+    },
+    "resists": {
+      "sl": "-",
+      "st": "s",
+      "pi": "s",
+      "fi": "-",
+      "ic": "-",
+      "el": "w",
+      "wi": "n",
+      "li": "-",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Thor",
+    "arcana": "Chariot",
+    "level": 64,
+    "inherits": "Elec A",
+    "unlock": "Chariot Rank 10",
+    "innate": [
+      "Ziodyne",
+      "Maziodyne",
+      "Gigantic Fist"
+    ],
+    "learned": [
+      {
+        "name": "High Counter",
+        "level": 66
+      },
+      {
+        "name": "Elec Amp",
+        "level": 68
+      },
+      {
+        "name": "God's Hand",
+        "level": 71
+      }
+    ],
+    "stats": {
+      "st": 54,
+      "ma": 50,
+      "en": 42,
+      "ag": 30,
+      "lu": 35
+    },
+    "resists": {
+      "sl": "-",
+      "st": "n",
+      "pi": "-",
+      "fi": "-",
+      "ic": "-",
+      "el": "n",
+      "wi": "w",
+      "li": "-",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Angel",
+    "arcana": "Justice",
+    "level": 4,
+    "inherits": "Light A",
+    "unlock": "-",
+    "innate": [
+      "Garu",
+      "Sukukaja"
+    ],
+    "learned": [
+      {
+        "name": "Single Shot",
+        "level": 5
+      },
+      {
+        "name": "Patra",
+        "level": 6
+      },
+      {
+        "name": "Resist Charm",
+        "level": 8
+      }
+    ],
+    "stats": {
+      "st": 4,
+      "ma": 5,
+      "en": 3,
+      "ag": 4,
+      "lu": 3
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "-",
+      "ic": "-",
+      "el": "s",
+      "wi": "-",
+      "li": "s",
+      "da": "w"
+    }
+  },
+  {
+    "name": "Archangel",
+    "arcana": "Justice",
+    "level": 10,
+    "inherits": "Light A",
+    "unlock": "-",
+    "innate": [
+      "Kouha",
+      "Single Shot",
+      "Baisudi"
+    ],
+    "learned": [
+      {
+        "name": "Sukukaja",
+        "level": 11
+      },
+      {
+        "name": "Holy Arrow",
+        "level": 13
+      },
+      {
+        "name": "Apt Pupil",
+        "level": 15
+      }
+    ],
+    "stats": {
+      "st": 8,
+      "ma": 8,
+      "en": 8,
+      "ag": 7,
+      "lu": 6
+    },
+    "resists": {
+      "sl": "s",
+      "st": "-",
+      "pi": "-",
+      "fi": "-",
+      "ic": "-",
+      "el": "w",
+      "wi": "-",
+      "li": "n",
+      "da": "w"
+    }
+  },
+  {
+    "name": "Principality",
+    "arcana": "Justice",
+    "level": 16,
+    "inherits": "Light A",
+    "unlock": "-",
+    "innate": [
+      "Hama",
+      "Kouha",
+      "Holy Arrow"
+    ],
+    "learned": [
+      {
+        "name": "Recarm",
+        "level": 18
+      },
+      {
+        "name": "Dodge Elec",
+        "level": 19
+      },
+      {
+        "name": "Mahama",
+        "level": 21
+      }
+    ],
+    "stats": {
+      "st": 11,
+      "ma": 13,
+      "en": 7,
+      "ag": 12,
+      "lu": 12
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "s",
+      "ic": "-",
+      "el": "-",
+      "wi": "-",
+      "li": "n",
+      "da": "w"
+    }
+  },
+  {
+    "name": "Power",
+    "arcana": "Justice",
+    "level": 25,
+    "inherits": "Light A",
+    "unlock": "-",
+    "innate": [
+      "Hama",
+      "Magaru",
+      "Arrow Rain"
+    ],
+    "learned": [
+      {
+        "name": "Mahama",
+        "level": 26
+      },
+      {
+        "name": "Torrent Shot",
+        "level": 27
+      },
+      {
+        "name": "Dodge Dark",
+        "level": 29
+      },
+      {
+        "name": "Revolution",
+        "level": 30
+      }
+    ],
+    "stats": {
+      "st": 20,
+      "ma": 16,
+      "en": 15,
+      "ag": 16,
+      "lu": 15
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "s",
+      "fi": "-",
+      "ic": "-",
+      "el": "-",
+      "wi": "s",
+      "li": "n",
+      "da": "w"
+    }
+  },
+  {
+    "name": "Virtue",
+    "arcana": "Justice",
+    "level": 32,
+    "inherits": "Light A",
+    "unlock": "-",
+    "innate": [
+      "Magaru",
+      "Kouga"
+    ],
+    "learned": [
+      {
+        "name": "Null Poison",
+        "level": 33
+      },
+      {
+        "name": "Mahama",
+        "level": 34
+      },
+      {
+        "name": "Light Boost",
+        "level": 35
+      },
+      {
+        "name": "Makouga",
+        "level": 37
+      }
+    ],
+    "stats": {
+      "st": 21,
+      "ma": 24,
+      "en": 15,
+      "ag": 22,
+      "lu": 22
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "-",
+      "ic": "-",
+      "el": "-",
+      "wi": "s",
+      "li": "r",
+      "da": "w"
+    }
+  },
+  {
+    "name": "Robin Hood",
+    "arcana": "Justice",
+    "level": 37,
+    "inherits": "Light A",
+    "unlock": "DLC",
+    "innate": [
+      "Kouga",
+      "Eiga",
+      "Light Driver"
+    ],
+    "learned": [
+      {
+        "name": "Megido",
+        "level": 38
+      },
+      {
+        "name": "Resist Ailments",
+        "level": 40
+      },
+      {
+        "name": "Kougaon",
+        "level": 41
+      },
+      {
+        "name": "Eigaon",
+        "level": 42
+      }
+    ],
+    "stats": {
+      "st": 25,
+      "ma": 27,
+      "en": 22,
+      "ag": 24,
+      "lu": 20
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "-",
+      "ic": "-",
+      "el": "-",
+      "wi": "-",
+      "li": "s",
+      "da": "w"
+    }
+  },
+  {
+    "name": "Nemesis",
+    "arcana": "Justice",
+    "level": 37,
+    "inherits": "Light A",
+    "unlock": "Ken's initial persona",
+    "innate": [
+      "Zionga",
+      "Kougaon",
+      "Mediarama",
+      "Makarakarn",
+      "Dekaja"
+    ],
+    "learned": [
+      {
+        "name": "Makouga",
+        "level": 38
+      },
+      {
+        "name": "Tetrakarn",
+        "level": 42
+      },
+      {
+        "name": "Samarecarm",
+        "level": 47
+      },
+      {
+        "name": "Vile Assault",
+        "level": 51
+      },
+      {
+        "name": "Ziodyne",
+        "level": 55
+      },
+      {
+        "name": "Mahamaon",
+        "level": 60
+      },
+      {
+        "name": "Mediarahan",
+        "level": 64
+      },
+      {
+        "name": "Makougaon",
+        "level": 68
+      },
+      {
+        "name": "Light Amp",
+        "level": 72
+      },
+      {
+        "name": "Heat Riser",
+        "level": 76
+      }
+    ],
+    "stats": {
+      "st": 19,
+      "ma": 28,
+      "en": 23,
+      "ag": 25,
+      "lu": 23
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "-",
+      "ic": "-",
+      "el": "-",
+      "wi": "-",
+      "li": "s",
+      "da": "w"
+    }
+  },
+  {
+    "name": "Dominion",
+    "arcana": "Justice",
+    "level": 42,
+    "inherits": "Wind L",
+    "unlock": "-",
+    "innate": [
+      "Makouga",
+      "Hamaon",
+      "Infuriate"
+    ],
+    "learned": [
+      {
+        "name": "Hama Boost",
+        "level": 43
+      },
+      {
+        "name": "Samarecarm",
+        "level": 44
+      },
+      {
+        "name": "Light Boost",
+        "level": 46
+      },
+      {
+        "name": "Kougaon",
+        "level": 47
+      }
+    ],
+    "stats": {
+      "st": 25,
+      "ma": 32,
+      "en": 24,
+      "ag": 26,
+      "lu": 26
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "-",
+      "ic": "-",
+      "el": "w",
+      "wi": "s",
+      "li": "n",
+      "da": "w"
+    }
+  },
+  {
+    "name": "Throne",
+    "arcana": "Justice",
+    "level": 52,
+    "inherits": "Light A",
+    "unlock": "-",
+    "innate": [
+      "Mahama",
+      "Maragion",
+      "Recarmdra"
+    ],
+    "learned": [
+      {
+        "name": "Samarecarm",
+        "level": 53
+      },
+      {
+        "name": "Kougaon",
+        "level": 54
+      },
+      {
+        "name": "Hama Boost",
+        "level": 55
+      },
+      {
+        "name": "Mahamaon",
+        "level": 57
+      }
+    ],
+    "stats": {
+      "st": 39,
+      "ma": 35,
+      "en": 30,
+      "ag": 30,
+      "lu": 33
+    },
+    "resists": {
+      "sl": "-",
+      "st": "w",
+      "pi": "-",
+      "fi": "n",
+      "ic": "-",
+      "el": "-",
+      "wi": "-",
+      "li": "r",
+      "da": "w"
+    }
+  },
+  {
+    "name": "Loki A",
+    "arcana": "Justice",
+    "level": 60,
+    "inherits": "Dark A",
+    "unlock": "DLC",
+    "innate": [
+      "Rebellion Blade",
+      "Eigaon",
+      "Resist Ailments"
+    ],
+    "learned": [
+      {
+        "name": "Debilitate",
+        "level": 61
+      },
+      {
+        "name": "Evade Light",
+        "level": 62
+      },
+      {
+        "name": "Akasha Arts",
+        "level": 64
+      },
+      {
+        "name": "Megidolaon",
+        "level": 66
+      }
+    ],
+    "stats": {
+      "st": 44,
+      "ma": 42,
+      "en": 33,
+      "ag": 38,
+      "lu": 33
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "s",
+      "ic": "s",
+      "el": "-",
+      "wi": "-",
+      "li": "w",
+      "da": "n"
+    }
+  },
+  {
+    "name": "Melchizedek",
+    "arcana": "Justice",
+    "level": 66,
+    "inherits": "Elec A",
+    "unlock": "Justice Rank 10",
+    "innate": [
+      "Gigantic Fist",
+      "Hamaon",
+      "Revolution"
+    ],
+    "learned": [
+      {
+        "name": "Mahamaon",
+        "level": 67
+      },
+      {
+        "name": "Hama Boost",
+        "level": 69
+      },
+      {
+        "name": "God's Hand",
+        "level": 71
+      },
+      {
+        "name": "Akasha Arts",
+        "level": 73
+      }
+    ],
+    "stats": {
+      "st": 54,
+      "ma": 47,
+      "en": 47,
+      "ag": 35,
+      "lu": 31
+    },
+    "resists": {
+      "sl": "-",
+      "st": "r",
+      "pi": "-",
+      "fi": "-",
+      "ic": "-",
+      "el": "-",
+      "wi": "w",
+      "li": "r",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Onmoraki",
+    "arcana": "Hermit",
+    "level": 8,
+    "inherits": "Dark A",
+    "unlock": "-",
+    "innate": [
+      "Evil Touch",
+      "Tarunda",
+      "Garu"
+    ],
+    "learned": [
+      {
+        "name": "Eiha",
+        "level": 10
+      },
+      {
+        "name": "Growth 1",
+        "level": 11
+      },
+      {
+        "name": "Magaru",
+        "level": 13
+      }
+    ],
+    "stats": {
+      "st": 4,
+      "ma": 7,
+      "en": 6,
+      "ag": 10,
+      "lu": 4
+    },
+    "resists": {
+      "sl": "w",
+      "st": "-",
+      "pi": "-",
+      "fi": "s",
+      "ic": "-",
+      "el": "-",
+      "wi": "s",
+      "li": "w",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Naga",
+    "arcana": "Hermit",
+    "level": 17,
+    "inherits": "Dark A",
+    "unlock": "-",
+    "innate": [
+      "Bewilder",
+      "Single Shot"
+    ],
+    "learned": [
+      {
+        "name": "Distress Boost",
+        "level": 18
+      },
+      {
+        "name": "Torrent Shot",
+        "level": 19
+      },
+      {
+        "name": "Eerie Sound",
+        "level": 21
+      },
+      {
+        "name": "Invigorate 1",
+        "level": 22
+      }
+    ],
+    "stats": {
+      "st": 14,
+      "ma": 10,
+      "en": 11,
+      "ag": 14,
+      "lu": 9
+    },
+    "resists": {
+      "sl": "-",
+      "st": "w",
+      "pi": "-",
+      "fi": "-",
+      "ic": "-",
+      "el": "s",
+      "wi": "-",
+      "li": "-",
+      "da": "s"
+    }
+  },
+  {
+    "name": "Lamia",
+    "arcana": "Hermit",
+    "level": 25,
+    "inherits": "Pierce A",
+    "unlock": "-",
+    "innate": [
+      "Agilao",
+      "Poisma",
+      "Resist Charm"
+    ],
+    "learned": [
+      {
+        "name": "Poison Boost",
+        "level": 27
+      },
+      {
+        "name": "Poison Mist",
+        "level": 28
+      },
+      {
+        "name": "Stagnant Air",
+        "level": 30
+      }
+    ],
+    "stats": {
+      "st": 15,
+      "ma": 20,
+      "en": 16,
+      "ag": 14,
+      "lu": 17
+    },
+    "resists": {
+      "sl": "-",
+      "st": "w",
+      "pi": "-",
+      "fi": "n",
+      "ic": "-",
+      "el": "s",
+      "wi": "-",
+      "li": "-",
+      "da": "s"
+    }
+  },
+  {
+    "name": "Mothman",
+    "arcana": "Hermit",
+    "level": 31,
+    "inherits": "Ailment",
+    "unlock": "Yabbashah I 82",
+    "innate": [
+      "Eerie Sound",
+      "Stagnant Air"
+    ],
+    "learned": [
+      {
+        "name": "Zionga",
+        "level": 32
+      },
+      {
+        "name": "Distress Boost",
+        "level": 33
+      },
+      {
+        "name": "Elec Boost",
+        "level": 34
+      },
+      {
+        "name": "Megido",
+        "level": 36
+      }
+    ],
+    "stats": {
+      "st": 15,
+      "ma": 25,
+      "en": 18,
+      "ag": 27,
+      "lu": 22
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "w",
+      "fi": "s",
+      "ic": "w",
+      "el": "r",
+      "wi": "n",
+      "li": "-",
+      "da": "s"
+    }
+  },
+  {
+    "name": "Dakini",
+    "arcana": "Hermit",
+    "level": 38,
+    "inherits": "Slash B",
+    "unlock": "-",
+    "innate": [
+      "Herculean Strike",
+      "Counterstrike"
+    ],
+    "learned": [
+      {
+        "name": "Auto Tarukaja",
+        "level": 39
+      },
+      {
+        "name": "Getsu-ei",
+        "level": 40
+      },
+      {
+        "name": "Strike Boost",
+        "level": 41
+      },
+      {
+        "name": "High Counter",
+        "level": 43
+      }
+    ],
+    "stats": {
+      "st": 36,
+      "ma": 22,
+      "en": 16,
+      "ag": 29,
+      "lu": 18
+    },
+    "resists": {
+      "sl": "-",
+      "st": "s",
+      "pi": "-",
+      "fi": "s",
+      "ic": "w",
+      "el": "-",
+      "wi": "-",
+      "li": "-",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Kurama Tengu",
+    "arcana": "Hermit",
+    "level": 46,
+    "inherits": "Wind A",
+    "unlock": "-",
+    "innate": [
+      "Magarula",
+      "Masukunda",
+      "Dodge Pierce"
+    ],
+    "learned": [
+      {
+        "name": "Tentarafoo",
+        "level": 47
+      },
+      {
+        "name": "Garudyne",
+        "level": 49
+      },
+      {
+        "name": "Null Dizzy",
+        "level": 51
+      }
+    ],
+    "stats": {
+      "st": 26,
+      "ma": 32,
+      "en": 25,
+      "ag": 37,
+      "lu": 25
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "-",
+      "ic": "-",
+      "el": "w",
+      "wi": "d",
+      "li": "-",
+      "da": "s"
+    }
+  },
+  {
+    "name": "Nebiros",
+    "arcana": "Hermit",
+    "level": 52,
+    "inherits": "Ailment",
+    "unlock": "Request #49",
+    "innate": [
+      "Evil Touch",
+      "Eigaon",
+      "Ghastly Wail"
+    ],
+    "learned": [
+      {
+        "name": "Resist Ailments",
+        "level": 53
+      },
+      {
+        "name": "Evil Smile",
+        "level": 54
+      },
+      {
+        "name": "Fear Boost",
+        "level": 55
+      },
+      {
+        "name": "Mamudoon",
+        "level": 57
+      }
+    ],
+    "stats": {
+      "st": 28,
+      "ma": 42,
+      "en": 31,
+      "ag": 31,
+      "lu": 37
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "-",
+      "ic": "r",
+      "el": "-",
+      "wi": "-",
+      "li": "w",
+      "da": "n"
+    }
+  },
+  {
+    "name": "Kumbhanda",
+    "arcana": "Hermit",
+    "level": 61,
+    "inherits": "Dark A",
+    "unlock": "-",
+    "innate": [
+      "Garudyne",
+      "Poison Arrow",
+      "Poison Boost"
+    ],
+    "learned": [
+      {
+        "name": "Dekunda",
+        "level": 62
+      },
+      {
+        "name": "Myriad Arrows",
+        "level": 64
+      },
+      {
+        "name": "Magarudyne",
+        "level": 65
+      },
+      {
+        "name": "Insta-Heal",
+        "level": 67
+      }
+    ],
+    "stats": {
+      "st": 48,
+      "ma": 44,
+      "en": 39,
+      "ag": 45,
+      "lu": 20
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "d",
+      "ic": "-",
+      "el": "-",
+      "wi": "n",
+      "li": "w",
+      "da": "s"
+    }
+  },
+  {
+    "name": "Arahabaki",
+    "arcana": "Hermit",
+    "level": 68,
+    "inherits": "Strike B",
+    "unlock": "Hermit Rank 10",
+    "innate": [
+      "Herculean Strike",
+      "Makarakarn",
+      "Null Charm"
+    ],
+    "learned": [
+      {
+        "name": "Repel Dark",
+        "level": 70
+      },
+      {
+        "name": "Auto Maraku",
+        "level": 71
+      },
+      {
+        "name": "Virus Breath",
+        "level": 72
+      },
+      {
+        "name": "Repel Strike",
+        "level": 76
+      }
+    ],
+    "stats": {
+      "st": 47,
+      "ma": 52,
+      "en": 53,
+      "ag": 32,
+      "lu": 36
+    },
+    "resists": {
+      "sl": "r",
+      "st": "w",
+      "pi": "r",
+      "fi": "-",
+      "ic": "w",
+      "el": "-",
+      "wi": "-",
+      "li": "s",
+      "da": "w"
+    }
+  },
+  {
+    "name": "Fortuna",
+    "arcana": "Fortune",
+    "level": 15,
+    "inherits": "Lidark A",
+    "unlock": "-",
+    "innate": [
+      "Garu",
+      "Bufu",
+      "Patra"
+    ],
+    "learned": [
+      {
+        "name": "Magaru",
+        "level": 16
+      },
+      {
+        "name": "Dodge Wind",
+        "level": 17
+      },
+      {
+        "name": "Rakukaja",
+        "level": 18
+      },
+      {
+        "name": "Wind Boost",
+        "level": 20
+      }
+    ],
+    "stats": {
+      "st": 7,
+      "ma": 17,
+      "en": 10,
+      "ag": 13,
+      "lu": 11
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "n",
+      "ic": "-",
+      "el": "w",
+      "wi": "n",
+      "li": "-",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Sandman",
+    "arcana": "Fortune",
+    "level": 20,
+    "inherits": "Almighty",
+    "unlock": "-",
+    "innate": [
+      "Garula",
+      "Tentarafoo"
+    ],
+    "learned": [
+      {
+        "name": "Null Confuse",
+        "level": 21
+      },
+      {
+        "name": "Agilao",
+        "level": 22
+      },
+      {
+        "name": "Confuse Boost",
+        "level": 24
+      },
+      {
+        "name": "Resist Elec",
+        "level": 26
+      }
+    ],
+    "stats": {
+      "st": 13,
+      "ma": 13,
+      "en": 15,
+      "ag": 15,
+      "lu": 20
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "n",
+      "ic": "w",
+      "el": "w",
+      "wi": "n",
+      "li": "-",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Kushi Mitama",
+    "arcana": "Fortune",
+    "level": 28,
+    "inherits": "Ice A",
+    "unlock": "-",
+    "innate": [
+      "Recarm",
+      "Garula",
+      "Magaru"
+    ],
+    "learned": [
+      {
+        "name": "Wind Break",
+        "level": 29
+      },
+      {
+        "name": "Regenerate 2",
+        "level": 30
+      },
+      {
+        "name": "Magarula",
+        "level": 32
+      },
+      {
+        "name": "Marakunda",
+        "level": 33
+      }
+    ],
+    "stats": {
+      "st": 16,
+      "ma": 22,
+      "en": 18,
+      "ag": 13,
+      "lu": 22
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "w",
+      "ic": "-",
+      "el": "s",
+      "wi": "n",
+      "li": "-",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Clotho",
+    "arcana": "Fortune",
+    "level": 37,
+    "inherits": "Ice A",
+    "unlock": "-",
+    "innate": [
+      "Garula",
+      "Wind Break",
+      "Rakunda"
+    ],
+    "learned": [
+      {
+        "name": "Masukunda",
+        "level": 38
+      },
+      {
+        "name": "Me Patra",
+        "level": 39
+      },
+      {
+        "name": "Soul Chain",
+        "level": 40
+      },
+      {
+        "name": "Samarecarm",
+        "level": 42
+      }
+    ],
+    "stats": {
+      "st": 20,
+      "ma": 29,
+      "en": 22,
+      "ag": 24,
+      "lu": 26
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "w",
+      "ic": "-",
+      "el": "-",
+      "wi": "n",
+      "li": "-",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Lachesis",
+    "arcana": "Fortune",
+    "level": 44,
+    "inherits": "Wind A",
+    "unlock": "-",
+    "innate": [
+      "Magarula",
+      "Masukukaja",
+      "Makarakarn"
+    ],
+    "learned": [
+      {
+        "name": "Soul Chain",
+        "level": 45
+      },
+      {
+        "name": "Mediarama",
+        "level": 46
+      },
+      {
+        "name": "Marakunda",
+        "level": 47
+      },
+      {
+        "name": "Evade Elec",
+        "level": 49
+      }
+    ],
+    "stats": {
+      "st": 22,
+      "ma": 37,
+      "en": 23,
+      "ag": 30,
+      "lu": 29
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "-",
+      "ic": "s",
+      "el": "w",
+      "wi": "n",
+      "li": "-",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Atropos",
+    "arcana": "Fortune",
+    "level": 56,
+    "inherits": "Ice A",
+    "unlock": "-",
+    "innate": [
+      "Magarula",
+      "Marakunda",
+      "Dekunda"
+    ],
+    "learned": [
+      {
+        "name": "Ziodyne",
+        "level": 57
+      },
+      {
+        "name": "Garudyne",
+        "level": 59
+      },
+      {
+        "name": "Wind Amp",
+        "level": 61
+      },
+      {
+        "name": "Soul Link",
+        "level": 62
+      }
+    ],
+    "stats": {
+      "st": 26,
+      "ma": 45,
+      "en": 32,
+      "ag": 36,
+      "lu": 40
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "w",
+      "ic": "-",
+      "el": "-",
+      "wi": "n",
+      "li": "s",
+      "da": "s"
+    }
+  },
+  {
+    "name": "Norn",
+    "arcana": "Fortune",
+    "level": 65,
+    "inherits": "Wind A",
+    "unlock": "-",
+    "innate": [
+      "Magarudyne",
+      "Panta Rhei",
+      "Wind Amp"
+    ],
+    "learned": [
+      {
+        "name": "Invigorate 3",
+        "level": 66
+      },
+      {
+        "name": "Mediarahan",
+        "level": 68
+      },
+      {
+        "name": "Soul Link",
+        "level": 70
+      },
+      {
+        "name": "Salvation",
+        "level": 72
+      }
+    ],
+    "stats": {
+      "st": 37,
+      "ma": 60,
+      "en": 40,
+      "ag": 37,
+      "lu": 40
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "n",
+      "ic": "r",
+      "el": "w",
+      "wi": "d",
+      "li": "-",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Lakshmi",
+    "arcana": "Fortune",
+    "level": 73,
+    "inherits": "Ice A",
+    "unlock": "Fortune Rank 10",
+    "innate": [
+      "Diarahan",
+      "Amrita Shower",
+      "Bufudyne"
+    ],
+    "learned": [
+      {
+        "name": "Soul Link",
+        "level": 74
+      },
+      {
+        "name": "Sexy Dance",
+        "level": 75
+      },
+      {
+        "name": "Mabufudyne",
+        "level": 77
+      },
+      {
+        "name": "Salvation",
+        "level": 80
+      }
+    ],
+    "stats": {
+      "st": 39,
+      "ma": 61,
+      "en": 38,
+      "ag": 45,
+      "lu": 52
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "w",
+      "ic": "n",
+      "el": "-",
+      "wi": "-",
+      "li": "n",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Valkyrie",
+    "arcana": "Strength",
+    "level": 10,
+    "inherits": "Ice L",
+    "unlock": "-",
+    "innate": [
+      "Power Slash",
+      "Bufu",
+      "Dodge Slash"
+    ],
+    "learned": [
+      {
+        "name": "Auto Sukukaja",
+        "level": 12
+      },
+      {
+        "name": "Vacuum Slash",
+        "level": 13
+      },
+      {
+        "name": "Fatal End",
+        "level": 15
+      }
+    ],
+    "stats": {
+      "st": 11,
+      "ma": 7,
+      "en": 6,
+      "ag": 8,
+      "lu": 5
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "s",
+      "fi": "w",
+      "ic": "s",
+      "el": "-",
+      "wi": "-",
+      "li": "-",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Rakshasa",
+    "arcana": "Strength",
+    "level": 15,
+    "inherits": "Elec B",
+    "unlock": "-",
+    "innate": [
+      "Vacuum Slash",
+      "Dodge Slash",
+      "Regenerate 1"
+    ],
+    "learned": [
+      {
+        "name": "Fatal End",
+        "level": 16
+      },
+      {
+        "name": "Counter",
+        "level": 18
+      },
+      {
+        "name": "Getsu-ei",
+        "level": 20
+      }
+    ],
+    "stats": {
+      "st": 17,
+      "ma": 8,
+      "en": 13,
+      "ag": 11,
+      "lu": 6
+    },
+    "resists": {
+      "sl": "s",
+      "st": "-",
+      "pi": "s",
+      "fi": "-",
+      "ic": "-",
+      "el": "-",
+      "wi": "w",
+      "li": "w",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Matador",
+    "arcana": "Strength",
+    "level": 22,
+    "inherits": "Ice D",
+    "unlock": "-",
+    "innate": [
+      "Torrent Shot",
+      "Vacuum Slash",
+      "Dodge Pierce"
+    ],
+    "learned": [
+      {
+        "name": "Auto Sukukaja",
+        "level": 23
+      },
+      {
+        "name": "Dodge Fire",
+        "level": 25
+      },
+      {
+        "name": "Dekunda",
+        "level": 26
+      },
+      {
+        "name": "Blade of Fury",
+        "level": 28
+      }
+    ],
+    "stats": {
+      "st": 17,
+      "ma": 14,
+      "en": 12,
+      "ag": 23,
+      "lu": 10
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "w",
+      "ic": "-",
+      "el": "-",
+      "wi": "n",
+      "li": "-",
+      "da": "r"
+    }
+  },
+  {
+    "name": "Jikokuten",
+    "arcana": "Strength",
+    "level": 29,
+    "inherits": "Light B",
+    "unlock": "-",
+    "innate": [
+      "Zan-ei",
+      "Auto Sukukaja",
+      "Crit Rate Boost"
+    ],
+    "learned": [
+      {
+        "name": "Getsu-ei",
+        "level": 31
+      },
+      {
+        "name": "Revolution",
+        "level": 32
+      },
+      {
+        "name": "Slash Boost",
+        "level": 34
+      },
+      {
+        "name": "Endure Dark",
+        "level": 35
+      }
+    ],
+    "stats": {
+      "st": 27,
+      "ma": 13,
+      "en": 25,
+      "ag": 12,
+      "lu": 17
+    },
+    "resists": {
+      "sl": "s",
+      "st": "-",
+      "pi": "-",
+      "fi": "w",
+      "ic": "r",
+      "el": "-",
+      "wi": "-",
+      "li": "s",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Cerberus",
+    "arcana": "Strength",
+    "level": 35,
+    "inherits": "Dark A",
+    "unlock": "Koromaru's initial persona",
+    "innate": [
+      "Eiga",
+      "Maeiga",
+      "Mamudo",
+      "Maragion",
+      "Revolution"
+    ],
+    "learned": [
+      {
+        "name": "Mudoon",
+        "level": 36
+      },
+      {
+        "name": "Getsu-ei",
+        "level": 39
+      },
+      {
+        "name": "Virus Breath",
+        "level": 43
+      },
+      {
+        "name": "Eigaon",
+        "level": 46
+      },
+      {
+        "name": "Soul Shift",
+        "level": 50
+      },
+      {
+        "name": "Mamudoon",
+        "level": 53
+      },
+      {
+        "name": "Maragidyne",
+        "level": 56
+      },
+      {
+        "name": "Tempest Slash",
+        "level": 60
+      },
+      {
+        "name": "Masukukaja",
+        "level": 63
+      },
+      {
+        "name": "Maeigaon",
+        "level": 67
+      },
+      {
+        "name": "Fire Amp",
+        "level": 70
+      },
+      {
+        "name": "Dark Amp",
+        "level": 73
+      },
+      {
+        "name": "Debilitate",
+        "level": 77
+      }
+    ],
+    "stats": {
+      "st": 25,
+      "ma": 24,
+      "en": 21,
+      "ag": 29,
+      "lu": 19
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "n",
+      "ic": "-",
+      "el": "-",
+      "wi": "-",
+      "li": "w",
+      "da": "n"
+    }
+  },
+  {
+    "name": "Hanuman",
+    "arcana": "Strength",
+    "level": 36,
+    "inherits": "Elec A",
+    "unlock": "-",
+    "innate": [
+      "Getsu-ei",
+      "Blade of Fury",
+      "Shift Boost"
+    ],
+    "learned": [
+      {
+        "name": "Recarm",
+        "level": 37
+      },
+      {
+        "name": "Fatal End",
+        "level": 38
+      },
+      {
+        "name": "Evade Slash",
+        "level": 40
+      },
+      {
+        "name": "Endure",
+        "level": 41
+      }
+    ],
+    "stats": {
+      "st": 30,
+      "ma": 17,
+      "en": 24,
+      "ag": 22,
+      "lu": 22
+    },
+    "resists": {
+      "sl": "s",
+      "st": "-",
+      "pi": "-",
+      "fi": "s",
+      "ic": "-",
+      "el": "-",
+      "wi": "w",
+      "li": "-",
+      "da": "-"
+    }
+  },
+  {
+    "name": "White Rider",
+    "arcana": "Strength",
+    "level": 46,
+    "inherits": "Fire A",
+    "unlock": "-",
+    "innate": [
+      "Maeiga",
+      "Arrow Rain",
+      "Mudoon"
+    ],
+    "learned": [
+      {
+        "name": "Poison Arrow",
+        "level": 47
+      },
+      {
+        "name": "Pierce Boost",
+        "level": 48
+      },
+      {
+        "name": "Null Fear",
+        "level": 49
+      },
+      {
+        "name": "Evade Dark",
+        "level": 51
+      }
+    ],
+    "stats": {
+      "st": 36,
+      "ma": 27,
+      "en": 30,
+      "ag": 27,
+      "lu": 25
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "s",
+      "ic": "w",
+      "el": "-",
+      "wi": "-",
+      "li": "n",
+      "da": "r"
+    }
+  },
+  {
+    "name": "Siegfried",
+    "arcana": "Strength",
+    "level": 54,
+    "inherits": "Light A",
+    "unlock": "-",
+    "innate": [
+      "Deathbound",
+      "Charge",
+      "Auto Rebellion"
+    ],
+    "learned": [
+      {
+        "name": "Auto Masuku",
+        "level": 55
+      },
+      {
+        "name": "Crit Rate Amp",
+        "level": 57
+      },
+      {
+        "name": "Brave Blade",
+        "level": 59
+      },
+      {
+        "name": "Slash Amp",
+        "level": 61
+      }
+    ],
+    "stats": {
+      "st": 44,
+      "ma": 29,
+      "en": 38,
+      "ag": 36,
+      "lu": 25
+    },
+    "resists": {
+      "sl": "n",
+      "st": "s",
+      "pi": "-",
+      "fi": "-",
+      "ic": "-",
+      "el": "-",
+      "wi": "-",
+      "li": "n",
+      "da": "w"
+    }
+  },
+  {
+    "name": "Kali",
+    "arcana": "Strength",
+    "level": 63,
+    "inherits": "Slash B",
+    "unlock": "-",
+    "innate": [
+      "Heat Wave",
+      "Deathbound",
+      "Marakunda"
+    ],
+    "learned": [
+      {
+        "name": "Brave Blade",
+        "level": 64
+      },
+      {
+        "name": "Charge",
+        "level": 66
+      },
+      {
+        "name": "High Counter",
+        "level": 67
+      },
+      {
+        "name": "Vorpal Blade",
+        "level": 70
+      }
+    ],
+    "stats": {
+      "st": 53,
+      "ma": 30,
+      "en": 34,
+      "ag": 48,
+      "lu": 34
+    },
+    "resists": {
+      "sl": "r",
+      "st": "-",
+      "pi": "-",
+      "fi": "s",
+      "ic": "-",
+      "el": "-",
+      "wi": "w",
+      "li": "-",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Atavaka",
+    "arcana": "Strength",
+    "level": 72,
+    "inherits": "Fire L",
+    "unlock": "Strength Rank 10",
+    "innate": [
+      "Brave Blade",
+      "Maragidyne",
+      "Null Dizzy"
+    ],
+    "learned": [
+      {
+        "name": "God's Hand",
+        "level": 74
+      },
+      {
+        "name": "Auto Mataru",
+        "level": 75
+      },
+      {
+        "name": "Mediarahan",
+        "level": 77
+      },
+      {
+        "name": "Firm Stance",
+        "level": 79
+      }
+    ],
+    "stats": {
+      "st": 63,
+      "ma": 37,
+      "en": 64,
+      "ag": 39,
+      "lu": 35
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "n",
+      "fi": "-",
+      "ic": "w",
+      "el": "-",
+      "wi": "-",
+      "li": "n",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Inugami",
+    "arcana": "Hanged",
+    "level": 10,
+    "inherits": "Ailment",
+    "unlock": "-",
+    "innate": [
+      "Poisma",
+      "Foul Breath"
+    ],
+    "learned": [
+      {
+        "name": "Poison Boost",
+        "level": 11
+      },
+      {
+        "name": "Maragi",
+        "level": 12
+      },
+      {
+        "name": "Media",
+        "level": 14
+      }
+    ],
+    "stats": {
+      "st": 4,
+      "ma": 8,
+      "en": 7,
+      "ag": 7,
+      "lu": 11
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "n",
+      "ic": "-",
+      "el": "-",
+      "wi": "w",
+      "li": "-",
+      "da": "s"
+    }
+  },
+  {
+    "name": "Take-Minakata",
+    "arcana": "Hanged",
+    "level": 20,
+    "inherits": "Pierce B",
+    "unlock": "-",
+    "innate": [
+      "Zio",
+      "Auto Rakukaja",
+      "Dekaja"
+    ],
+    "learned": [
+      {
+        "name": "Survive Dark",
+        "level": 21
+      },
+      {
+        "name": "Zionga",
+        "level": 22
+      },
+      {
+        "name": "Dodge Strike",
+        "level": 24
+      },
+      {
+        "name": "Elec Boost",
+        "level": 25
+      }
+    ],
+    "stats": {
+      "st": 14,
+      "ma": 14,
+      "en": 21,
+      "ag": 10,
+      "lu": 10
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "s",
+      "fi": "s",
+      "ic": "-",
+      "el": "s",
+      "wi": "-",
+      "li": "w",
+      "da": "w"
+    }
+  },
+  {
+    "name": "Orthrus",
+    "arcana": "Hanged",
+    "level": 27,
+    "inherits": "Fire B",
+    "unlock": "-",
+    "innate": [
+      "Fatal End",
+      "Agilao",
+      "Raging Tiger"
+    ],
+    "learned": [
+      {
+        "name": "Counter",
+        "level": 28
+      },
+      {
+        "name": "Resist Poison",
+        "level": 29
+      },
+      {
+        "name": "Eerie Sound",
+        "level": 31
+      },
+      {
+        "name": "Matarukaja",
+        "level": 32
+      }
+    ],
+    "stats": {
+      "st": 22,
+      "ma": 14,
+      "en": 20,
+      "ag": 18,
+      "lu": 15
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "d",
+      "ic": "w",
+      "el": "-",
+      "wi": "-",
+      "li": "-",
+      "da": "s"
+    }
+  },
+  {
+    "name": "Vasuki",
+    "arcana": "Hanged",
+    "level": 38,
+    "inherits": "Elec A",
+    "unlock": "-",
+    "innate": [
+      "Mahama",
+      "Neuro Slash",
+      "Poison Mist"
+    ],
+    "learned": [
+      {
+        "name": "Recarmdra",
+        "level": 39
+      },
+      {
+        "name": "Hama Boost",
+        "level": 40
+      },
+      {
+        "name": "Counterstrike",
+        "level": 42
+      },
+      {
+        "name": "Mahamaon",
+        "level": 44
+      }
+    ],
+    "stats": {
+      "st": 27,
+      "ma": 27,
+      "en": 35,
+      "ag": 15,
+      "lu": 17
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "-",
+      "ic": "s",
+      "el": "s",
+      "wi": "w",
+      "li": "r",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Hecatoncheires",
+    "arcana": "Hanged",
+    "level": 47,
+    "inherits": "Dark A",
+    "unlock": "-",
+    "innate": [
+      "Vile Assault",
+      "Evade Strike",
+      "Regenerate 2"
+    ],
+    "learned": [
+      {
+        "name": "Endure",
+        "level": 48
+      },
+      {
+        "name": "Recarmdra",
+        "level": 49
+      },
+      {
+        "name": "Heat Wave",
+        "level": 51
+      },
+      {
+        "name": "Auto Maraku",
+        "level": 53
+      }
+    ],
+    "stats": {
+      "st": 37,
+      "ma": 24,
+      "en": 48,
+      "ag": 20,
+      "lu": 25
+    },
+    "resists": {
+      "sl": "-",
+      "st": "s",
+      "pi": "s",
+      "fi": "-",
+      "ic": "s",
+      "el": "s",
+      "wi": "-",
+      "li": "w",
+      "da": "s"
+    }
+  },
+  {
+    "name": "Mada",
+    "arcana": "Hanged",
+    "level": 57,
+    "inherits": "Fire A",
+    "unlock": "-",
+    "innate": [
+      "Gigantic Fist",
+      "Agidyne",
+      "Endure"
+    ],
+    "learned": [
+      {
+        "name": "Maragidyne",
+        "level": 58
+      },
+      {
+        "name": "Vile Assault",
+        "level": 59
+      },
+      {
+        "name": "Null Wind",
+        "level": 61
+      },
+      {
+        "name": "Amrita Shower",
+        "level": 62
+      },
+      {
+        "name": "Strike Amp",
+        "level": 64
+      }
+    ],
+    "stats": {
+      "st": 42,
+      "ma": 48,
+      "en": 45,
+      "ag": 33,
+      "lu": 28
+    },
+    "resists": {
+      "sl": "-",
+      "st": "s",
+      "pi": "-",
+      "fi": "d",
+      "ic": "w",
+      "el": "s",
+      "wi": "w",
+      "li": "w",
+      "da": "n"
+    }
+  },
+  {
+    "name": "Hell Biker",
+    "arcana": "Hanged",
+    "level": 65,
+    "inherits": "Dark A",
+    "unlock": "Shinjiro Max Link",
+    "innate": [
+      "Maragidyne",
+      "Eigaon",
+      "Life Aid"
+    ],
+    "learned": [
+      {
+        "name": "Bloody Charge",
+        "level": 66
+      },
+      {
+        "name": "Maeigaon",
+        "level": 68
+      },
+      {
+        "name": "Evade Light",
+        "level": 70
+      },
+      {
+        "name": "Enduring Soul",
+        "level": 71
+      }
+    ],
+    "stats": {
+      "st": 48,
+      "ma": 51,
+      "en": 50,
+      "ag": 40,
+      "lu": 22
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "r",
+      "ic": "-",
+      "el": "-",
+      "wi": "r",
+      "li": "w",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Attis",
+    "arcana": "Hanged",
+    "level": 73,
+    "inherits": "Recovery",
+    "unlock": "Hanged Rank 10",
+    "innate": [
+      "Mahamaon",
+      "Recarmdra",
+      "Samarecarm"
+    ],
+    "learned": [
+      {
+        "name": "Survival Trick",
+        "level": 74
+      },
+      {
+        "name": "Endure",
+        "level": 75
+      },
+      {
+        "name": "Megidolaon",
+        "level": 77
+      },
+      {
+        "name": "Enduring Soul",
+        "level": 79
+      }
+    ],
+    "stats": {
+      "st": 45,
+      "ma": 53,
+      "en": 51,
+      "ag": 57,
+      "lu": 32
+    },
+    "resists": {
+      "sl": "s",
+      "st": "s",
+      "pi": "s",
+      "fi": "n",
+      "ic": "-",
+      "el": "-",
+      "wi": "r",
+      "li": "w",
+      "da": "w"
+    }
+  },
+  {
+    "name": "Pisaca",
+    "arcana": "Death",
+    "level": 15,
+    "inherits": "Ice D",
+    "unlock": "-",
+    "innate": [
+      "Mudo",
+      "Eiha"
+    ],
+    "learned": [
+      {
+        "name": "Dekaja",
+        "level": 16
+      },
+      {
+        "name": "Foul Breath",
+        "level": 17
+      },
+      {
+        "name": "Maeiha",
+        "level": 18
+      },
+      {
+        "name": "Mamudo",
+        "level": 19
+      }
+    ],
+    "stats": {
+      "st": 10,
+      "ma": 13,
+      "en": 16,
+      "ag": 9,
+      "lu": 7
+    },
+    "resists": {
+      "sl": "-",
+      "st": "s",
+      "pi": "w",
+      "fi": "w",
+      "ic": "-",
+      "el": "s",
+      "wi": "-",
+      "li": "w",
+      "da": "n"
+    }
+  },
+  {
+    "name": "Pale Rider",
+    "arcana": "Death",
+    "level": 23,
+    "inherits": "Dark A",
+    "unlock": "-",
+    "innate": [
+      "Maeiha",
+      "Fatal End",
+      "Resist Fear"
+    ],
+    "learned": [
+      {
+        "name": "Mamudo",
+        "level": 24
+      },
+      {
+        "name": "Eiga",
+        "level": 25
+      },
+      {
+        "name": "Survive Light",
+        "level": 26
+      },
+      {
+        "name": "Null Fear",
+        "level": 28
+      }
+    ],
+    "stats": {
+      "st": 20,
+      "ma": 18,
+      "en": 13,
+      "ag": 17,
+      "lu": 11
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "-",
+      "ic": "-",
+      "el": "-",
+      "wi": "s",
+      "li": "w",
+      "da": "r"
+    }
+  },
+  {
+    "name": "Loa",
+    "arcana": "Death",
+    "level": 33,
+    "inherits": "Dark A",
+    "unlock": "-",
+    "innate": [
+      "Mamudo",
+      "Life Drain",
+      "Maeiha"
+    ],
+    "learned": [
+      {
+        "name": "Survive Light",
+        "level": 34
+      },
+      {
+        "name": "Zionga",
+        "level": 36
+      },
+      {
+        "name": "Marakunda",
+        "level": 37
+      },
+      {
+        "name": "Mudo Boost",
+        "level": 38
+      }
+    ],
+    "stats": {
+      "st": 21,
+      "ma": 26,
+      "en": 24,
+      "ag": 19,
+      "lu": 18
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "-",
+      "ic": "-",
+      "el": "s",
+      "wi": "-",
+      "li": "w",
+      "da": "s"
+    }
+  },
+  {
+    "name": "Samael",
+    "arcana": "Death",
+    "level": 41,
+    "inherits": "Elec D",
+    "unlock": "-",
+    "innate": [
+      "Maeiga",
+      "Masukunda",
+      "Poison Mist"
+    ],
+    "learned": [
+      {
+        "name": "Dekunda",
+        "level": 42
+      },
+      {
+        "name": "Mudoon",
+        "level": 43
+      },
+      {
+        "name": "Megido",
+        "level": 44
+      },
+      {
+        "name": "Ghastly Wail",
+        "level": 46
+      }
+    ],
+    "stats": {
+      "st": 26,
+      "ma": 31,
+      "en": 27,
+      "ag": 21,
+      "lu": 25
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "-",
+      "ic": "s",
+      "el": "n",
+      "wi": "w",
+      "li": "-",
+      "da": "n"
+    }
+  },
+  {
+    "name": "Mot",
+    "arcana": "Death",
+    "level": 58,
+    "inherits": "Elec D",
+    "unlock": "-",
+    "innate": [
+      "Mamudoon",
+      "Evil Smile",
+      "Null Fear"
+    ],
+    "learned": [
+      {
+        "name": "Ghastly Wail",
+        "level": 59
+      },
+      {
+        "name": "Mazionga",
+        "level": 60
+      },
+      {
+        "name": "Mudo Boost",
+        "level": 61
+      },
+      {
+        "name": "Megidola",
+        "level": 63
+      }
+    ],
+    "stats": {
+      "st": 37,
+      "ma": 42,
+      "en": 44,
+      "ag": 29,
+      "lu": 33
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "-",
+      "ic": "-",
+      "el": "n",
+      "wi": "w",
+      "li": "-",
+      "da": "r"
+    }
+  },
+  {
+    "name": "Alice",
+    "arcana": "Death",
+    "level": 68,
+    "inherits": "Dark A",
+    "unlock": "-",
+    "innate": [
+      "Mudoon",
+      "Maeigaon",
+      "Spirit Drain"
+    ],
+    "learned": [
+      {
+        "name": "Die For Me!",
+        "level": 69
+      },
+      {
+        "name": "Mudo Boost",
+        "level": 70
+      },
+      {
+        "name": "Endure Light",
+        "level": 72
+      },
+      {
+        "name": "Megidolaon",
+        "level": 74
+      }
+    ],
+    "stats": {
+      "st": 35,
+      "ma": 62,
+      "en": 31,
+      "ag": 51,
+      "lu": 44
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "-",
+      "ic": "-",
+      "el": "-",
+      "wi": "-",
+      "li": "w",
+      "da": "r"
+    }
+  },
+  {
+    "name": "Thanatos",
+    "arcana": "Death",
+    "level": 78,
+    "inherits": "Dark A",
+    "unlock": "Death Rank 10",
+    "innate": [
+      "Maeigaon",
+      "Mamudoon",
+      "Ghastly Wail"
+    ],
+    "learned": [
+      {
+        "name": "Dark Amp",
+        "level": 79
+      },
+      {
+        "name": "Enduring Soul",
+        "level": 80
+      },
+      {
+        "name": "Brave Blade",
+        "level": 82
+      },
+      {
+        "name": "Megidolaon",
+        "level": 84
+      }
+    ],
+    "stats": {
+      "st": 52,
+      "ma": 66,
+      "en": 53,
+      "ag": 45,
+      "lu": 40
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "s",
+      "ic": "s",
+      "el": "s",
+      "wi": "s",
+      "li": "w",
+      "da": "r"
+    }
+  },
+  {
+    "name": "Nigi Mitama",
+    "arcana": "Temperance",
+    "level": 12,
+    "inherits": "Wind A",
+    "unlock": "-",
+    "innate": [
+      "Media",
+      "Garu",
+      "Baisudi"
+    ],
+    "learned": [
+      {
+        "name": "Magaru",
+        "level": 14
+      },
+      {
+        "name": "Sharp Student",
+        "level": 15
+      },
+      {
+        "name": "Recarm",
+        "level": 17
+      }
+    ],
+    "stats": {
+      "st": 6,
+      "ma": 10,
+      "en": 9,
+      "ag": 10,
+      "lu": 8
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "-",
+      "ic": "-",
+      "el": "w",
+      "wi": "n",
+      "li": "s",
+      "da": "s"
+    }
+  },
+  {
+    "name": "Mitra",
+    "arcana": "Temperance",
+    "level": 22,
+    "inherits": "Wind L",
+    "unlock": "-",
+    "innate": [
+      "Bufu",
+      "Makouha"
+    ],
+    "learned": [
+      {
+        "name": "Counter",
+        "level": 23
+      },
+      {
+        "name": "Diarama",
+        "level": 24
+      },
+      {
+        "name": "Kouga",
+        "level": 26
+      },
+      {
+        "name": "Dodge Elec",
+        "level": 27
+      }
+    ],
+    "stats": {
+      "st": 13,
+      "ma": 19,
+      "en": 16,
+      "ag": 10,
+      "lu": 15
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "-",
+      "ic": "n",
+      "el": "w",
+      "wi": "-",
+      "li": "n",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Genbu",
+    "arcana": "Temperance",
+    "level": 30,
+    "inherits": "Wind A",
+    "unlock": "-",
+    "innate": [
+      "Dekunda",
+      "Auto Rakukaja",
+      "Null Confuse"
+    ],
+    "learned": [
+      {
+        "name": "Resist Strike",
+        "level": 31
+      },
+      {
+        "name": "Null Rage",
+        "level": 32
+      },
+      {
+        "name": "Anti-Ice Master",
+        "level": 33
+      },
+      {
+        "name": "Resist Wind",
+        "level": 35
+      }
+    ],
+    "stats": {
+      "st": 18,
+      "ma": 17,
+      "en": 30,
+      "ag": 12,
+      "lu": 20
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "-",
+      "ic": "n",
+      "el": "w",
+      "wi": "-",
+      "li": "-",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Seiryu",
+    "arcana": "Temperance",
+    "level": 38,
+    "inherits": "Wind A",
+    "unlock": "-",
+    "innate": [
+      "Mabufula",
+      "Mediarama"
+    ],
+    "learned": [
+      {
+        "name": "Matarunda",
+        "level": 39
+      },
+      {
+        "name": "Tetrakarn",
+        "level": 40
+      },
+      {
+        "name": "Amrita Drop",
+        "level": 41
+      },
+      {
+        "name": "Bufudyne",
+        "level": 43
+      }
+    ],
+    "stats": {
+      "st": 24,
+      "ma": 31,
+      "en": 27,
+      "ag": 21,
+      "lu": 18
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "-",
+      "ic": "n",
+      "el": "w",
+      "wi": "-",
+      "li": "-",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Okuninushi",
+    "arcana": "Temperance",
+    "level": 44,
+    "inherits": "Elec A",
+    "unlock": "-",
+    "innate": [
+      "Getsu-ei",
+      "Deathbound",
+      "Maragion"
+    ],
+    "learned": [
+      {
+        "name": "Marakukaja",
+        "level": 45
+      },
+      {
+        "name": "Fire Break",
+        "level": 46
+      },
+      {
+        "name": "Agidyne",
+        "level": 47
+      },
+      {
+        "name": "Evade Fire",
+        "level": 49
+      }
+    ],
+    "stats": {
+      "st": 35,
+      "ma": 32,
+      "en": 29,
+      "ag": 24,
+      "lu": 19
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "n",
+      "ic": "-",
+      "el": "r",
+      "wi": "w",
+      "li": "s",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Suzaku",
+    "arcana": "Temperance",
+    "level": 55,
+    "inherits": "Fire L",
+    "unlock": "-",
+    "innate": [
+      "Maragion",
+      "Diarahan",
+      "Samarecarm"
+    ],
+    "learned": [
+      {
+        "name": "Regenerate 3",
+        "level": 56
+      },
+      {
+        "name": "Agidyne",
+        "level": 57
+      },
+      {
+        "name": "Fast Heal",
+        "level": 59
+      },
+      {
+        "name": "Fire Amp",
+        "level": 61
+      }
+    ],
+    "stats": {
+      "st": 31,
+      "ma": 40,
+      "en": 32,
+      "ag": 42,
+      "lu": 31
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "r",
+      "ic": "w",
+      "el": "-",
+      "wi": "-",
+      "li": "s",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Byakko",
+    "arcana": "Temperance",
+    "level": 63,
+    "inherits": "Ice L",
+    "unlock": "Koromaru Max Link",
+    "innate": [
+      "Mabufula",
+      "Freeze Boost",
+      "Heat Wave"
+    ],
+    "learned": [
+      {
+        "name": "Soul Shift",
+        "level": 64
+      },
+      {
+        "name": "Evade Fire",
+        "level": 66
+      },
+      {
+        "name": "Mabufudyne",
+        "level": 67
+      },
+      {
+        "name": "Enduring Soul",
+        "level": 69
+      }
+    ],
+    "stats": {
+      "st": 45,
+      "ma": 44,
+      "en": 50,
+      "ag": 39,
+      "lu": 30
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "w",
+      "ic": "n",
+      "el": "r",
+      "wi": "-",
+      "li": "-",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Yurlungur",
+    "arcana": "Temperance",
+    "level": 71,
+    "inherits": "Light A",
+    "unlock": "Temperance Rank 10",
+    "innate": [
+      "Kougaon",
+      "Evade Elec",
+      "Evade Fire"
+    ],
+    "learned": [
+      {
+        "name": "Maziodyne",
+        "level": 72
+      },
+      {
+        "name": "Revolution",
+        "level": 74
+      },
+      {
+        "name": "Makougaon",
+        "level": 75
+      },
+      {
+        "name": "Evade Dark",
+        "level": 77
+      }
+    ],
+    "stats": {
+      "st": 41,
+      "ma": 45,
+      "en": 63,
+      "ag": 42,
+      "lu": 38
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "s",
+      "ic": "-",
+      "el": "s",
+      "wi": "-",
+      "li": "s",
+      "da": "w"
+    }
+  },
+  {
+    "name": "Lilim",
+    "arcana": "Devil",
+    "level": 8,
+    "inherits": "Elec D",
+    "unlock": "-",
+    "innate": [
+      "Agi",
+      "Zio"
+    ],
+    "learned": [
+      {
+        "name": "Marin Karin",
+        "level": 9
+      },
+      {
+        "name": "Life Drain",
+        "level": 11
+      },
+      {
+        "name": "Mazio",
+        "level": 13
+      }
+    ],
+    "stats": {
+      "st": 4,
+      "ma": 10,
+      "en": 4,
+      "ag": 6,
+      "lu": 7
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "-",
+      "ic": "-",
+      "el": "s",
+      "wi": "-",
+      "li": "w",
+      "da": "s"
+    }
+  },
+  {
+    "name": "Mokoi",
+    "arcana": "Devil",
+    "level": 18,
+    "inherits": "Ailment",
+    "unlock": "-",
+    "innate": [
+      "Evil Touch",
+      "Marin Karin",
+      "Sonic Punch"
+    ],
+    "learned": [
+      {
+        "name": "Fear Boost",
+        "level": 19
+      },
+      {
+        "name": "Charm Boost",
+        "level": 21
+      },
+      {
+        "name": "Evil Smile",
+        "level": 23
+      }
+    ],
+    "stats": {
+      "st": 7,
+      "ma": 7,
+      "en": 12,
+      "ag": 16,
+      "lu": 22
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "w",
+      "ic": "n",
+      "el": "-",
+      "wi": "-",
+      "li": "-",
+      "da": "n"
+    }
+  },
+  {
+    "name": "Baphomet",
+    "arcana": "Devil",
+    "level": 30,
+    "inherits": "Elec D",
+    "unlock": "-",
+    "innate": [
+      "Maragi",
+      "Eiga",
+      "Dodge Fire"
+    ],
+    "learned": [
+      {
+        "name": "Fire Boost",
+        "level": 31
+      },
+      {
+        "name": "Maeiga",
+        "level": 33
+      },
+      {
+        "name": "Dark Boost",
+        "level": 34
+      },
+      {
+        "name": "Endure Light",
+        "level": 36
+      }
+    ],
+    "stats": {
+      "st": 20,
+      "ma": 25,
+      "en": 22,
+      "ag": 16,
+      "lu": 19
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "s",
+      "ic": "-",
+      "el": "-",
+      "wi": "w",
+      "li": "w",
+      "da": "n"
+    }
+  },
+  {
+    "name": "Incubus",
+    "arcana": "Devil",
+    "level": 37,
+    "inherits": "Ailment",
+    "unlock": "-",
+    "innate": [
+      "Life Drain",
+      "Evil Touch",
+      "Eiga"
+    ],
+    "learned": [
+      {
+        "name": "Stagnant Air",
+        "level": 38
+      },
+      {
+        "name": "Spirit Drain",
+        "level": 39
+      },
+      {
+        "name": "Maragion",
+        "level": 40
+      },
+      {
+        "name": "Drain Ability",
+        "level": 42
+      }
+    ],
+    "stats": {
+      "st": 22,
+      "ma": 30,
+      "en": 20,
+      "ag": 21,
+      "lu": 28
+    },
+    "resists": {
+      "sl": "w",
+      "st": "-",
+      "pi": "-",
+      "fi": "n",
+      "ic": "-",
+      "el": "-",
+      "wi": "-",
+      "li": "w",
+      "da": "n"
+    }
+  },
+  {
+    "name": "Succubus",
+    "arcana": "Devil",
+    "level": 47,
+    "inherits": "Ailment",
+    "unlock": "-",
+    "innate": [
+      "Maeiga",
+      "Sexy Dance",
+      "Spirit Drain"
+    ],
+    "learned": [
+      {
+        "name": "Drain Ability",
+        "level": 48
+      },
+      {
+        "name": "Maragion",
+        "level": 49
+      },
+      {
+        "name": "Eigaon",
+        "level": 51
+      },
+      {
+        "name": "Evade Light",
+        "level": 53
+      }
+    ],
+    "stats": {
+      "st": 26,
+      "ma": 41,
+      "en": 28,
+      "ag": 33,
+      "lu": 27
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "w",
+      "fi": "r",
+      "ic": "-",
+      "el": "-",
+      "wi": "-",
+      "li": "w",
+      "da": "d"
+    }
+  },
+  {
+    "name": "Pazuzu",
+    "arcana": "Devil",
+    "level": 56,
+    "inherits": "Wind D",
+    "unlock": "-",
+    "innate": [
+      "Eigaon",
+      "Poison Arrow",
+      "Poison Mist"
+    ],
+    "learned": [
+      {
+        "name": "Infuriate",
+        "level": 57
+      },
+      {
+        "name": "Neuro Slash",
+        "level": 58
+      },
+      {
+        "name": "Masukunda",
+        "level": 59
+      },
+      {
+        "name": "Ailment Boost",
+        "level": 61
+      }
+    ],
+    "stats": {
+      "st": 34,
+      "ma": 42,
+      "en": 35,
+      "ag": 32,
+      "lu": 34
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "-",
+      "ic": "r",
+      "el": "w",
+      "wi": "n",
+      "li": "w",
+      "da": "s"
+    }
+  },
+  {
+    "name": "Lilith",
+    "arcana": "Devil",
+    "level": 65,
+    "inherits": "Ailment",
+    "unlock": "Harabah I 193",
+    "innate": [
+      "Mabufudyne",
+      "Maziodyne",
+      "Sexy Dance"
+    ],
+    "learned": [
+      {
+        "name": "Megidola",
+        "level": 66
+      },
+      {
+        "name": "Makarakarn",
+        "level": 68
+      },
+      {
+        "name": "Demonic Decree",
+        "level": 70
+      },
+      {
+        "name": "Drain Wind",
+        "level": 72
+      }
+    ],
+    "stats": {
+      "st": 35,
+      "ma": 56,
+      "en": 38,
+      "ag": 44,
+      "lu": 35
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "w",
+      "ic": "s",
+      "el": "d",
+      "wi": "-",
+      "li": "-",
+      "da": "n"
+    }
+  },
+  {
+    "name": "Abaddon",
+    "arcana": "Devil",
+    "level": 76,
+    "inherits": "Fire D",
+    "unlock": "-",
+    "innate": [
+      "Virus Breath",
+      "Evil Smile",
+      "Deathbound"
+    ],
+    "learned": [
+      {
+        "name": "Ailment Boost",
+        "level": 78
+      },
+      {
+        "name": "Vile Assault",
+        "level": 79
+      },
+      {
+        "name": "Maragidyne",
+        "level": 81
+      },
+      {
+        "name": "Drain Ice",
+        "level": 83
+      }
+    ],
+    "stats": {
+      "st": 53,
+      "ma": 61,
+      "en": 48,
+      "ag": 33,
+      "lu": 46
+    },
+    "resists": {
+      "sl": "d",
+      "st": "d",
+      "pi": "-",
+      "fi": "n",
+      "ic": "w",
+      "el": "-",
+      "wi": "-",
+      "li": "w",
+      "da": "d"
+    }
+  },
+  {
+    "name": "Beelzebub",
+    "arcana": "Devil",
+    "level": 81,
+    "inherits": "Ice D",
+    "unlock": "Devil Rank 10",
+    "innate": [
+      "Mamudoon",
+      "Maeigaon",
+      "Evil Smile"
+    ],
+    "learned": [
+      {
+        "name": "Demonic Decree",
+        "level": 82
+      },
+      {
+        "name": "Megidolaon",
+        "level": 84
+      },
+      {
+        "name": "Concentrate",
+        "level": 85
+      },
+      {
+        "name": "Dark Amp",
+        "level": 87
+      }
+    ],
+    "stats": {
+      "st": 50,
+      "ma": 62,
+      "en": 50,
+      "ag": 60,
+      "lu": 52
+    },
+    "resists": {
+      "sl": "-",
+      "st": "n",
+      "pi": "-",
+      "fi": "w",
+      "ic": "-",
+      "el": "n",
+      "wi": "n",
+      "li": "w",
+      "da": "r"
+    }
+  },
+  {
+    "name": "Eligor",
+    "arcana": "Tower",
+    "level": 31,
+    "inherits": "Wind A",
+    "unlock": "-",
+    "innate": [
+      "Revolution",
+      "Torrent Shot"
+    ],
+    "learned": [
+      {
+        "name": "Cruel Attack",
+        "level": 32
+      },
+      {
+        "name": "Pierce Boost",
+        "level": 33
+      },
+      {
+        "name": "Maragion",
+        "level": 35
+      },
+      {
+        "name": "Life Aid",
+        "level": 36
+      }
+    ],
+    "stats": {
+      "st": 26,
+      "ma": 21,
+      "en": 24,
+      "ag": 20,
+      "lu": 15
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "s",
+      "fi": "n",
+      "ic": "-",
+      "el": "w",
+      "wi": "-",
+      "li": "-",
+      "da": "s"
+    }
+  },
+  {
+    "name": "Cu Chulainn",
+    "arcana": "Tower",
+    "level": 40,
+    "inherits": "Fire A",
+    "unlock": "-",
+    "innate": [
+      "Torrent Shot",
+      "Matarukaja",
+      "Dekaja"
+    ],
+    "learned": [
+      {
+        "name": "Charge",
+        "level": 41
+      },
+      {
+        "name": "Fast Heal",
+        "level": 42
+      },
+      {
+        "name": "Magarula",
+        "level": 44
+      },
+      {
+        "name": "Myriad Arrows",
+        "level": 45
+      },
+      {
+        "name": "Shift Amp",
+        "level": 46
+      }
+    ],
+    "stats": {
+      "st": 33,
+      "ma": 29,
+      "en": 24,
+      "ag": 26,
+      "lu": 21
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "s",
+      "fi": "-",
+      "ic": "w",
+      "el": "s",
+      "wi": "r",
+      "li": "-",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Magatsu-Izanagi",
+    "arcana": "Tower",
+    "level": 50,
+    "inherits": "Fire A",
+    "unlock": "DLC",
+    "innate": [
+      "Magatsu Mandala",
+      "Auto Tarukaja",
+      "Ghastly Wail"
+    ],
+    "learned": [
+      {
+        "name": "Megidola",
+        "level": 51
+      },
+      {
+        "name": "Ailment Boost",
+        "level": 52
+      },
+      {
+        "name": "Maziodyne",
+        "level": 54
+      },
+      {
+        "name": "Heat Riser",
+        "level": 56
+      }
+    ],
+    "stats": {
+      "st": 42,
+      "ma": 39,
+      "en": 36,
+      "ag": 28,
+      "lu": 17
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "s",
+      "fi": "-",
+      "ic": "w",
+      "el": "-",
+      "wi": "-",
+      "li": "n",
+      "da": "n"
+    }
+  },
+  {
+    "name": "Bishamonten",
+    "arcana": "Tower",
+    "level": 60,
+    "inherits": "Fire L",
+    "unlock": "-",
+    "innate": [
+      "Maragidyne",
+      "Vile Assault",
+      "Pierce Boost"
+    ],
+    "learned": [
+      {
+        "name": "Myriad Arrows",
+        "level": 61
+      },
+      {
+        "name": "Crit Rate Amp",
+        "level": 62
+      },
+      {
+        "name": "Primal Force",
+        "level": 64
+      },
+      {
+        "name": "Pierce Amp",
+        "level": 66
+      }
+    ],
+    "stats": {
+      "st": 50,
+      "ma": 38,
+      "en": 45,
+      "ag": 36,
+      "lu": 30
+    },
+    "resists": {
+      "sl": "-",
+      "st": "n",
+      "pi": "-",
+      "fi": "n",
+      "ic": "w",
+      "el": "-",
+      "wi": "-",
+      "li": "s",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Qitian Dasheng",
+    "arcana": "Tower",
+    "level": 67,
+    "inherits": "Ice A",
+    "unlock": "-",
+    "innate": [
+      "Myriad Arrows",
+      "Apt Pupil",
+      "Regenerate 3"
+    ],
+    "learned": [
+      {
+        "name": "Primal Force",
+        "level": 68
+      },
+      {
+        "name": "Revolution",
+        "level": 70
+      },
+      {
+        "name": "Akasha Arts",
+        "level": 72
+      },
+      {
+        "name": "Evade Strike",
+        "level": 73
+      }
+    ],
+    "stats": {
+      "st": 52,
+      "ma": 38,
+      "en": 39,
+      "ag": 50,
+      "lu": 41
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "n",
+      "fi": "w",
+      "ic": "-",
+      "el": "-",
+      "wi": "s",
+      "li": "-",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Mara",
+    "arcana": "Tower",
+    "level": 75,
+    "inherits": "Fire A",
+    "unlock": "-",
+    "innate": [
+      "Maralagidyne",
+      "Myriad Arrows",
+      "Spirit Drain"
+    ],
+    "learned": [
+      {
+        "name": "Primal Force",
+        "level": 76
+      },
+      {
+        "name": "Charge",
+        "level": 78
+      },
+      {
+        "name": "Pierce Amp",
+        "level": 80
+      },
+      {
+        "name": "Drain Light",
+        "level": 82
+      }
+    ],
+    "stats": {
+      "st": 60,
+      "ma": 50,
+      "en": 50,
+      "ag": 48,
+      "lu": 39
+    },
+    "resists": {
+      "sl": "-",
+      "st": "d",
+      "pi": "-",
+      "fi": "d",
+      "ic": "w",
+      "el": "-",
+      "wi": "-",
+      "li": "w",
+      "da": "d"
+    }
+  },
+  {
+    "name": "Masakado",
+    "arcana": "Tower",
+    "level": 79,
+    "inherits": "Almighty",
+    "unlock": "Request #87",
+    "innate": [
+      "Tempest Slash",
+      "Myriad Arrows",
+      "Magarudyne"
+    ],
+    "learned": [
+      {
+        "name": "Debilitate",
+        "level": 81
+      },
+      {
+        "name": "Crit Rate Amp",
+        "level": 83
+      },
+      {
+        "name": "Arms Master",
+        "level": 84
+      },
+      {
+        "name": "Unshaken Will",
+        "level": 86
+      }
+    ],
+    "stats": {
+      "st": 67,
+      "ma": 46,
+      "en": 55,
+      "ag": 43,
+      "lu": 48
+    },
+    "resists": {
+      "sl": "s",
+      "st": "s",
+      "pi": "s",
+      "fi": "-",
+      "ic": "-",
+      "el": "w",
+      "wi": "-",
+      "li": "r",
+      "da": "s"
+    }
+  },
+  {
+    "name": "Shiva",
+    "arcana": "Tower",
+    "level": 82,
+    "inherits": "Fire A",
+    "unlock": "-",
+    "innate": [
+      "Maziodyne",
+      "Enduring Soul",
+      "Invigorate 3"
+    ],
+    "learned": [
+      {
+        "name": "Pralaya",
+        "level": 83
+      },
+      {
+        "name": "Life Aid",
+        "level": 84
+      },
+      {
+        "name": "God's Hand",
+        "level": 86
+      },
+      {
+        "name": "Ali Dance",
+        "level": 88
+      }
+    ],
+    "stats": {
+      "st": 63,
+      "ma": 57,
+      "en": 48,
+      "ag": 57,
+      "lu": 55
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "n",
+      "fi": "-",
+      "ic": "w",
+      "el": "d",
+      "wi": "-",
+      "li": "n",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Chi You",
+    "arcana": "Tower",
+    "level": 86,
+    "inherits": "Wind A",
+    "unlock": "Tower Rank 10",
+    "innate": [
+      "Primal Force",
+      "Vorpal Blade",
+      "Shift Amp"
+    ],
+    "learned": [
+      {
+        "name": "Akasha Arts",
+        "level": 88
+      },
+      {
+        "name": "Charge",
+        "level": 89
+      },
+      {
+        "name": "Arms Master",
+        "level": 91
+      },
+      {
+        "name": "Drain Strike",
+        "level": 93
+      }
+    ],
+    "stats": {
+      "st": 69,
+      "ma": 50,
+      "en": 63,
+      "ag": 53,
+      "lu": 60
+    },
+    "resists": {
+      "sl": "s",
+      "st": "-",
+      "pi": "s",
+      "fi": "-",
+      "ic": "-",
+      "el": "w",
+      "wi": "-",
+      "li": "-",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Neko Shogun",
+    "arcana": "Star",
+    "level": 17,
+    "inherits": "Strike B",
+    "unlock": "-",
+    "innate": [
+      "Regenerate 1",
+      "Assault Dive",
+      "Rebellion"
+    ],
+    "learned": [
+      {
+        "name": "Sharp Student",
+        "level": 18
+      },
+      {
+        "name": "Swift Strike",
+        "level": 20
+      },
+      {
+        "name": "Resist Dizzy",
+        "level": 22
+      }
+    ],
+    "stats": {
+      "st": 15,
+      "ma": 12,
+      "en": 10,
+      "ag": 14,
+      "lu": 8
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "-",
+      "ic": "-",
+      "el": "s",
+      "wi": "w",
+      "li": "n",
+      "da": "n"
+    }
+  },
+  {
+    "name": "Setanta",
+    "arcana": "Star",
+    "level": 29,
+    "inherits": "Ice L",
+    "unlock": "-",
+    "innate": [
+      "Torrent Shot",
+      "Auto Tarukaja",
+      "Sharp Student"
+    ],
+    "learned": [
+      {
+        "name": "Zionga",
+        "level": 30
+      },
+      {
+        "name": "Charge",
+        "level": 31
+      },
+      {
+        "name": "Shift Boost",
+        "level": 33
+      },
+      {
+        "name": "Resist Fire",
+        "level": 34
+      }
+    ],
+    "stats": {
+      "st": 26,
+      "ma": 19,
+      "en": 17,
+      "ag": 21,
+      "lu": 15
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "s",
+      "fi": "w",
+      "ic": "-",
+      "el": "n",
+      "wi": "-",
+      "li": "-",
+      "da": "w"
+    }
+  },
+  {
+    "name": "Cendrillon",
+    "arcana": "Star",
+    "level": 36,
+    "inherits": "Light A",
+    "unlock": "DLC",
+    "innate": [
+      "Neuro Slash",
+      "Makouga",
+      "Slash Driver"
+    ],
+    "learned": [
+      {
+        "name": "Revolution",
+        "level": 37
+      },
+      {
+        "name": "Null Dizzy",
+        "level": 38
+      },
+      {
+        "name": "Vidyaraja's Blessing",
+        "level": 40
+      },
+      {
+        "name": "Tempest Slash",
+        "level": 42
+      }
+    ],
+    "stats": {
+      "st": 25,
+      "ma": 22,
+      "en": 20,
+      "ag": 28,
+      "lu": 20
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "-",
+      "ic": "-",
+      "el": "-",
+      "wi": "-",
+      "li": "s",
+      "da": "w"
+    }
+  },
+  {
+    "name": "Kaiwan",
+    "arcana": "Star",
+    "level": 42,
+    "inherits": "Dark A",
+    "unlock": "-",
+    "innate": [
+      "Virus Breath",
+      "Eerie Sound",
+      "Spirit Drain"
+    ],
+    "learned": [
+      {
+        "name": "Vile Assault",
+        "level": 43
+      },
+      {
+        "name": "Evil Smile",
+        "level": 44
+      },
+      {
+        "name": "Invigorate 2",
+        "level": 46
+      },
+      {
+        "name": "Evade Pierce",
+        "level": 47
+      }
+    ],
+    "stats": {
+      "st": 23,
+      "ma": 28,
+      "en": 25,
+      "ag": 25,
+      "lu": 32
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "w",
+      "fi": "s",
+      "ic": "s",
+      "el": "-",
+      "wi": "-",
+      "li": "-",
+      "da": "s"
+    }
+  },
+  {
+    "name": "Ganesha",
+    "arcana": "Star",
+    "level": 51,
+    "inherits": "Light A",
+    "unlock": "-",
+    "innate": [
+      "Deathbound",
+      "Garudyne",
+      "Revolution"
+    ],
+    "learned": [
+      {
+        "name": "Gigantic Fist",
+        "level": 52
+      },
+      {
+        "name": "Charge",
+        "level": 54
+      },
+      {
+        "name": "Endure",
+        "level": 55
+      },
+      {
+        "name": "Repel Pierce",
+        "level": 57
+      }
+    ],
+    "stats": {
+      "st": 39,
+      "ma": 31,
+      "en": 34,
+      "ag": 20,
+      "lu": 40
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "n",
+      "fi": "-",
+      "ic": "-",
+      "el": "-",
+      "wi": "d",
+      "li": "-",
+      "da": "w"
+    }
+  },
+  {
+    "name": "Vanadis",
+    "arcana": "Star",
+    "level": 58,
+    "inherits": "Light A",
+    "unlock": "DLC",
+    "innate": [
+      "Masquerade",
+      "Kougaon",
+      "Revolution"
+    ],
+    "learned": [
+      {
+        "name": "Soul Chain",
+        "level": 59
+      },
+      {
+        "name": "Makougaon",
+        "level": 61
+      },
+      {
+        "name": "Brave Blade",
+        "level": 62
+      },
+      {
+        "name": "Ali Dance",
+        "level": 64
+      }
+    ],
+    "stats": {
+      "st": 43,
+      "ma": 38,
+      "en": 30,
+      "ag": 42,
+      "lu": 33
+    },
+    "resists": {
+      "sl": "s",
+      "st": "-",
+      "pi": "-",
+      "fi": "-",
+      "ic": "-",
+      "el": "-",
+      "wi": "-",
+      "li": "n",
+      "da": "w"
+    }
+  },
+  {
+    "name": "Garuda",
+    "arcana": "Star",
+    "level": 64,
+    "inherits": "Wind L",
+    "unlock": "-",
+    "innate": [
+      "Garudyne",
+      "Tentarafoo",
+      "Masukukaja"
+    ],
+    "learned": [
+      {
+        "name": "Amrita Shower",
+        "level": 65
+      },
+      {
+        "name": "Magarudyne",
+        "level": 67
+      },
+      {
+        "name": "Panta Rhei",
+        "level": 70
+      }
+    ],
+    "stats": {
+      "st": 45,
+      "ma": 41,
+      "en": 35,
+      "ag": 51,
+      "lu": 36
+    },
+    "resists": {
+      "sl": "s",
+      "st": "s",
+      "pi": "-",
+      "fi": "s",
+      "ic": "w",
+      "el": "w",
+      "wi": "s",
+      "li": "n",
+      "da": "w"
+    }
+  },
+  {
+    "name": "Houou",
+    "arcana": "Star",
+    "level": 70,
+    "inherits": "Wind L",
+    "unlock": "Harabah II 225",
+    "innate": [
+      "Maragidyne",
+      "Samarecarm",
+      "Mediarama"
+    ],
+    "learned": [
+      {
+        "name": "Divine Grace",
+        "level": 71
+      },
+      {
+        "name": "Regenerate 3",
+        "level": 72
+      },
+      {
+        "name": "Null Pierce",
+        "level": 74
+      },
+      {
+        "name": "Salvation",
+        "level": 77
+      }
+    ],
+    "stats": {
+      "st": 35,
+      "ma": 57,
+      "en": 39,
+      "ag": 54,
+      "lu": 41
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "w",
+      "fi": "d",
+      "ic": "s",
+      "el": "w",
+      "wi": "n",
+      "li": "d",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Saturnus",
+    "arcana": "Star",
+    "level": 76,
+    "inherits": "Fire A",
+    "unlock": "Ryoji Max Link",
+    "innate": [
+      "Inferno",
+      "Maragidyne",
+      "Concentrate"
+    ],
+    "learned": [
+      {
+        "name": "Fire Amp",
+        "level": 77
+      },
+      {
+        "name": "Primal Force",
+        "level": 78
+      },
+      {
+        "name": "Heat Riser",
+        "level": 80
+      },
+      {
+        "name": "Repel Ice",
+        "level": 82
+      }
+    ],
+    "stats": {
+      "st": 43,
+      "ma": 70,
+      "en": 45,
+      "ag": 51,
+      "lu": 41
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "d",
+      "ic": "w",
+      "el": "-",
+      "wi": "n",
+      "li": "-",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Helel",
+    "arcana": "Star",
+    "level": 88,
+    "inherits": "Fire L",
+    "unlock": "Star Rank 10",
+    "innate": [
+      "Makougaon",
+      "Heat Riser",
+      "Salvation"
+    ],
+    "learned": [
+      {
+        "name": "Morning Star",
+        "level": 90
+      },
+      {
+        "name": "Life Aid",
+        "level": 92
+      },
+      {
+        "name": "Spell Master",
+        "level": 94
+      },
+      {
+        "name": "Almighty Boost",
+        "level": 95
+      }
+    ],
+    "stats": {
+      "st": 63,
+      "ma": 63,
+      "en": 62,
+      "ag": 58,
+      "lu": 58
+    },
+    "resists": {
+      "sl": "s",
+      "st": "s",
+      "pi": "s",
+      "fi": "-",
+      "ic": "w",
+      "el": "-",
+      "wi": "-",
+      "li": "d",
+      "da": "d"
+    }
+  },
+  {
+    "name": "Gurulu",
+    "arcana": "Moon",
+    "level": 14,
+    "inherits": "Dark A",
+    "unlock": "-",
+    "innate": [
+      "Eiha",
+      "Power Slash",
+      "Growth 1"
+    ],
+    "learned": [
+      {
+        "name": "Raging Tiger",
+        "level": 15
+      },
+      {
+        "name": "Auto Sukukaja",
+        "level": 16
+      },
+      {
+        "name": "Poison Mist",
+        "level": 18
+      },
+      {
+        "name": "Poison Boost",
+        "level": 19
+      }
+    ],
+    "stats": {
+      "st": 13,
+      "ma": 8,
+      "en": 10,
+      "ag": 12,
+      "lu": 6
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "w",
+      "ic": "-",
+      "el": "-",
+      "wi": "s",
+      "li": "w",
+      "da": "n"
+    }
+  },
+  {
+    "name": "Yamata-no-Orochi",
+    "arcana": "Moon",
+    "level": 25,
+    "inherits": "Strike A",
+    "unlock": "-",
+    "innate": [
+      "Bufula",
+      "Zio",
+      "Single Shot"
+    ],
+    "learned": [
+      {
+        "name": "Single-Target Boost",
+        "level": 26
+      },
+      {
+        "name": "Null Freeze",
+        "level": 27
+      },
+      {
+        "name": "Marakukaja",
+        "level": 29
+      },
+      {
+        "name": "Cruel Attack",
+        "level": 30
+      }
+    ],
+    "stats": {
+      "st": 19,
+      "ma": 19,
+      "en": 17,
+      "ag": 13,
+      "lu": 14
+    },
+    "resists": {
+      "sl": "w",
+      "st": "-",
+      "pi": "-",
+      "fi": "-",
+      "ic": "n",
+      "el": "n",
+      "wi": "-",
+      "li": "-",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Kaguya",
+    "arcana": "Moon",
+    "level": 34,
+    "inherits": "Ice A",
+    "unlock": "DLC",
+    "innate": [
+      "Shining Arrows",
+      "Mediarama",
+      "Divine Grace"
+    ],
+    "learned": [
+      {
+        "name": "Multi-Target Boost",
+        "level": 35
+      },
+      {
+        "name": "High Counter",
+        "level": 37
+      },
+      {
+        "name": "Amrita Shower",
+        "level": 38
+      },
+      {
+        "name": "Diarahan",
+        "level": 39
+      }
+    ],
+    "stats": {
+      "st": 19,
+      "ma": 32,
+      "en": 28,
+      "ag": 19,
+      "lu": 11
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "w",
+      "ic": "-",
+      "el": "-",
+      "wi": "s",
+      "li": "n",
+      "da": "n"
+    }
+  },
+  {
+    "name": "Girimekhala",
+    "arcana": "Moon",
+    "level": 39,
+    "inherits": "Elec D",
+    "unlock": "-",
+    "innate": [
+      "Cruel Attack",
+      "Mudoon",
+      "Marakunda"
+    ],
+    "learned": [
+      {
+        "name": "Virus Breath",
+        "level": 40
+      },
+      {
+        "name": "Heat Wave",
+        "level": 42
+      },
+      {
+        "name": "Mamudoon",
+        "level": 44
+      },
+      {
+        "name": "Repel Slash",
+        "level": 46
+      }
+    ],
+    "stats": {
+      "st": 36,
+      "ma": 26,
+      "en": 28,
+      "ag": 20,
+      "lu": 20
+    },
+    "resists": {
+      "sl": "r",
+      "st": "-",
+      "pi": "r",
+      "fi": "-",
+      "ic": "-",
+      "el": "-",
+      "wi": "w",
+      "li": "w",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Dionysus",
+    "arcana": "Moon",
+    "level": 49,
+    "inherits": "Elec A",
+    "unlock": "-",
+    "innate": [
+      "Ziodyne",
+      "Marakukaja",
+      "Makarakarn"
+    ],
+    "learned": [
+      {
+        "name": "Resist Slash",
+        "level": 50
+      },
+      {
+        "name": "Mazionga",
+        "level": 51
+      },
+      {
+        "name": "Heat Wave",
+        "level": 52
+      },
+      {
+        "name": "Regenerate 3",
+        "level": 54
+      }
+    ],
+    "stats": {
+      "st": 30,
+      "ma": 38,
+      "en": 26,
+      "ag": 30,
+      "lu": 33
+    },
+    "resists": {
+      "sl": "-",
+      "st": "s",
+      "pi": "-",
+      "fi": "-",
+      "ic": "-",
+      "el": "r",
+      "wi": "w",
+      "li": "-",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Chernobog",
+    "arcana": "Moon",
+    "level": 56,
+    "inherits": "Ice D",
+    "unlock": "-",
+    "innate": [
+      "Tempest Slash",
+      "Maeiga",
+      "Apt Pupil"
+    ],
+    "learned": [
+      {
+        "name": "Eigaon",
+        "level": 57
+      },
+      {
+        "name": "Poison Mist",
+        "level": 58
+      },
+      {
+        "name": "Shift Amp",
+        "level": 60
+      },
+      {
+        "name": "Brave Blade",
+        "level": 61
+      }
+    ],
+    "stats": {
+      "st": 48,
+      "ma": 41,
+      "en": 31,
+      "ag": 35,
+      "lu": 32
+    },
+    "resists": {
+      "sl": "n",
+      "st": "-",
+      "pi": "s",
+      "fi": "w",
+      "ic": "-",
+      "el": "-",
+      "wi": "-",
+      "li": "-",
+      "da": "d"
+    }
+  },
+  {
+    "name": "Seth",
+    "arcana": "Moon",
+    "level": 62,
+    "inherits": "Dark A",
+    "unlock": "-",
+    "innate": [
+      "Agidyne",
+      "Garudyne",
+      "Tetrakarn"
+    ],
+    "learned": [
+      {
+        "name": "Makarakarn",
+        "level": 63
+      },
+      {
+        "name": "Fire Break",
+        "level": 64
+      },
+      {
+        "name": "Maragidyne",
+        "level": 66
+      },
+      {
+        "name": "Repel Ice",
+        "level": 68
+      }
+    ],
+    "stats": {
+      "st": 47,
+      "ma": 49,
+      "en": 42,
+      "ag": 29,
+      "lu": 35
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "r",
+      "ic": "w",
+      "el": "-",
+      "wi": "-",
+      "li": "w",
+      "da": "s"
+    }
+  },
+  {
+    "name": "Baal Zebul",
+    "arcana": "Moon",
+    "level": 72,
+    "inherits": "Ice D",
+    "unlock": "-",
+    "innate": [
+      "Magarudyne",
+      "Eigaon",
+      "Megidola"
+    ],
+    "learned": [
+      {
+        "name": "Matarukaja",
+        "level": 73
+      },
+      {
+        "name": "Ziodyne",
+        "level": 74
+      },
+      {
+        "name": "Maeigaon",
+        "level": 76
+      },
+      {
+        "name": "Panta Rhei",
+        "level": 78
+      }
+    ],
+    "stats": {
+      "st": 51,
+      "ma": 56,
+      "en": 45,
+      "ag": 42,
+      "lu": 41
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "w",
+      "ic": "s",
+      "el": "s",
+      "wi": "s",
+      "li": "w",
+      "da": "r"
+    }
+  },
+  {
+    "name": "Sandalphon",
+    "arcana": "Moon",
+    "level": 80,
+    "inherits": "Light A",
+    "unlock": "Moon Rank 10",
+    "innate": [
+      "Divine Judgment",
+      "Mediarahan",
+      "Akasha Arts"
+    ],
+    "learned": [
+      {
+        "name": "Angelic Grace",
+        "level": 81
+      },
+      {
+        "name": "Makougaon",
+        "level": 83
+      },
+      {
+        "name": "Salvation",
+        "level": 84
+      },
+      {
+        "name": "Drain Dark",
+        "level": 87
+      }
+    ],
+    "stats": {
+      "st": 53,
+      "ma": 53,
+      "en": 67,
+      "ag": 46,
+      "lu": 49
+    },
+    "resists": {
+      "sl": "n",
+      "st": "-",
+      "pi": "-",
+      "fi": "-",
+      "ic": "-",
+      "el": "s",
+      "wi": "-",
+      "li": "r",
+      "da": "w"
+    }
+  },
+  {
+    "name": "Yatagarasu",
+    "arcana": "Sun",
+    "level": 24,
+    "inherits": "Fire L",
+    "unlock": "-",
+    "innate": [
+      "Growth 1",
+      "Sukunda",
+      "Zan-ei"
+    ],
+    "learned": [
+      {
+        "name": "Sukukaja",
+        "level": 25
+      },
+      {
+        "name": "Diarama",
+        "level": 26
+      },
+      {
+        "name": "Infuriate",
+        "level": 28
+      },
+      {
+        "name": "Masukunda",
+        "level": 30
+      }
+    ],
+    "stats": {
+      "st": 16,
+      "ma": 16,
+      "en": 14,
+      "ag": 24,
+      "lu": 13
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "-",
+      "ic": "w",
+      "el": "-",
+      "wi": "s",
+      "li": "n",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Thunderbird",
+    "arcana": "Sun",
+    "level": 35,
+    "inherits": "Lidark A",
+    "unlock": "-",
+    "innate": [
+      "Mazionga",
+      "Shock Boost"
+    ],
+    "learned": [
+      {
+        "name": "Counterstrike",
+        "level": 36
+      },
+      {
+        "name": "Rebellion",
+        "level": 37
+      },
+      {
+        "name": "Ziodyne",
+        "level": 39
+      },
+      {
+        "name": "Null Elec",
+        "level": 41
+      }
+    ],
+    "stats": {
+      "st": 18,
+      "ma": 28,
+      "en": 18,
+      "ag": 32,
+      "lu": 21
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "w",
+      "fi": "-",
+      "ic": "-",
+      "el": "d",
+      "wi": "-",
+      "li": "n",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Quetzalcoatl",
+    "arcana": "Sun",
+    "level": 45,
+    "inherits": "Wind L",
+    "unlock": "-",
+    "innate": [
+      "Bufula",
+      "Garudyne",
+      "Growth 3"
+    ],
+    "learned": [
+      {
+        "name": "Single-Target Boost",
+        "level": 46
+      },
+      {
+        "name": "Bufudyne",
+        "level": 48
+      },
+      {
+        "name": "Resist Ailments",
+        "level": 50
+      },
+      {
+        "name": "Ice Amp",
+        "level": 51
+      }
+    ],
+    "stats": {
+      "st": 25,
+      "ma": 35,
+      "en": 33,
+      "ag": 30,
+      "lu": 25
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "-",
+      "ic": "n",
+      "el": "-",
+      "wi": "s",
+      "li": "n",
+      "da": "w"
+    }
+  },
+  {
+    "name": "Jatayu",
+    "arcana": "Sun",
+    "level": 55,
+    "inherits": "Slash A",
+    "unlock": "-",
+    "innate": [
+      "Garudyne",
+      "Magarula",
+      "Growth 3"
+    ],
+    "learned": [
+      {
+        "name": "Masukunda",
+        "level": 56
+      },
+      {
+        "name": "Evade Pierce",
+        "level": 58
+      },
+      {
+        "name": "Amrita Shower",
+        "level": 59
+      },
+      {
+        "name": "Magarudyne",
+        "level": 61
+      }
+    ],
+    "stats": {
+      "st": 33,
+      "ma": 40,
+      "en": 30,
+      "ag": 50,
+      "lu": 28
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "w",
+      "fi": "s",
+      "ic": "s",
+      "el": "w",
+      "wi": "d",
+      "li": "s",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Horus",
+    "arcana": "Sun",
+    "level": 67,
+    "inherits": "Light A",
+    "unlock": "Akihiko Max Link",
+    "innate": [
+      "Mahamaon",
+      "Growth 3",
+      "Auto Masuku"
+    ],
+    "learned": [
+      {
+        "name": "Samarecarm",
+        "level": 68
+      },
+      {
+        "name": "Kougaon",
+        "level": 70
+      },
+      {
+        "name": "Amrita Shower",
+        "level": 71
+      },
+      {
+        "name": "Evade Dark",
+        "level": 73
+      }
+    ],
+    "stats": {
+      "st": 42,
+      "ma": 53,
+      "en": 34,
+      "ag": 48,
+      "lu": 40
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "-",
+      "ic": "s",
+      "el": "n",
+      "wi": "-",
+      "li": "r",
+      "da": "w"
+    }
+  },
+  {
+    "name": "Vishnu",
+    "arcana": "Sun",
+    "level": 78,
+    "inherits": "Light A",
+    "unlock": "-",
+    "innate": [
+      "Akasha Arts",
+      "Bufudyne",
+      "Ziodyne"
+    ],
+    "learned": [
+      {
+        "name": "Panta Rhei",
+        "level": 79
+      },
+      {
+        "name": "Concentrate",
+        "level": 80
+      },
+      {
+        "name": "Ali Dance",
+        "level": 82
+      },
+      {
+        "name": "Salvation",
+        "level": 84
+      }
+    ],
+    "stats": {
+      "st": 65,
+      "ma": 55,
+      "en": 50,
+      "ag": 53,
+      "lu": 42
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "-",
+      "ic": "n",
+      "el": "n",
+      "wi": "-",
+      "li": "d",
+      "da": "w"
+    }
+  },
+  {
+    "name": "Asura",
+    "arcana": "Sun",
+    "level": 85,
+    "inherits": "Almighty",
+    "unlock": "Sun Rank 10",
+    "innate": [
+      "Agidyne",
+      "Akasha Arts",
+      "Unshaken Will"
+    ],
+    "learned": [
+      {
+        "name": "Heat Riser",
+        "level": 86
+      },
+      {
+        "name": "Strike Amp",
+        "level": 88
+      },
+      {
+        "name": "God's Hand",
+        "level": 90
+      },
+      {
+        "name": "Firm Stance",
+        "level": 91
+      }
+    ],
+    "stats": {
+      "st": 75,
+      "ma": 55,
+      "en": 58,
+      "ag": 50,
+      "lu": 54
+    },
+    "resists": {
+      "sl": "-",
+      "st": "n",
+      "pi": "-",
+      "fi": "d",
+      "ic": "-",
+      "el": "-",
+      "wi": "w",
+      "li": "n",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Anubis",
+    "arcana": "Judgement",
+    "level": 40,
+    "inherits": "Lidark A",
+    "unlock": "-",
+    "innate": [
+      "Hamaon",
+      "Mudoon",
+      "Maeiga"
+    ],
+    "learned": [
+      {
+        "name": "Makouga",
+        "level": 41
+      },
+      {
+        "name": "Makarakarn",
+        "level": 43
+      },
+      {
+        "name": "Growth 2",
+        "level": 44
+      },
+      {
+        "name": "Resist Dark",
+        "level": 45
+      }
+    ],
+    "stats": {
+      "st": 27,
+      "ma": 35,
+      "en": 30,
+      "ag": 21,
+      "lu": 26
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "-",
+      "ic": "-",
+      "el": "-",
+      "wi": "-",
+      "li": "n",
+      "da": "n"
+    }
+  },
+  {
+    "name": "Trumpeter",
+    "arcana": "Judgement",
+    "level": 59,
+    "inherits": "Almighty",
+    "unlock": "-",
+    "innate": [
+      "Hamaon",
+      "Mudoon",
+      "High Counter"
+    ],
+    "learned": [
+      {
+        "name": "Makougaon",
+        "level": 60
+      },
+      {
+        "name": "Resist Ailments",
+        "level": 62
+      },
+      {
+        "name": "Mediarahan",
+        "level": 63
+      },
+      {
+        "name": "Debilitate",
+        "level": 65
+      }
+    ],
+    "stats": {
+      "st": 44,
+      "ma": 44,
+      "en": 37,
+      "ag": 35,
+      "lu": 33
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "-",
+      "ic": "n",
+      "el": "-",
+      "wi": "w",
+      "li": "r",
+      "da": "n"
+    }
+  },
+  {
+    "name": "Michael",
+    "arcana": "Judgement",
+    "level": 70,
+    "inherits": "Elec A",
+    "unlock": "Ken Max Link",
+    "innate": [
+      "Heaven's Blade",
+      "Divine Judgment",
+      "Angelic Grace"
+    ],
+    "learned": [
+      {
+        "name": "Makougaon",
+        "level": 72
+      },
+      {
+        "name": "Maziodyne",
+        "level": 73
+      },
+      {
+        "name": "Heat Riser",
+        "level": 75
+      },
+      {
+        "name": "Drain Pierce",
+        "level": 77
+      }
+    ],
+    "stats": {
+      "st": 56,
+      "ma": 48,
+      "en": 46,
+      "ag": 37,
+      "lu": 42
+    },
+    "resists": {
+      "sl": "s",
+      "st": "-",
+      "pi": "s",
+      "fi": "-",
+      "ic": "-",
+      "el": "-",
+      "wi": "w",
+      "li": "r",
+      "da": "s"
+    }
+  },
+  {
+    "name": "Satan",
+    "arcana": "Judgement",
+    "level": 82,
+    "inherits": "Elec A",
+    "unlock": "-",
+    "innate": [
+      "Diamond Dust",
+      "Maeigaon",
+      "Resist Ailments"
+    ],
+    "learned": [
+      {
+        "name": "Megidolaon",
+        "level": 83
+      },
+      {
+        "name": "Concentrate",
+        "level": 84
+      },
+      {
+        "name": "Debilitate",
+        "level": 86
+      },
+      {
+        "name": "Repel Wind",
+        "level": 88
+      },
+      {
+        "name": "Black Viper",
+        "level": 89
+      }
+    ],
+    "stats": {
+      "st": 55,
+      "ma": 68,
+      "en": 52,
+      "ag": 43,
+      "lu": 53
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "s",
+      "ic": "r",
+      "el": "-",
+      "wi": "w",
+      "li": "-",
+      "da": "d"
+    }
+  },
+  {
+    "name": "Lucifer",
+    "arcana": "Judgement",
+    "level": 89,
+    "inherits": "Dark A",
+    "unlock": "Request #81",
+    "innate": [
+      "Megidolaon",
+      "Debilitate",
+      "Brave Blade"
+    ],
+    "learned": [
+      {
+        "name": "Inferno",
+        "level": 90
+      },
+      {
+        "name": "Panta Rhei",
+        "level": 92
+      },
+      {
+        "name": "Diamond Dust",
+        "level": 94
+      },
+      {
+        "name": "Resist Phys",
+        "level": 96
+      }
+    ],
+    "stats": {
+      "st": 70,
+      "ma": 70,
+      "en": 61,
+      "ag": 51,
+      "lu": 55
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "d",
+      "ic": "-",
+      "el": "d",
+      "wi": "-",
+      "li": "-",
+      "da": "r"
+    }
+  },
+  {
+    "name": "Messiah",
+    "arcana": "Judgement",
+    "level": 91,
+    "inherits": "Light A",
+    "unlock": "Judgement Rank 10",
+    "innate": [
+      "Megidolaon",
+      "God's Hand",
+      "Salvation"
+    ],
+    "learned": [
+      {
+        "name": "Enduring Soul",
+        "level": 92
+      },
+      {
+        "name": "Regenerate 3",
+        "level": 93
+      },
+      {
+        "name": "Invigorate 3",
+        "level": 94
+      },
+      {
+        "name": "Null Phys",
+        "level": 96
+      },
+      {
+        "name": "Magic Ability",
+        "level": 98
+      }
+    ],
+    "stats": {
+      "st": 65,
+      "ma": 70,
+      "en": 62,
+      "ag": 59,
+      "lu": 59
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "s",
+      "ic": "s",
+      "el": "s",
+      "wi": "s",
+      "li": "r",
+      "da": "r"
+    }
+  },
+  {
+    "name": "Nidhoggr",
+    "arcana": "Aeon",
+    "level": 47,
+    "inherits": "Elec D",
+    "unlock": "-",
+    "innate": [
+      "Matarunda",
+      "Mudoon",
+      "Heat Wave"
+    ],
+    "learned": [
+      {
+        "name": "Virus Breath",
+        "level": 48
+      },
+      {
+        "name": "Stagnant Air",
+        "level": 49
+      },
+      {
+        "name": "Ailment Boost",
+        "level": 51
+      },
+      {
+        "name": "Null Light",
+        "level": 53
+      }
+    ],
+    "stats": {
+      "st": 36,
+      "ma": 29,
+      "en": 43,
+      "ag": 21,
+      "lu": 28
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "s",
+      "fi": "-",
+      "ic": "n",
+      "el": "n",
+      "wi": "w",
+      "li": "w",
+      "da": "s"
+    }
+  },
+  {
+    "name": "Uriel",
+    "arcana": "Aeon",
+    "level": 57,
+    "inherits": "Fire L",
+    "unlock": "-",
+    "innate": [
+      "Vorpal Blade",
+      "Kougaon",
+      "Sharp Student"
+    ],
+    "learned": [
+      {
+        "name": "Agidyne",
+        "level": 58
+      },
+      {
+        "name": "Angelic Grace",
+        "level": 60
+      },
+      {
+        "name": "Mahamaon",
+        "level": 61
+      },
+      {
+        "name": "Heaven's Blade",
+        "level": 63
+      }
+    ],
+    "stats": {
+      "st": 47,
+      "ma": 42,
+      "en": 35,
+      "ag": 36,
+      "lu": 30
+    },
+    "resists": {
+      "sl": "s",
+      "st": "-",
+      "pi": "-",
+      "fi": "d",
+      "ic": "w",
+      "el": "n",
+      "wi": "-",
+      "li": "n",
+      "da": "w"
+    }
+  },
+  {
+    "name": "Ananta",
+    "arcana": "Aeon",
+    "level": 73,
+    "inherits": "Wind A",
+    "unlock": "-",
+    "innate": [
+      "Vile Assault",
+      "Dekunda",
+      "Auto Maraku"
+    ],
+    "learned": [
+      {
+        "name": "Evade Slash",
+        "level": 74
+      },
+      {
+        "name": "Resist Ailments",
+        "level": 75
+      },
+      {
+        "name": "Growth 3",
+        "level": 77
+      },
+      {
+        "name": "Drain Slash",
+        "level": 80
+      }
+    ],
+    "stats": {
+      "st": 51,
+      "ma": 51,
+      "en": 68,
+      "ag": 35,
+      "lu": 42
+    },
+    "resists": {
+      "sl": "w",
+      "st": "-",
+      "pi": "s",
+      "fi": "-",
+      "ic": "d",
+      "el": "w",
+      "wi": "-",
+      "li": "n",
+      "da": "-"
+    }
+  },
+  {
+    "name": "Metatron",
+    "arcana": "Aeon",
+    "level": 87,
+    "inherits": "Light A",
+    "unlock": "Aeon Rank 10",
+    "innate": [
+      "Makougaon",
+      "Divine Judgment",
+      "God's Hand"
+    ],
+    "learned": [
+      {
+        "name": "Megidolaon",
+        "level": 89
+      },
+      {
+        "name": "Salvation",
+        "level": 90
+      },
+      {
+        "name": "Light Amp",
+        "level": 92
+      },
+      {
+        "name": "Repel Elec",
+        "level": 94
+      }
+    ],
+    "stats": {
+      "st": 60,
+      "ma": 65,
+      "en": 65,
+      "ag": 55,
+      "lu": 53
+    },
+    "resists": {
+      "sl": "-",
+      "st": "-",
+      "pi": "-",
+      "fi": "r",
+      "ic": "s",
+      "el": "w",
+      "wi": "r",
+      "li": "r",
+      "da": "w"
+    }
+  }
+]
