@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>P3R Fusion Predictor</title>
+    <title>P3R Fusion — full fusion route planner for Persona 3 Reload</title>
+    <meta name="description" content="Plan every fusion step for a Persona 3 Reload persona: what to obtain, what to fuse, what to inherit, and exactly why a skill is impossible.">
     
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -409,7 +410,15 @@
         <!-- Configuration Panel -->
         <div class="glass-panel">
             <h1>P3R Fusion</h1>
-            <p class="subtitle">Random Forest Predictor</p>
+            <p class="subtitle">
+                Full fusion route planner for Persona 3 Reload — every persona to
+                obtain, every fusion, what to inherit at each step, and a specific
+                reason for anything that is impossible.
+            </p>
+            <p class="subtitle" style="margin-top:-1.25rem;font-size:.8rem;opacity:.65;">
+                Decisions come from an exact solver over the game's own tables, not
+                a guess. Skills it cannot give you are reported, never approximated.
+            </p>
 
             <form id="predictForm">
                 <div class="form-group">
@@ -437,8 +446,9 @@
                         <span>Fast mode — skip the Random Forest ranking layer</span>
                     </label>
                     <p class="subtitle" style="margin:.35rem 0 0;font-size:.8rem;opacity:.7;">
-                        The RF layer only re-orders candidates, so the route and its cost are
-                        identical either way — it is just several seconds slower.
+                        The RF layer only re-orders search candidates, so the route and its
+                        cost are identical either way — it is just several seconds slower.
+                        The trained model is not shipped in the public build, so this stays on.
                     </p>
                 </div>
 
@@ -453,8 +463,13 @@
 
                 <button type="submit" id="submitBtn">
                     <div class="loader" id="loader"></div>
-                    <span id="btnText">Predict Route</span>
+                    <span id="btnText">Plan the route</span>
                 </button>
+                <p class="subtitle" id="coldStartNote"
+                   style="margin:.75rem 0 0;font-size:.78rem;opacity:.6;text-align:center;">
+                    Hosted on a free tier that sleeps when idle — the very first
+                    request after a quiet spell can take up to a minute.
+                </p>
             </form>
         </div>
 
@@ -573,7 +588,12 @@
                 // UI Loading state
                 btn.disabled = true;
                 loader.style.display = 'inline-block';
-                btnText.textContent = 'Analyzing...';
+                btnText.textContent = 'Searching…';
+                // Free tier bisa tidur; tanpa kabar, jeda 40 detik terasa seperti
+                // aplikasi mati. Naikkan pesannya seiring waktu.
+                clearTimeout(window.__slow1); clearTimeout(window.__slow2);
+                window.__slow1 = setTimeout(() => { btnText.textContent = 'Still searching…'; }, 6000);
+                window.__slow2 = setTimeout(() => { btnText.textContent = 'Waking the server…'; }, 15000);
                 
                 emptyState.style.display = 'none';
                 resultsContainer.innerHTML = '';
@@ -619,9 +639,10 @@
                         summaryLine.innerHTML = `<span style="color: var(--danger)">${result.error}${hint}</span>`;
                     } else if (result.summary) {
                         const s = result.summary;
-                        summaryLine.innerHTML = `${s.verdict} · ${s.fusions} fusions · cost ${s.cost}`
+                            summaryLine.innerHTML = `${s.verdict} · ${s.fusions} fusions · cost ${s.cost}`
                             + ` · depth ${s.depth} · ${s.nodes} nodes searched · ${s.ms}ms`
-                            + (s.rf ? ` · RF scored ${s.rf_rows_scored} candidates` : ' · RF off');
+                            + (s.rf ? ` · RF scored ${s.rf_rows_scored} candidates` : ' · exact solver only')
+                            + (s.rf_note ? `<br><span style="color:#fbbf24;font-size:.85em">${s.rf_note}</span>` : '');
                     } else {
                         summaryLine.textContent = '';
                     }
@@ -807,9 +828,12 @@
                     console.error(err);
                     resultsContainer.innerHTML = `<div class="result-card" style="border-color: var(--danger);"><div class="skill-name" style="color: var(--danger)">Error: ${err.message}</div></div>`;
                 } finally {
+                    // Wajib dibersihkan: kalau tidak, teks "Waking the server…"
+                    // muncul belakangan padahal hasilnya sudah tampil.
+                    clearTimeout(window.__slow1); clearTimeout(window.__slow2);
                     btn.disabled = false;
                     loader.style.display = 'none';
-                    btnText.textContent = 'Predict Route';
+                    btnText.textContent = 'Plan the route';
                 }
             });
         });

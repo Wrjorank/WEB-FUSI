@@ -89,10 +89,18 @@ def main():
             f"bukan hasil fusi. Kalau Social Link-nya sudah maks, ulangi dengan "
             f"--unlocked supaya ia boleh difusi ulang dari Compendium.")
 
-    ranker = None
+    # Layer RF sepenuhnya opsional. Di deployment gratis, model 62 MB dan
+    # scikit-learn sengaja tidak diikutkan — jadi ketiadaannya harus menurunkan
+    # mode dengan tenang, bukan menjatuhkan seluruh request. Rencana dan biaya
+    # yang dihasilkan tetap identik; RF hanya mengurutkan kandidat.
+    ranker, rf_note = None, None
     if not a.no_rf:
-        from rf_rank import RFRanker
-        ranker = RFRanker()
+        try:
+            from rf_rank import RFRanker
+            ranker = RFRanker()
+        except (ImportError, OSError, FileNotFoundError) as e:
+            rf_note = (f"layer Random Forest dilewati — {type(e).__name__}: {e}. "
+                       f"Hasilnya sama persis, hanya urutan pencarian yang beda.")
 
     n_ings = len(db['special'][target['name']]) if target['name'] in db['special'] else 2
     cap_slots = MAX_SLOTS - (len(target['innate']) if a.strictinnate else 0)
@@ -251,11 +259,13 @@ def main():
                                  only_contributors=not a.expand_all)
     got = len(wanted) - len(rejected)
     verdict = '✔ BISA' if got == len(wanted) else f'◐ SEBAGIAN — {got}/{len(wanted)} skill'
-    rf_note = (f", RF menskor {ranker.rows_scored} kandidat dalam {ranker.calls} batch"
-               if ranker else '')
+    rf_txt = (f", RF menskor {ranker.rows_scored} kandidat dalam {ranker.calls} batch"
+              if ranker else '')
     log('')
     log(f"{verdict} — {count_fusions(sol)} fusi total, biaya {sol['cost']:.1f}, "
-        f"depth {used_depth}, {nodes} node dicari, {ms}ms{rf_note}")
+        f"depth {used_depth}, {nodes} node dicari, {ms}ms{rf_txt}")
+    if rf_note:
+        log(f"  ⚠ {rf_note}")
 
     # ------------------------------------------------------------- render --
     log('')
@@ -376,8 +386,9 @@ def main():
         'verdict': verdict, 'got': got, 'wanted': len(wanted),
         'fusions': count_fusions(sol), 'cost': round(float(sol['cost']), 1),
         'depth': used_depth, 'nodes': nodes, 'ms': ms,
-        'rf': not a.no_rf,
+        'rf': ranker is not None,
         'rf_rows_scored': ranker.rows_scored if ranker else 0,
+        'rf_note': rf_note,
     }
     J['levelup_schedule'] = [{'level': lv, 'skill': nm, 'action': act}
                              for lv, nm, act in sim['log']]
