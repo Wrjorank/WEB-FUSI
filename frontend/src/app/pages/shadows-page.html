@@ -1,0 +1,113 @@
+<section class="head">
+  <h1>Daftar Shadow</h1>
+  <p>Semua musuh di Tartarus beserta afinitas, drop, dan lokasinya. Klik baris untuk melihat skill, stat, dan ketahanan ailment.</p>
+</section>
+
+<div class="filters panel">
+  <div class="seg">
+    <button [class.on]="ep() === 'base'" (click)="setEp('base')">Reload</button>
+    <button [class.on]="ep() === 'aigis'" (click)="setEp('aigis')">Episode Aigis</button>
+  </div>
+  <input type="search" placeholder="Cari nama, skill, drop, atau lokasi…" [value]="q()" (input)="q.set($any($event.target).value)" />
+  <select [value]="arcana()" (change)="arcana.set($any($event.target).value)">
+    <option value="">Semua arcana</option>
+    @for (a of arcanas(); track a) { <option [value]="a">{{ a }}</option> }
+  </select>
+  <select [value]="weak()" (change)="weak.set($any($event.target).value)">
+    <option value="">Lemah terhadap…</option>
+    @for (e of elements; track e.key) { <option [value]="e.key">{{ e.name }}</option> }
+  </select>
+  <div class="seg">
+    <button [class.on]="bossOnly()" (click)="bossOnly.set(!bossOnly())">Boss saja</button>
+  </div>
+  <span class="count">{{ rows().length }} / {{ scoped().length }} shadow · <a href="javascript:void 0" (click)="reset()">reset</a></span>
+</div>
+
+<div class="legend">
+  <app-aff kind="weak" /> lemah <app-aff kind="resist" /> tahan <app-aff kind="null" /> kebal
+  <app-aff kind="repel" /> pantul <app-aff kind="drain" /> serap
+</div>
+
+@if (error()) {
+  <div class="panel state">Gagal memuat data shadow: {{ error() }}</div>
+} @else if (loading()) {
+  <div class="panel state">Memuat data…</div>
+} @else {
+  <div class="panel table-wrap">
+    <table>
+      <thead>
+        <tr class="group">
+          <th colspan="6"></th>
+          <th [attr.colspan]="elements.length">Afinitas</th>
+          <th></th>
+        </tr>
+        <tr class="cols">
+          <th class="sortable" [class.sorted]="arrow('arcana')" (click)="sortBy('arcana')">Arcana {{ arrow('arcana') }}</th>
+          <th class="sortable num" [class.sorted]="arrow('level')" (click)="sortBy('level')">Lv {{ arrow('level') }}</th>
+          <th class="sortable" [class.sorted]="arrow('name')" (click)="sortBy('name')">Nama {{ arrow('name') }}</th>
+          <th class="sortable num" [class.sorted]="arrow('hp')" (click)="sortBy('hp')">HP {{ arrow('hp') }}</th>
+          <th class="sortable num" [class.sorted]="arrow('mp')" (click)="sortBy('mp')">SP {{ arrow('mp') }}</th>
+          <th class="sortable num" [class.sorted]="arrow('exp')" (click)="sortBy('exp')">EXP {{ arrow('exp') }}</th>
+          @for (e of elements; track e.key) { <th class="el" [title]="e.name"><span [class]="'el--' + e.key">{{ e.short }}</span></th> }
+          <th class="sortable" [class.sorted]="arrow('area')" (click)="sortBy('area')">Lokasi {{ arrow('area') }}</th>
+        </tr>
+      </thead>
+      <tbody>
+        @for (s of rows(); track key(s); let i = $index) {
+          <tr class="row" [class.open]="open() === key(s)" [class.arc-start]="isArcStart(i)" (click)="toggle(key(s))">
+            <td class="arc">{{ s.arcana }}</td>
+            <td class="num">{{ s.level }}</td>
+            <td class="name">{{ s.name }} @if (isBoss(s)) { <span class="tag tag--p">Boss</span> }</td>
+            <td class="num">{{ s.hp }}</td>
+            <td class="num">{{ s.mp }}</td>
+            <td class="num dim">{{ s.exp }}</td>
+            @for (e of elements; track e.key) { <td class="el"><app-aff [kind]="s.res[e.key]" /></td> }
+            <td class="dim">{{ s.area }}</td>
+          </tr>
+          @if (open() === key(s)) {
+            <tr class="detail">
+              <td [attr.colspan]="7 + elements.length">
+                <div class="detail-grid">
+                  <div>
+                    <h4>Skill</h4>
+                    <div class="chips">
+                      @for (k of s.skills; track k) { <span class="chip" [appSkillTip]="k">{{ k }}</span> }
+                      @empty { <span class="dim">-</span> }
+                    </div>
+                  </div>
+                  <div>
+                    <h4>Drop</h4>
+                    <div class="chips">
+                      @for (d of dropList(s); track d[0]) { <span class="chip">{{ d[0] }}<small>{{ d[1] }}%</small></span> }
+                      @empty { <span class="dim">Tidak ada</span> }
+                    </div>
+                  </div>
+                  <div>
+                    <h4>Ailment</h4>
+                    @if (hasAil(s)) {
+                      <dl class="kv">
+                        @for (a of ailments; track a) {
+                          @if (s.ail[a]) { <dt>{{ a }}</dt><dd><app-aff [kind]="s.ail[a]" /></dd> }
+                        }
+                      </dl>
+                    } @else { <span class="dim">Semua normal</span> }
+                  </div>
+                  <div>
+                    <h4>Stat</h4>
+                    <div class="bars">
+                      @for (k of statKeys; track k) {
+                        <div class="bar"><span>{{ k }}</span><span class="track"><span class="fill" [style.width.%]="s.stats[k] / 99 * 100"></span></span><span class="v">{{ s.stats[k] }}</span></div>
+                      }
+                    </div>
+                  </div>
+                </div>
+              </td>
+            </tr>
+          }
+        } @empty {
+          <tr><td class="empty" [attr.colspan]="7 + elements.length">Tidak ada shadow yang cocok.</td></tr>
+        }
+      </tbody>
+    </table>
+  </div>
+}

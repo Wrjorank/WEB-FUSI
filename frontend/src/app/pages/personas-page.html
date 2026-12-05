@@ -1,0 +1,116 @@
+<section class="head">
+  <h1>Daftar Persona</h1>
+  <p>Semua persona Persona 3 Reload beserta stat dasar dan afinitas. Klik baris untuk melihat skill.</p>
+</section>
+
+<div class="filters panel">
+  <input type="search" placeholder="Cari nama persona atau skill…" [value]="q()" (input)="q.set($any($event.target).value)" />
+  <select [value]="arcana()" (change)="arcana.set($any($event.target).value)">
+    <option value="">Semua arcana</option>
+    @for (a of arcanas(); track a) { <option [value]="a">{{ a }}</option> }
+  </select>
+  <select [value]="weak()" (change)="weak.set($any($event.target).value)">
+    <option value="">Lemah terhadap…</option>
+    @for (e of elements; track e.key) { <option [value]="e.key">{{ e.name }}</option> }
+  </select>
+  <div class="seg">
+    <button [class.on]="kind() === 'all'" (click)="kind.set('all')">Semua</button>
+    <button [class.on]="kind() === 'fusable'" (click)="kind.set('fusable')">Bisa difusi</button>
+    <button [class.on]="kind() === 'special'" (click)="kind.set('special')">Khusus</button>
+  </div>
+  <span class="count">{{ rows().length }} / {{ all().length }} persona · <a href="javascript:void 0" (click)="reset()">reset</a></span>
+</div>
+
+<div class="legend">
+  <app-aff kind="weak" /> lemah <app-aff kind="resist" /> tahan <app-aff kind="null" /> kebal
+  <app-aff kind="repel" /> pantul <app-aff kind="drain" /> serap
+</div>
+
+@if (error()) {
+  <div class="panel state">Gagal memuat data: {{ error() }}</div>
+} @else if (!all().length) {
+  <div class="panel state">Memuat data…</div>
+} @else {
+  <div class="panel table-wrap">
+    <table>
+      <thead>
+        <tr class="group">
+          <th colspan="4"></th>
+          <th colspan="5">Stat</th>
+          <th [attr.colspan]="elements.length">Afinitas</th>
+        </tr>
+        <tr class="cols">
+          <th class="sortable" [class.sorted]="arrow('arcana')" (click)="sortBy('arcana')">Arcana {{ arrow('arcana') }}</th>
+          <th class="sortable num" [class.sorted]="arrow('level')" (click)="sortBy('level')">Lv {{ arrow('level') }}</th>
+          <th class="sortable" [class.sorted]="arrow('name')" (click)="sortBy('name')">Nama {{ arrow('name') }}</th>
+          <th class="sortable" [class.sorted]="arrow('inherits')" (click)="sortBy('inherits')">Warisan {{ arrow('inherits') }}</th>
+          @for (k of statKeys; track k) {
+            <th class="sortable num" [class.sorted]="arrow(k)" (click)="sortBy(k)">{{ k }} {{ arrow(k) }}</th>
+          }
+          @for (e of elements; track e.key) { <th class="el" [title]="e.name"><span [class]="'el--' + e.key">{{ e.short }}</span></th> }
+        </tr>
+      </thead>
+      <tbody>
+        @for (p of rows(); track p.name; let i = $index) {
+          <tr class="row" [class.open]="open() === p.name" [class.arc-start]="isArcStart(i)" (click)="toggle(p.name)">
+            <td class="arc">{{ p.arcana }}</td>
+            <td class="num">{{ p.level }}</td>
+            <td class="name">
+              {{ p.name }}
+              @if (p.unlock.includes('DLC')) { <span class="tag tag--dlc">DLC</span> }
+              @else if (p.reward) { <span class="tag tag--sl">SL</span> }
+              @else if (!p.selectable) { <span class="tag tag--p">Party</span> }
+            </td>
+            <td class="dim">{{ p.inherits ?? '-' }}</td>
+            @for (k of statKeys; track k) {
+              <td class="num" [class.stat-hi]="topStat(p) === k">{{ p.stats?.[k] ?? '-' }}</td>
+            }
+            @for (e of elements; track e.key) { <td class="el"><app-aff [kind]="p.res[e.key]" /></td> }
+          </tr>
+          @if (open() === p.name) {
+            <tr class="detail">
+              <td [attr.colspan]="9 + elements.length">
+                <div class="detail-grid">
+                  <div>
+                    <h4>Skill bawaan</h4>
+                    <div class="chips">
+                      @for (s of p.innate; track s) { <span class="chip" [appSkillTip]="s">{{ s }}</span> }
+                      @empty { <span class="dim">-</span> }
+                    </div>
+                  </div>
+                  <div>
+                    <h4>Dipelajari</h4>
+                    <div class="chips">
+                      @for (s of p.learned; track s.name) { <span class="chip" [appSkillTip]="s.name">{{ s.name }}<small>Lv{{ s.level }}</small></span> }
+                      @empty { <span class="dim">-</span> }
+                    </div>
+                  </div>
+                  <div>
+                    <h4>Info</h4>
+                    <dl class="kv">
+                      <dt>Warisan</dt><dd>{{ p.inherits ?? '-' }}</dd>
+                      <dt>Syarat</dt><dd>{{ p.unlock && p.unlock !== '-' ? p.unlock : 'Tidak ada' }}</dd>
+                      @if (p.note) { <dt>Catatan</dt><dd>{{ p.note }}</dd> }
+                    </dl>
+                  </div>
+                  @if (p.stats) {
+                    <div>
+                      <h4>Stat</h4>
+                      <div class="bars">
+                        @for (k of statKeys; track k) {
+                          <div class="bar"><span>{{ k }}</span><span class="track"><span class="fill" [style.width.%]="p.stats[k] / 99 * 100"></span></span><span class="v">{{ p.stats[k] }}</span></div>
+                        }
+                      </div>
+                    </div>
+                  }
+                </div>
+              </td>
+            </tr>
+          }
+        } @empty {
+          <tr><td class="empty" [attr.colspan]="9 + elements.length">Tidak ada persona yang cocok.</td></tr>
+        }
+      </tbody>
+    </table>
+  </div>
+}
