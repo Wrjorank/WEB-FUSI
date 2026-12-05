@@ -1,69 +1,68 @@
----
-title: P3R Fusion Planner
-emoji: 🔮
-colorFrom: indigo
-colorTo: blue
-sdk: docker
-app_port: 8080
-pinned: false
----
+# P3R Fusion Planner
 
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+Perencana fusi **Persona 3 Reload**: pilih persona dan skill yang kamu mau, lalu web ini menyusun resep fusi lengkap sampai persona itu jadi dengan skill persis seperti yang diminta. Ada juga AI Builder: cukup tulis keinginanmu dalam bahasa sehari-hari.
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+**Coba langsung: https://p3rfusion.alwaysdata.net/app/**
 
-## About Laravel
+## Fitur
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+- **Perencana.** Pilih persona target, level MC, dan sampai 8 skill. Solver mencari resep fusi dengan jumlah fusi paling sedikit, termasuk special fusion (Alice, Thor, dan lainnya) serta persona hadiah Social Link.
+- **Pohon fusi.** Hasilnya tampil sebagai pohon bercabang yang menunjukkan bahan tiap fusi dan skill yang diwariskan di setiap langkah. Cabang yang tidak penting bisa dilipat.
+- **Status per skill.** Setiap skill ditandai gratis (dipelajari sendiri), warisan (beserta donornya), atau mustahil (beserta alasannya). Keputusan ini datang dari rule engine, bukan tebakan.
+- **Hasil akhir.** Simulasi naik level membuktikan susunan skill akhirnya sesuai permintaan, lengkap dengan risiko mutation.
+- **AI Builder.** Contoh: *"healer kuat yang tahan dark, MC 60"*. Gemini mengusulkan persona dan skill, rule engine memeriksa setiap skill, dan kalau ada yang mustahil, AI diminta merevisi. Hasilnya bisa langsung dikirim ke Perencana.
+- **Info skill.** Arahkan mouse ke nama skill mana pun untuk melihat deskripsi, SP, target, dan power-nya.
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+## Cara kerja
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+```
+permintaan ──► (AI Builder: Gemini) ──► rule engine ──► solver fusi ──► pohon + verifikasi
+                     ▲                      │
+                     └──── revisi ◄─────────┘   kalau ada skill yang mustahil
+```
 
-## Learning Laravel
+- **Rule engine** (`pyton-ai/src/rule_engine.py`): aturan warisan skill P3R, yaitu inherit type, slot warisan, dan level donor.
+- **Solver** (`pyton-ai/src/fusion_solver.py`): pencarian exact untuk rencana dengan fusi paling sedikit. Persona dasar diperluas lewat rantai fusi termurah dari persona yang bisa dibeli.
+- **Random Forest** (opsional): hanya mengurutkan kandidat donor. Hasil rencananya tetap sama walaupun model ini tidak ada.
+- **AI** (`pyton-ai/src/ask_ai.py`): Gemini lewat REST memakai library bawaan Python, dengan cadangan beberapa model kalau satu model sedang penuh.
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
+Data persona dan skill ada di `pyton-ai/data/` (`combat_db.json` dan `skill_info.json`), tanpa database server.
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+## Teknologi
 
-## Laravel Sponsors
+Laravel 12 (PHP 8.2) · Python 3 (hanya library bawaan) · Angular 20 · Gemini API
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+## Menjalankan di komputer sendiri (Windows + Laragon)
 
-### Premium Partners
+1. Clone repo ini ke `C:\laragon\www\`.
+2. Klik dua kali **`start.bat`**. Script ini menyiapkan `.env`, composer, Python venv, Node 22, dan build frontend, lalu menyalakan server dan membuka browser.
+3. Untuk mengaktifkan AI Builder, isi `GEMINI_API_KEY` di `.env`. Key gratis bisa dibuat di https://aistudio.google.com/apikey.
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+| Alamat | Isi |
+|---|---|
+| http://127.0.0.1:4200/ | Frontend mode dev (live reload) |
+| http://127.0.0.1:8000/app/ | Hasil build |
 
-## Contributing
+Untuk mematikan semua server, tekan Enter di jendela `start.bat`.
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+## Deploy
 
-## Code of Conduct
+**alwaysdata (gratis, tanpa kartu kredit).** Masuk lewat SSH, lalu jalankan:
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+```
+git clone https://github.com/Wrjorank/WEB-FUSI.git ~/WEB-FUSI
+sh ~/WEB-FUSI/deploy-alwaysdata.sh
+```
 
-## Security Vulnerabilities
+Setelah itu:
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+1. Isi `GEMINI_API_KEY` di `~/WEB-FUSI/.env`, lalu jalankan script deploy sekali lagi.
+2. Di panel alwaysdata, buka **Web → Sites** dan atur Type **PHP** dengan Root directory `WEB-FUSI/public`.
 
-## License
+Untuk update, push ke GitHub lalu jalankan `sh ~/WEB-FUSI/deploy-alwaysdata.sh`.
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+**Docker / Render.** Sudah tersedia `Dockerfile` dan `render.yaml` (New → Blueprint di Render).
+
+## Catatan
+
+Proyek fan-made untuk belajar, tidak berafiliasi dengan ATLUS/SEGA. Data game berasal dari komunitas.
