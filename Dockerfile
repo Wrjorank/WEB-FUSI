@@ -60,7 +60,9 @@ COPY docker/vhost.conf /etc/apache2/sites-available/000-default.conf
 COPY docker/entrypoint.sh /usr/local/bin/entrypoint
 RUN chmod +x /usr/local/bin/entrypoint \
  && chown -R www-data:www-data storage bootstrap/cache \
- && chmod -R ug+rw storage bootstrap/cache
+ && chmod -R ug+rw storage bootstrap/cache \
+ # hugging face menjalankan container sebagai uid 1000, bukan root
+ && chmod -R a+rwX storage bootstrap/cache database /var/run/apache2 /var/lock/apache2 /var/log/apache2
 
 EXPOSE 8080
 ENTRYPOINT ["/usr/local/bin/entrypoint"]
