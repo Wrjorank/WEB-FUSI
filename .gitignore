@@ -58,3 +58,5 @@ __pycache__/
 # Hasil build masuk ke public/ Laravel; dibuat ulang dengan `npm run build`
 # di dalam frontend/, jadi tidak perlu ikut ter-commit.
 /public/app
+
+/tools/node

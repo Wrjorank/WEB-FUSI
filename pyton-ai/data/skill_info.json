@@ -1,0 +1,2183 @@
+{
+ "Agi": {
+  "category": "Fir",
+  "cost": "3 SP",
+  "desc": "Deals weak Fire damage to 1 foe.",
+  "hits": "1",
+  "power": "40",
+  "target": "1 foe"
+ },
+ "Agidyne": {
+  "category": "Fir",
+  "cost": "12 SP",
+  "desc": "Deals heavy Fire damage to 1 foe.",
+  "hits": "1",
+  "power": "220",
+  "target": "1 foe"
+ },
+ "Agilao": {
+  "category": "Fir",
+  "cost": "6 SP",
+  "desc": "Deals medium Fire damage to 1 foe.",
+  "hits": "1",
+  "power": "100",
+  "target": "1 foe"
+ },
+ "Ailment Boost": {
+  "category": "Pas",
+  "desc": "Increase chances of inflicting ailments by 50%."
+ },
+ "Ailment Burst": {
+  "category": "Pas",
+  "desc": "Increases critical rate on foes with ailments (with Mitsuru in battle) by 7%."
+ },
+ "Ailment Surge": {
+  "category": "Pas",
+  "desc": "Greatly increases critical rate on foes with ailments (with Mitsuru in battle) by 15%."
+ },
+ "Akasha Arts": {
+  "category": "Str",
+  "cost": "22% HP",
+  "desc": "Deals heavy Strike damage to all foes (1-2 hits).",
+  "hits": "1-2",
+  "power": "300",
+  "target": "All foes"
+ },
+ "Ali Dance": {
+  "category": "Pas",
+  "desc": "Greatly reduces the hit rate of incoming attacks."
+ },
+ "Almighty Amp": {
+  "category": "Pas",
+  "desc": "Automatically strengthen Almighty skills by 50%. Can stack."
+ },
+ "Almighty Boost": {
+  "category": "Pas",
+  "desc": "Automatically strengthen Almighty skills by 25%."
+ },
+ "Amrita Drop": {
+  "category": "Rec",
+  "cost": "14 SP",
+  "desc": "Cures all ailments besides KO for 1 ally.",
+  "target": "1 ally"
+ },
+ "Amrita Shower": {
+  "category": "Rec",
+  "cost": "25 SP",
+  "desc": "Cures all ailments besides KO for all allies.",
+  "target": "All allies"
+ },
+ "Angelic Grace": {
+  "category": "Pas",
+  "desc": "Increases Evasion against Fire/Ice/Wind/Electric/Light/Dark skills."
+ },
+ "Anti-Electric Master": {
+  "category": "Pas",
+  "desc": "Resists Electric for 3 turns at the start of battle."
+ },
+ "Anti-Fire Master": {
+  "category": "Pas",
+  "desc": "Resists Fire for 3 turns at the start of battle."
+ },
+ "Anti-Ice Master": {
+  "category": "Pas",
+  "desc": "Resists Ice for 3 turns at the start of battle."
+ },
+ "Anti-Wind Master": {
+  "category": "Pas",
+  "desc": "Resists Wind for 3 turns at the start of battle."
+ },
+ "Apt Pupil": {
+  "category": "Pas",
+  "desc": "Doubles the chance of dealing a critical hit."
+ },
+ "Armageddon": {
+  "category": "Alm",
+  "cost": "Therugy",
+  "desc": "Ultimate Almighty damage to all foes, but reduces user's HP and SP to 1.",
+  "hits": "1",
+  "power": "9999",
+  "target": "All foes"
+ },
+ "Arms Master": {
+  "category": "Pas",
+  "desc": "Reduces the HP cost of physical skills by half."
+ },
+ "Arrow Rain": {
+  "category": "Pie",
+  "cost": "16% HP",
+  "desc": "Deals weak Pierce damage to all foes (1-4 hits).",
+  "hits": "1-4",
+  "power": "27",
+  "target": "All foes"
+ },
+ "Assault Dive": {
+  "category": "Str",
+  "cost": "11% HP",
+  "desc": "Deals medium Strike damage to 1 foe.",
+  "hits": "1",
+  "power": "120",
+  "target": "1 foe"
+ },
+ "Auto Bolster": {
+  "category": "Pas",
+  "desc": "Temporarily increases Attack and Defense of self at the start of battle."
+ },
+ "Auto Heat Riser": {
+  "category": "Pas",
+  "desc": "Temporarily increases all stats of self at the start of battle."
+ },
+ "Auto Maraku": {
+  "category": "Pas",
+  "desc": "Temporarily increases party's Defense at the start of battle."
+ },
+ "Auto Masuku": {
+  "category": "Pas",
+  "desc": "Temporarily increases party's Accuracy/Evasion at the start of battle."
+ },
+ "Auto Masukunda": {
+  "category": "Pas",
+  "desc": "Lowers Accuracy/Evasion of all foes for 3 turns when a battle starts."
+ },
+ "Auto Mataru": {
+  "category": "Pas",
+  "desc": "Temporarily increases party's Attack at the start of battle."
+ },
+ "Auto Rakukaja": {
+  "category": "Pas",
+  "desc": "Temporarily increases user's Defense at the start of battle."
+ },
+ "Auto Rebellion": {
+  "category": "Pas",
+  "desc": "Temporarily increases user's critical rate at the start of battle."
+ },
+ "Auto Sukukaja": {
+  "category": "Pas",
+  "desc": "Temporarily increases user's Accuracy/Evasion at the start of battle."
+ },
+ "Auto Sukunda": {
+  "category": "Pas",
+  "desc": "Lowers Accuracy/Evasion of 1 random foe for 3 turns when a battle starts."
+ },
+ "Auto Tarukaja": {
+  "category": "Pas",
+  "desc": "Temporarily increases user's Attack at the start of battle."
+ },
+ "Baisudi": {
+  "category": "Rec",
+  "cost": "4 SP",
+  "desc": "Cures Freeze/Shock/Poison/Down/Dizzy for 1 ally.",
+  "target": "1 ally"
+ },
+ "Bash": {
+  "category": "Str",
+  "cost": "7% HP",
+  "desc": "Deals weak Strike damage to 1 foe.",
+  "hits": "1",
+  "power": "50",
+  "target": "1 foe"
+ },
+ "Best Friends": {
+  "category": "Sup",
+  "cost": "Therugy",
+  "desc": "Next physical/magic attack will deal more than double damage for 1 ally.",
+  "target": "1 ally"
+ },
+ "Bewilder": {
+  "category": "Ail",
+  "cost": "5 SP",
+  "desc": "High chance of Distress to 1 foe.",
+  "target": "1 foe"
+ },
+ "Black Viper": {
+  "category": "Alm",
+  "cost": "70 SP",
+  "desc": "Deals massive Almighty damage to 1 foe.",
+  "hits": "1",
+  "power": "1000",
+  "target": "1 foe"
+ },
+ "Blade of Execution": {
+  "category": "Alm",
+  "cost": "Therugy",
+  "desc": "Massive Almighty damage to 1 foe and decreases all of their stats.",
+  "hits": "1",
+  "power": "350",
+  "target": "1 foe"
+ },
+ "Blade of Fury": {
+  "category": "Sla",
+  "cost": "17% HP",
+  "desc": "Deals weak Slash damage to all foes (2-4 hits).",
+  "hits": "2-4",
+  "power": "42",
+  "target": "All foes"
+ },
+ "Blaze of Life": {
+  "category": "Fir",
+  "cost": "Therugy",
+  "desc": "Massive Fire damage to 1 foe, ignoring resistances. Fully restores user's HP.",
+  "hits": "1",
+  "power": "450",
+  "target": "1 foe"
+ },
+ "Blazing Hell": {
+  "category": "Fir",
+  "cost": "44 SP",
+  "desc": "Deals severe Fire damage to all foes.",
+  "hits": "1",
+  "power": "500",
+  "target": "All foes"
+ },
+ "Bleeding Fury": {
+  "category": "Str",
+  "cost": "Therugy",
+  "desc": "Deals severe Strike damage to 1 foe, ignoring resistances.",
+  "hits": "1",
+  "power": "280",
+  "target": "1 foe"
+ },
+ "Blizzard Edge": {
+  "category": "Ice",
+  "cost": "Therugy",
+  "desc": "Deals severe Ice damage to 1 foe, ignoring resistances.",
+  "hits": "1",
+  "power": "180",
+  "target": "1 foe"
+ },
+ "Bloody Charge": {
+  "category": "Sup",
+  "cost": "40% HP",
+  "desc": "Consumes HP to increase critical rate and next physical attack damage.",
+  "target": "Self"
+ },
+ "Brave Blade": {
+  "category": "Sla",
+  "cost": "20% HP",
+  "desc": "Deals severe Slash damage to 1 foe.",
+  "hits": "1",
+  "power": "650",
+  "target": "1 foe"
+ },
+ "Buff Amp": {
+  "category": "Pas",
+  "desc": "Greatly increases the effects of buffs on self by 30%."
+ },
+ "Buff Boost": {
+  "category": "Pas",
+  "desc": "Increases the effects of buffs on self by 10%."
+ },
+ "Bufu": {
+  "category": "Ice",
+  "cost": "4 SP",
+  "desc": "Deals weak Ice damage to 1 foe. Low chance of inflicting Freeze.",
+  "hits": "1",
+  "power": "40",
+  "target": "1 foe"
+ },
+ "Bufudyne": {
+  "category": "Ice",
+  "cost": "14 SP",
+  "desc": "Deals heavy Ice damage to 1 foe. Low chance of inflicting Freeze.",
+  "hits": "1",
+  "power": "220",
+  "target": "1 foe"
+ },
+ "Bufula": {
+  "category": "Ice",
+  "cost": "8 SP",
+  "desc": "Deals medium Ice damage to 1 foe. Low chance of inflicting Freeze.",
+  "hits": "1",
+  "power": "100",
+  "target": "1 foe"
+ },
+ "Cadenza": {
+  "category": "Rec",
+  "cost": "Therugy",
+  "desc": "Restores 50% HP and increases Accuracy/Evasion for all allies.",
+  "target": "All allies"
+ },
+ "Charge": {
+  "category": "Sup",
+  "cost": "30 SP",
+  "desc": "Next physical attack will deal more than double the damage (230%).",
+  "target": "Self"
+ },
+ "Charm Boost": {
+  "category": "Pas",
+  "desc": "Increase chances of inflicting Charm by 50%."
+ },
+ "Concentrate": {
+  "category": "Sup",
+  "cost": "30 SP",
+  "desc": "Next magic attack will deal more than double the damage (230%).",
+  "target": "Self"
+ },
+ "Confuse Boost": {
+  "category": "Pas",
+  "desc": "Increase chances of inflicting Confuse by 50%."
+ },
+ "Cosmic Flare": {
+  "category": "Alm",
+  "cost": "40 SP",
+  "desc": "Deals severe Almighty damage to all foes.",
+  "hits": "1",
+  "power": "550",
+  "target": "All foes"
+ },
+ "Counter": {
+  "category": "Pas",
+  "desc": "10% chance of reflecting physical skills."
+ },
+ "Counterstrike": {
+  "category": "Pas",
+  "desc": "15% chance of reflecting physical skills. Does not stack."
+ },
+ "Crit Rate Amp": {
+  "category": "Pas",
+  "desc": "Greatly increases critical rate 15%."
+ },
+ "Crit Rate Boost": {
+  "category": "Pas",
+  "desc": "Increases critical rate by 5%."
+ },
+ "Critical Amp": {
+  "category": "Pas",
+  "desc": "Greatly increases critical rate by 10% and greatly increases critical hit strength by 40%."
+ },
+ "Critical Boost": {
+  "category": "Pas",
+  "desc": "Increases critical rate by 5% and increases critical hit strength by 20%."
+ },
+ "Cross Slash": {
+  "category": "Sla",
+  "cost": "18% HP",
+  "desc": "Deals medium Slash damage to 1 foe (2 hits).",
+  "hits": "2",
+  "power": "150",
+  "target": "1 foe"
+ },
+ "Cruel Attack": {
+  "category": "Pie",
+  "cost": "13% HP",
+  "desc": "Deals medium Pierce damage to 1 foe. More damage to downed foe.",
+  "hits": "1",
+  "power": "200",
+  "target": "1 foe"
+ },
+ "Cyclone Arrow": {
+  "category": "Win",
+  "cost": "Therugy",
+  "desc": "Deals severe Wind damage to 1 foe, ignoring resistances.",
+  "hits": "1",
+  "power": "220",
+  "target": "1 foe"
+ },
+ "Dark Amp": {
+  "category": "Pas",
+  "desc": "Automatically strengthen Dark skills by 50%. Can stack."
+ },
+ "Dark Boost": {
+  "category": "Pas",
+  "desc": "Automatically strengthen Dark skills by 25%."
+ },
+ "Dark Driver": {
+  "category": "Pas",
+  "desc": "Automatically strengthen Dark skills by 75%. Can stack."
+ },
+ "Deathbound": {
+  "category": "Sla",
+  "cost": "19% HP",
+  "desc": "Deals heavy Slash damage to all foes.",
+  "hits": "1",
+  "power": "350",
+  "target": "All foes"
+ },
+ "Debilitate": {
+  "category": "Sup",
+  "cost": "36 SP",
+  "desc": "Decreases 1 foe's Attack, Defense, and Accuracy/Evasion for 3 turns.",
+  "target": "1 foe"
+ },
+ "Dekaja": {
+  "category": "Sup",
+  "cost": "10 SP",
+  "desc": "Nullify stat buffs for all foes.",
+  "target": "All foes"
+ },
+ "Dekunda": {
+  "category": "Sup",
+  "cost": "10 SP",
+  "desc": "Nullify stat debuffs for all allies.",
+  "target": "All allies"
+ },
+ "Demonic Decree": {
+  "category": "Dar",
+  "cost": "38 SP",
+  "desc": "Dark attack that reduces HP of 1 foe by 50%.",
+  "hits": "1",
+  "power": "50",
+  "target": "1 foe"
+ },
+ "Dia": {
+  "category": "Rec",
+  "cost": "3 SP",
+  "desc": "Slightly restores 1 ally's HP.",
+  "target": "1 ally"
+ },
+ "Diamond Dust": {
+  "category": "Ice",
+  "cost": "46 SP",
+  "desc": "Deals severe Ice damage to 1 foe. Medium chance of inflicting Freeze.",
+  "hits": "1",
+  "power": "600",
+  "target": "1 foe"
+ },
+ "Diarahan": {
+  "category": "Rec",
+  "cost": "20 SP",
+  "desc": "Fully restores 1 ally's HP.",
+  "target": "1 ally"
+ },
+ "Diarama": {
+  "category": "Rec",
+  "cost": "8 SP",
+  "desc": "Moderately restores 1 ally's HP.",
+  "target": "1 ally"
+ },
+ "Die For Me!": {
+  "category": "Dar",
+  "cost": "40 SP",
+  "desc": "High chance of Dark instakill to all foes.",
+  "hits": "1",
+  "target": "All foes"
+ },
+ "Distress Boost": {
+  "category": "Pas",
+  "desc": "Increase chances of inflicting Distress by 50%."
+ },
+ "Divine Grace": {
+  "category": "Pas",
+  "desc": "Greatly increases the effect of healing skills."
+ },
+ "Divine Intervention": {
+  "category": "Rec",
+  "cost": "Therugy",
+  "desc": "Revives party, fully restores allies' HP, and will reflect 1 attack.",
+  "target": "All allies"
+ },
+ "Divine Judgment": {
+  "category": "Lig",
+  "cost": "38 SP",
+  "desc": "Light attack that reduces HP of 1 foe by 50%.",
+  "hits": "1",
+  "power": "50",
+  "target": "1 foe"
+ },
+ "Divine Retribution": {
+  "category": "Lig",
+  "cost": "Therugy",
+  "desc": "Deals severe Light damage to 1 foe, ignoring resistances.",
+  "hits": "1",
+  "power": "230",
+  "target": "1 foe"
+ },
+ "Dizzy Boost": {
+  "category": "Pas",
+  "desc": "Increase chances of inflicting Dizzy by 50%."
+ },
+ "Dodge Dark": {
+  "category": "Pas",
+  "desc": "Increase Evasion against non-instakill Dark skills by 15%."
+ },
+ "Dodge Elec": {
+  "category": "Pas",
+  "desc": "Increase Evasion against Electric skills by 15%."
+ },
+ "Dodge Fire": {
+  "category": "Pas",
+  "desc": "Increase Evasion against Fire skills by 15%."
+ },
+ "Dodge Ice": {
+  "category": "Pas",
+  "desc": "Increase Evasion against Ice skills by 15%."
+ },
+ "Dodge Light": {
+  "category": "Pas",
+  "desc": "Increase Evasion against non-instakill Light skills by 15%."
+ },
+ "Dodge Pierce": {
+  "category": "Pas",
+  "desc": "Increase Evasion against Pierce skills by 15%."
+ },
+ "Dodge Slash": {
+  "category": "Pas",
+  "desc": "Increase Evasion against Slash skills by 15%."
+ },
+ "Dodge Strike": {
+  "category": "Pas",
+  "desc": "Increase Evasion against Strike skills by 15%."
+ },
+ "Dodge Wind": {
+  "category": "Pas",
+  "desc": "Increase Evasion against Wind skills by 15%."
+ },
+ "Drain Ability": {
+  "category": "Pas",
+  "desc": "Doubles the effect of Life Drain and Spirit Drain."
+ },
+ "Drain Dark": {
+  "category": "Pas",
+  "desc": "Absorb incoming Dark damage so that it heals instead of harms."
+ },
+ "Drain Elec": {
+  "category": "Pas",
+  "desc": "Absorb incoming Electric damage so that it heals instead of harms."
+ },
+ "Drain Fire": {
+  "category": "Pas",
+  "desc": "Absorb incoming Fire damage so that it heals instead of harms."
+ },
+ "Drain Ice": {
+  "category": "Pas",
+  "desc": "Absorb incoming Ice damage so that it heals instead of harms."
+ },
+ "Drain Light": {
+  "category": "Pas",
+  "desc": "Absorb incoming Light damage so that it heals instead of harms."
+ },
+ "Drain Pierce": {
+  "category": "Pas",
+  "desc": "Absorb incoming Pierce damage so that it heals instead of harms."
+ },
+ "Drain Slash": {
+  "category": "Pas",
+  "desc": "Absorb incoming Slash damage so that it heals instead of harms."
+ },
+ "Drain Strike": {
+  "category": "Pas",
+  "desc": "Absorb incoming Strike damage so that it heals instead of harms."
+ },
+ "Drain Wind": {
+  "category": "Pas",
+  "desc": "Absorb incoming Wind damage so that it heals instead of harms."
+ },
+ "Eerie Sound": {
+  "category": "Ail",
+  "cost": "10 SP",
+  "desc": "Medium chance of Distress to all foes.",
+  "target": "All foes"
+ },
+ "Eiga": {
+  "category": "Dar",
+  "cost": "8 SP",
+  "desc": "Deals medium Dark damage to 1 foe.",
+  "hits": "1",
+  "power": "140",
+  "target": "1 foe"
+ },
+ "Eigaon": {
+  "category": "Dar",
+  "cost": "15 SP",
+  "desc": "Deals heavy Dark damage to 1 foe.",
+  "hits": "1",
+  "power": "350",
+  "target": "1 foe"
+ },
+ "Eiha": {
+  "category": "Dar",
+  "cost": "4 SP",
+  "desc": "Deals weak Dark damage to 1 foe.",
+  "hits": "1",
+  "power": "60",
+  "target": "1 foe"
+ },
+ "Elec Amp": {
+  "category": "Pas",
+  "desc": "Automatically strengthen Electric skills by 50%. Can stack."
+ },
+ "Elec Boost": {
+  "category": "Pas",
+  "desc": "Automatically strengthen Electric skills by 25%."
+ },
+ "Elec Break": {
+  "category": "Sup",
+  "cost": "12 SP",
+  "desc": "Negate Electric resistance of all foes for 3 turns.",
+  "target": "All foes"
+ },
+ "Elec Driver": {
+  "category": "Pas",
+  "desc": "Automatically strengthen Electric skills by 75%. Can stack."
+ },
+ "Electric Onslaught": {
+  "category": "Ele",
+  "cost": "Therugy",
+  "desc": "Severe Elec damage to 1 foe, ignoring resistances. High chance of Shock.",
+  "hits": "1",
+  "power": "200",
+  "target": "1 foe"
+ },
+ "Endure": {
+  "category": "Pas",
+  "desc": "Survive a fatal blow with 1 HP remaining."
+ },
+ "Endure Dark": {
+  "category": "Pas",
+  "desc": "Automatically survive 1 Dark instakill attack with 1 HP remaining."
+ },
+ "Endure Light": {
+  "category": "Pas",
+  "desc": "Automatically survive 1 Light instakill attack with 1 HP remaining."
+ },
+ "Enduring Soul": {
+  "category": "Pas",
+  "desc": "Survive a fatal blow with HP fully recovered."
+ },
+ "Escape Route": {
+  "category": "Spe",
+  "cost": "24 SP",
+  "desc": "Return to the entrance of Tartarus.",
+  "target": "Self"
+ },
+ "Evade Dark": {
+  "category": "Pas",
+  "desc": "Greatly increase Evasion against non-instakill Dark skills by 40%. Does not stack."
+ },
+ "Evade Elec": {
+  "category": "Pas",
+  "desc": "Greatly increase Evasion against Electric skills by 40%. Does not stack."
+ },
+ "Evade Fire": {
+  "category": "Pas",
+  "desc": "Greatly increase Evasion against Fire skills by 40%. Does not stack."
+ },
+ "Evade Ice": {
+  "category": "Pas",
+  "desc": "Greatly increase Evasion against Ice skills by 40%. Does not stack."
+ },
+ "Evade Light": {
+  "category": "Pas",
+  "desc": "Greatly increase Evasion against non-instakill Light skills by 40%. Does not stack."
+ },
+ "Evade Pierce": {
+  "category": "Pas",
+  "desc": "Greatly increase Evasion against Pierce skills by 40%. Does not stack."
+ },
+ "Evade Slash": {
+  "category": "Pas",
+  "desc": "Greatly increase Evasion against Slash skills by 40%. Does not stack."
+ },
+ "Evade Strike": {
+  "category": "Pas",
+  "desc": "Greatly increase Evasion against Strike skills by 40%. Does not stack."
+ },
+ "Evade Wind": {
+  "category": "Pas",
+  "desc": "Greatly increase Evasion against Wind skills by 40%. Does not stack."
+ },
+ "Evil Smile": {
+  "category": "Ail",
+  "cost": "10 SP",
+  "desc": "Medium chance of Fear to all foes.",
+  "target": "All foes"
+ },
+ "Evil Touch": {
+  "category": "Ail",
+  "cost": "5 SP",
+  "desc": "High chance of Fear to 1 foe.",
+  "target": "1 foe"
+ },
+ "Fast Heal": {
+  "category": "Pas",
+  "desc": "Halves the time needed to recover from ailments."
+ },
+ "Fatal End": {
+  "category": "Sla",
+  "cost": "10% HP",
+  "desc": "Deals medium Slash damage to 1 foe. Low chance of inflicting Fear.",
+  "hits": "1",
+  "power": "110",
+  "target": "1 foe"
+ },
+ "Fear Boost": {
+  "category": "Pas",
+  "desc": "Increase chances of inflicting Fear by 50%."
+ },
+ "Fire Amp": {
+  "category": "Pas",
+  "desc": "Automatically strengthen Fire skills by 50%. Can stack."
+ },
+ "Fire Boost": {
+  "category": "Pas",
+  "desc": "Automatically strengthen Fire skills by 25%."
+ },
+ "Fire Break": {
+  "category": "Sup",
+  "cost": "12 SP",
+  "desc": "Negate Fire resistance of all foes for 3 turns.",
+  "target": "All foes"
+ },
+ "Fire Driver": {
+  "category": "Pas",
+  "desc": "Automatically strengthen Fire skills by 75%. Can stack."
+ },
+ "Firm Stance": {
+  "category": "Pas",
+  "desc": "Reduces incoming damage by half, but cannot dodge any attacks."
+ },
+ "Foul Breath": {
+  "category": "Alm",
+  "cost": "8 SP",
+  "desc": "Increase chance of inflicting ailments to 1 foe by 50%.",
+  "hits": "1",
+  "target": "1 foe"
+ },
+ "Freeze Boost": {
+  "category": "Pas",
+  "desc": "Increase chances of inflicting Freeze by 50%."
+ },
+ "Full Analysis": {
+  "category": "Spe",
+  "cost": "35 SP",
+  "desc": "Fully reveal the affinities of 1 foe.",
+  "target": "1 foe"
+ },
+ "Garu": {
+  "category": "Win",
+  "cost": "3 SP",
+  "desc": "Deals weak Wind damage to 1 foe.",
+  "hits": "1",
+  "power": "40",
+  "target": "1 foe"
+ },
+ "Garudyne": {
+  "category": "Win",
+  "cost": "12 SP",
+  "desc": "Deals heavy Wind damage to 1 foe.",
+  "hits": "1",
+  "power": "220",
+  "target": "1 foe"
+ },
+ "Garula": {
+  "category": "Win",
+  "cost": "6 SP",
+  "desc": "Deals medium Wind damage to 1 foe.",
+  "hits": "1",
+  "power": "100",
+  "target": "1 foe"
+ },
+ "Getsu-ei": {
+  "category": "Sla",
+  "cost": "13% HP",
+  "desc": "Medium Slash damage to 1 foe. More damage when closer to a full moon.",
+  "hits": "1",
+  "power": "180",
+  "target": "1 foe"
+ },
+ "Ghastly Wail": {
+  "category": "Alm",
+  "cost": "28 SP",
+  "desc": "Instakill all foes afflicted with Fear.",
+  "hits": "1",
+  "target": "All foes"
+ },
+ "Gigantic Fist": {
+  "category": "Str",
+  "cost": "14% HP",
+  "desc": "Deals heavy Strike damage to 1 foe.",
+  "hits": "1",
+  "power": "380",
+  "target": "1 foe"
+ },
+ "God's Hand": {
+  "category": "Str",
+  "cost": "25% HP",
+  "desc": "Deals massive Strike damage to 1 foe.",
+  "hits": "1",
+  "power": "800",
+  "target": "1 foe"
+ },
+ "Growth 1": {
+  "category": "Pas",
+  "desc": "Earn 25% EXP, even when not participating in battle."
+ },
+ "Growth 2": {
+  "category": "Pas",
+  "desc": "Earn 50% EXP, even when not participating in battle."
+ },
+ "Growth 3": {
+  "category": "Pas",
+  "desc": "Earn 100% EXP, even when not participating in battle."
+ },
+ "Hack n' Blast": {
+  "category": "Sla",
+  "cost": "Therugy",
+  "desc": "Deals severe Slash damage to 1 foe, ignoring resistances.",
+  "hits": "1",
+  "power": "250",
+  "target": "1 foe"
+ },
+ "Hama": {
+  "category": "Lig",
+  "cost": "6 SP",
+  "desc": "Low chance of Light instakill to 1 foe.",
+  "hits": "1",
+  "target": "1 foe"
+ },
+ "Hama Boost": {
+  "category": "Pas",
+  "desc": "Increase chances of instakill with Hama skills."
+ },
+ "Hamaon": {
+  "category": "Lig",
+  "cost": "14 SP",
+  "desc": "Medium chance of Light instakill to 1 foe.",
+  "hits": "1",
+  "target": "1 foe"
+ },
+ "Healing Apex": {
+  "category": "Pas",
+  "desc": "Reduces the SP cost of recovery skills to 25% of their normal SP cost."
+ },
+ "Healing Master": {
+  "category": "Pas",
+  "desc": "Reduces the SP cost of recovery skills to 50% of their normal SP cost."
+ },
+ "Heat Riser": {
+  "category": "Sup",
+  "cost": "36 SP",
+  "desc": "Increases 1 ally's Attack, Defense, and Accuracy/Evasion for 3 turns.",
+  "target": "1 ally"
+ },
+ "Heat Wave": {
+  "category": "Str",
+  "cost": "20% HP",
+  "desc": "Deals heavy Strike damage to all foes.",
+  "hits": "1",
+  "power": "400",
+  "target": "All foes"
+ },
+ "Heaven's Blade": {
+  "category": "Sla",
+  "cost": "18% HP",
+  "desc": "Deals severe Slash damage to 1 foe. High chance of critical.",
+  "hits": "1",
+  "power": "500",
+  "target": "1 foe"
+ },
+ "Herculean Strike": {
+  "category": "Str",
+  "cost": "17% HP",
+  "desc": "Deals heavy Strike damage to all foes.",
+  "hits": "1",
+  "power": "230",
+  "target": "All foes"
+ },
+ "High Counter": {
+  "category": "Pas",
+  "desc": "20% chance of reflecting physical skills. Does not stack."
+ },
+ "Holy Arrow": {
+  "category": "Pie",
+  "cost": "8% HP",
+  "desc": "Deals weak Pierce damage to 1 foe. Low chance of Charm.",
+  "hits": "1",
+  "power": "65",
+  "target": "1 foe"
+ },
+ "Hound of Hades": {
+  "category": "Dar",
+  "cost": "Therugy",
+  "desc": "Deals severe Dark damage to 1 foe, ignoring resistances.",
+  "hits": "1",
+  "power": "220",
+  "target": "1 foe"
+ },
+ "Ice Age": {
+  "category": "Ice",
+  "cost": "48 SP",
+  "desc": "Deals severe Ice damage to all foes. Low chance of inflicting Freeze.",
+  "hits": "1",
+  "power": "450",
+  "target": "All foes"
+ },
+ "Ice Amp": {
+  "category": "Pas",
+  "desc": "Automatically strengthen Ice skills by 50%. Can stack."
+ },
+ "Ice Boost": {
+  "category": "Pas",
+  "desc": "Automatically strengthen Ice skills by 25%."
+ },
+ "Ice Break": {
+  "category": "Sup",
+  "cost": "12 SP",
+  "desc": "Negate Ice resistance of all foes for 3 turns.",
+  "target": "All foes"
+ },
+ "Ice Driver": {
+  "category": "Pas",
+  "desc": "Automatically strengthen Ice skills by 75%. Can stack."
+ },
+ "Inferno": {
+  "category": "Fir",
+  "cost": "40 SP",
+  "desc": "Deals severe Fire damage to 1 foe.",
+  "hits": "1",
+  "power": "600",
+  "target": "1 foe"
+ },
+ "Infuriate": {
+  "category": "Ail",
+  "cost": "10 SP",
+  "desc": "Medium chance of Rage to all foes.",
+  "target": "All foes"
+ },
+ "Insta-Heal": {
+  "category": "Pas",
+  "desc": "Recover from ailments in 1 turn."
+ },
+ "Invigorate 1": {
+  "category": "Pas",
+  "desc": "Automatically recover 3 SP each turn in battle."
+ },
+ "Invigorate 2": {
+  "category": "Pas",
+  "desc": "Automatically recover 5 SP each turn in battle."
+ },
+ "Invigorate 3": {
+  "category": "Pas",
+  "desc": "Automatically recover 7 SP each turn in battle."
+ },
+ "Jack Brothers": {
+  "category": "Alm",
+  "cost": "Therugy",
+  "desc": "Deals medium Almighty damage to all foes. High chance of inflicting Down.",
+  "hits": "1",
+  "power": "80",
+  "target": "All foes"
+ },
+ "Jamming": {
+  "category": "Spe",
+  "cost": "20 SP",
+  "desc": "Prevents detection by enemies until entering battle or changing floors.",
+  "target": "Self"
+ },
+ "King and I": {
+  "category": "Ice",
+  "cost": "Therugy",
+  "desc": "Heavy Ice damage to all foes, ignoring resistances. Medium chance of Freeze.",
+  "hits": "1",
+  "power": "180",
+  "target": "All foes"
+ },
+ "Kouga": {
+  "category": "Lig",
+  "cost": "8 SP",
+  "desc": "Deals medium Light damage to 1 foe.",
+  "hits": "1",
+  "power": "140",
+  "target": "1 foe"
+ },
+ "Kougaon": {
+  "category": "Lig",
+  "cost": "15 SP",
+  "desc": "Deals heavy Light damage to 1 foe.",
+  "hits": "1",
+  "power": "350",
+  "target": "1 foe"
+ },
+ "Kouha": {
+  "category": "Lig",
+  "cost": "4 SP",
+  "desc": "Deals weak Light damage to 1 foe.",
+  "hits": "1",
+  "power": "60",
+  "target": "1 foe"
+ },
+ "Life Aid": {
+  "category": "Pas",
+  "desc": "Recover 8% of max HP and SP after winning a battle."
+ },
+ "Life Drain": {
+  "category": "Alm",
+  "cost": "3 SP",
+  "desc": "Drain 35 HP from 1 foe, restoring the user's HP.",
+  "hits": "1",
+  "target": "1 foe"
+ },
+ "Light Amp": {
+  "category": "Pas",
+  "desc": "Automatically strengthen Light skills by 50%. Can stack."
+ },
+ "Light Boost": {
+  "category": "Pas",
+  "desc": "Automatically strengthen Light skills by 25%."
+ },
+ "Light Driver": {
+  "category": "Pas",
+  "desc": "Automatically strengthen Light skills by 75%. Can stack."
+ },
+ "Lightning Spike": {
+  "category": "Ele",
+  "cost": "Therugy",
+  "desc": "Deals heavy Electric damage to all foes, ignoring resistances.",
+  "hits": "1",
+  "power": "100",
+  "target": "All foes"
+ },
+ "Mabaisudi": {
+  "category": "Rec",
+  "cost": "10 SP",
+  "desc": "Cures Freeze/Shock/Poison/Down/Dizzy for all allies.",
+  "target": "All allies"
+ },
+ "Mabufu": {
+  "category": "Ice",
+  "cost": "10 SP",
+  "desc": "Deals weak Ice damage to all foes. Low chance of inflicting Freeze.",
+  "hits": "1",
+  "power": "40",
+  "target": "All foes"
+ },
+ "Mabufudyne": {
+  "category": "Ice",
+  "cost": "24 SP",
+  "desc": "Deals heavy Ice damage to all foes. Low chance of inflicting Freeze.",
+  "hits": "1",
+  "power": "220",
+  "target": "All foes"
+ },
+ "Mabufula": {
+  "category": "Ice",
+  "cost": "16 SP",
+  "desc": "Deals medium Ice damage to all foes. Low chance of inflicting Freeze.",
+  "hits": "1",
+  "power": "100",
+  "target": "All foes"
+ },
+ "Maeiga": {
+  "category": "Dar",
+  "cost": "16 SP",
+  "desc": "Deals medium Dark damage to all foes.",
+  "hits": "1",
+  "power": "140",
+  "target": "All foes"
+ },
+ "Maeigaon": {
+  "category": "Dar",
+  "cost": "25 SP",
+  "desc": "Deals heavy Dark damage to all foes.",
+  "hits": "1",
+  "power": "350",
+  "target": "All foes"
+ },
+ "Maeiha": {
+  "category": "Dar",
+  "cost": "10 SP",
+  "desc": "Deals weak Dark damage to all foes.",
+  "hits": "1",
+  "power": "60",
+  "target": "All foes"
+ },
+ "Magaru": {
+  "category": "Win",
+  "cost": "8 SP",
+  "desc": "Deals weak Wind damage to all foes.",
+  "hits": "1",
+  "power": "40",
+  "target": "All foes"
+ },
+ "Magarudyne": {
+  "category": "Win",
+  "cost": "24 SP",
+  "desc": "Deals heavy Wind damage to all foes.",
+  "hits": "1",
+  "power": "220",
+  "target": "All foes"
+ },
+ "Magarula": {
+  "category": "Win",
+  "cost": "14 SP",
+  "desc": "Deals medium Wind damage to all foes.",
+  "hits": "1",
+  "power": "100",
+  "target": "All foes"
+ },
+ "Magatsu Mandala": {
+  "category": "Dar",
+  "cost": "38 SP",
+  "desc": "Heavy Dark damage with medium chance of Fear or Confuse to all foes.",
+  "hits": "1",
+  "power": "300",
+  "target": "All foes"
+ },
+ "Magic Ability": {
+  "category": "Pas",
+  "desc": "Automatically strengthen non-Almighty magic skills by 25%. Can stack."
+ },
+ "Magic Mastery": {
+  "category": "Pas",
+  "desc": "Automatically strengthen non-Almighty magic skills by 50%. Can stack."
+ },
+ "Mahama": {
+  "category": "Lig",
+  "cost": "12 SP",
+  "desc": "Low chance of Light instakill to all foes.",
+  "hits": "1",
+  "target": "All foes"
+ },
+ "Mahamaon": {
+  "category": "Lig",
+  "cost": "26 SP",
+  "desc": "Medium chance of Light instakill to all foes.",
+  "hits": "1",
+  "target": "All foes"
+ },
+ "Makarakarn": {
+  "category": "Sup",
+  "cost": "24 SP",
+  "desc": "Erect a barrier for 1 ally that repels 1 (non-Almighty) magic attack.",
+  "target": "1 ally"
+ },
+ "Makouga": {
+  "category": "Lig",
+  "cost": "16 SP",
+  "desc": "Deals medium Light damage to all foes.",
+  "hits": "1",
+  "power": "140",
+  "target": "All foes"
+ },
+ "Makougaon": {
+  "category": "Lig",
+  "cost": "25 SP",
+  "desc": "Deals heavy Light damage to all foes.",
+  "hits": "1",
+  "power": "350",
+  "target": "All foes"
+ },
+ "Makouha": {
+  "category": "Lig",
+  "cost": "10 SP",
+  "desc": "Deals weak Light damage to all foes.",
+  "hits": "1",
+  "power": "60",
+  "target": "All foes"
+ },
+ "Mamudo": {
+  "category": "Dar",
+  "cost": "12 SP",
+  "desc": "Low chance of Dark instakill to all foes.",
+  "hits": "1",
+  "target": "All foes"
+ },
+ "Mamudoon": {
+  "category": "Dar",
+  "cost": "26 SP",
+  "desc": "Medium chance of Dark instakill to all foes.",
+  "hits": "1",
+  "target": "All foes"
+ },
+ "Maragi": {
+  "category": "Fir",
+  "cost": "8 SP",
+  "desc": "Deals weak Fire damage to all foes.",
+  "hits": "1",
+  "power": "40",
+  "target": "All foes"
+ },
+ "Maragidyne": {
+  "category": "Fir",
+  "cost": "24 SP",
+  "desc": "Deals heavy Fire damage to all foes.",
+  "hits": "1",
+  "power": "220",
+  "target": "All foes"
+ },
+ "Maragion": {
+  "category": "Fir",
+  "cost": "14 SP",
+  "desc": "Deals medium Fire damage to all foes.",
+  "hits": "1",
+  "power": "100",
+  "target": "All foes"
+ },
+ "Marakukaja": {
+  "category": "Sup",
+  "cost": "24 SP",
+  "desc": "Increases party's Defense for 3 turns.",
+  "target": "All allies"
+ },
+ "Marakunda": {
+  "category": "Sup",
+  "cost": "24 SP",
+  "desc": "Decreases all foes' Defense for 3 turns.",
+  "target": "All foes"
+ },
+ "Maralagidyne": {
+  "category": "Fir",
+  "cost": "24 SP",
+  "desc": "Deals heavy Fire damage to all foes. Low chance of inflicting Charm.",
+  "hits": "1",
+  "power": "220",
+  "target": "All foes"
+ },
+ "Marin Karin": {
+  "category": "Ail",
+  "cost": "5 SP",
+  "desc": "High chance of Charm to 1 foe.",
+  "target": "1 foe"
+ },
+ "Masquerade": {
+  "category": "Sla",
+  "cost": "24% HP",
+  "desc": "Medium Slash damage to all foes (2 hits). High chance of critical.",
+  "hits": "2",
+  "power": "200",
+  "target": "All foes"
+ },
+ "Masukukaja": {
+  "category": "Sup",
+  "cost": "24 SP",
+  "desc": "Increases party's Accuracy/Evasion for 3 turns.",
+  "target": "All allies"
+ },
+ "Masukunda": {
+  "category": "Sup",
+  "cost": "24 SP",
+  "desc": "Decreases all foes' Accuracy/Evasion for 3 turns.",
+  "target": "All foes"
+ },
+ "Matarukaja": {
+  "category": "Sup",
+  "cost": "24 SP",
+  "desc": "Increases party's Attack for 3 turns.",
+  "target": "All allies"
+ },
+ "Matarunda": {
+  "category": "Sup",
+  "cost": "24 SP",
+  "desc": "Decreases all foes' Attack for 3 turns.",
+  "target": "All foes"
+ },
+ "Maximum Firepower": {
+  "category": "Pie",
+  "cost": "Therugy",
+  "desc": "Deals severe Pierce damage to 1 foe, ignoring resistances.",
+  "hits": "1",
+  "power": "250",
+  "target": "1 foe"
+ },
+ "Mazio": {
+  "category": "Ele",
+  "cost": "10 SP",
+  "desc": "Deals weak Electric damage to all foes. Low chance of inflicting Shock.",
+  "hits": "1",
+  "power": "40",
+  "target": "All foes"
+ },
+ "Maziodyne": {
+  "category": "Ele",
+  "cost": "24 SP",
+  "desc": "Deals heavy Electric damage to all foes. Low chance of inflicting Shock.",
+  "hits": "1",
+  "power": "220",
+  "target": "All foes"
+ },
+ "Mazionga": {
+  "category": "Ele",
+  "cost": "16 SP",
+  "desc": "Deals medium Electric damage to all foes. Low chance of inflicting Shock.",
+  "hits": "1",
+  "power": "100",
+  "target": "All foes"
+ },
+ "Me Patra": {
+  "category": "Rec",
+  "cost": "10 SP",
+  "desc": "Cures Distress/Confuse/Charm/Rage/Fear for all allies.",
+  "target": "All allies"
+ },
+ "Media": {
+  "category": "Rec",
+  "cost": "7 SP",
+  "desc": "Slightly restores party's HP.",
+  "target": "All allies"
+ },
+ "Mediarahan": {
+  "category": "Rec",
+  "cost": "44 SP",
+  "desc": "Fully restores party's HP.",
+  "target": "All allies"
+ },
+ "Mediarama": {
+  "category": "Rec",
+  "cost": "16 SP",
+  "desc": "Moderately restores party's HP.",
+  "target": "All allies"
+ },
+ "Megido": {
+  "category": "Alm",
+  "cost": "20 SP",
+  "desc": "Deals medium Almighty damage to all foes.",
+  "hits": "1",
+  "power": "170",
+  "target": "All foes"
+ },
+ "Megidola": {
+  "category": "Alm",
+  "cost": "32 SP",
+  "desc": "Deals heavy Almighty damage to all foes.",
+  "hits": "1",
+  "power": "380",
+  "target": "All foes"
+ },
+ "Megidolaon": {
+  "category": "Alm",
+  "cost": "50 SP",
+  "desc": "Deals severe Almighty damage to all foes.",
+  "hits": "1",
+  "power": "690",
+  "target": "All foes"
+ },
+ "Morning Star": {
+  "category": "Alm",
+  "cost": "64 SP",
+  "desc": "Deals massive Almighty damage to all foes.",
+  "hits": "1",
+  "power": "850",
+  "target": "All foes"
+ },
+ "Mudo": {
+  "category": "Dar",
+  "cost": "6 SP",
+  "desc": "Low chance of Dark instakill to 1 foe.",
+  "hits": "1",
+  "target": "1 foe"
+ },
+ "Mudo Boost": {
+  "category": "Pas",
+  "desc": "Increase chances of instakill with Mudo skills."
+ },
+ "Mudoon": {
+  "category": "Dar",
+  "cost": "14 SP",
+  "desc": "Medium chance of Dark instakill to 1 foe.",
+  "hits": "1",
+  "target": "1 foe"
+ },
+ "Multi-Target Boost": {
+  "category": "Pas",
+  "desc": "Increases power of attacks that target all foes by 15%."
+ },
+ "Myriad Arrows": {
+  "category": "Pie",
+  "cost": "19% HP",
+  "desc": "Deals weak Pierce damage to all foes (2-5 hits).",
+  "hits": "2-5",
+  "power": "40",
+  "target": "All foes"
+ },
+ "Neuro Slash": {
+  "category": "Sla",
+  "cost": "16% HP",
+  "desc": "Deals medium Slash damage to all foes. Low chance of Confuse.",
+  "hits": "1",
+  "power": "180",
+  "target": "All foes"
+ },
+ "Null Charm": {
+  "category": "Pas",
+  "desc": "Protects completely from being afflicted with Charm."
+ },
+ "Null Confuse": {
+  "category": "Pas",
+  "desc": "Protects completely from being afflicted with Confuse."
+ },
+ "Null Dark": {
+  "category": "Pas",
+  "desc": "Nullify Dark damage and instakills."
+ },
+ "Null Distress": {
+  "category": "Pas",
+  "desc": "Protects completely from being afflicted with Distress."
+ },
+ "Null Dizzy": {
+  "category": "Pas",
+  "desc": "Protects completely from being afflicted with Dizzy."
+ },
+ "Null Elec": {
+  "category": "Pas",
+  "desc": "Nullify Electric damage."
+ },
+ "Null Fear": {
+  "category": "Pas",
+  "desc": "Protects completely from being afflicted with Fear."
+ },
+ "Null Fire": {
+  "category": "Pas",
+  "desc": "Nullify Fire damage."
+ },
+ "Null Freeze": {
+  "category": "Pas",
+  "desc": "Protects completely from being afflicted with Freeze."
+ },
+ "Null Ice": {
+  "category": "Pas",
+  "desc": "Nullify Ice damage."
+ },
+ "Null Light": {
+  "category": "Pas",
+  "desc": "Nullify Light damage and instakills."
+ },
+ "Null Phys": {
+  "category": "Pas",
+  "desc": "Nullify physical damage."
+ },
+ "Null Pierce": {
+  "category": "Pas",
+  "desc": "Nullify Pierce damage."
+ },
+ "Null Poison": {
+  "category": "Pas",
+  "desc": "Protects completely from being afflicted with Poison."
+ },
+ "Null Rage": {
+  "category": "Pas",
+  "desc": "Protects completely from being afflicted with Rage."
+ },
+ "Null Shock": {
+  "category": "Pas",
+  "desc": "Protects completely from being afflicted with Shock."
+ },
+ "Null Slash": {
+  "category": "Pas",
+  "desc": "Nullify Slash damage."
+ },
+ "Null Strike": {
+  "category": "Pas",
+  "desc": "Nullify Strike damage."
+ },
+ "Null Wind": {
+  "category": "Pas",
+  "desc": "Nullify Wind damage."
+ },
+ "One-shot Kill": {
+  "category": "Pie",
+  "cost": "17% HP",
+  "desc": "Deals severe Pierce damage to 1 foe. High chance of critical.",
+  "hits": "1",
+  "power": "250",
+  "target": "1 foe"
+ },
+ "Oracle": {
+  "category": "Sup",
+  "cost": "Therugy",
+  "desc": "Grants 1 random positive effect to all allies.",
+  "target": "All allies"
+ },
+ "Orgia Mode": {
+  "category": "Pie",
+  "cost": "Therugy",
+  "desc": "Heavy Pierce dmg to all foes, ignoring resistances. Ignores orders for a time.",
+  "hits": "1",
+  "power": "100",
+  "target": "All foes"
+ },
+ "Panta Rhei": {
+  "category": "Win",
+  "cost": "40 SP",
+  "desc": "Deals severe Wind damage to 1 foe.",
+  "hits": "1",
+  "power": "600",
+  "target": "1 foe"
+ },
+ "Patra": {
+  "category": "Rec",
+  "cost": "4 SP",
+  "desc": "Cures Distress/Confuse/Charm/Rage/Fear for 1 ally.",
+  "target": "1 ally"
+ },
+ "Phys Amp": {
+  "category": "Pas",
+  "desc": "Greatly strengthens physical skills by 20%."
+ },
+ "Phys Attack": {
+  "category": "Sla",
+  "desc": "Normal attack using the Phys attribute",
+  "hits": "1",
+  "target": "1 foe"
+ },
+ "Phys Boost": {
+  "category": "Pas",
+  "desc": "Strengthens physical skills by 10%."
+ },
+ "Pierce Amp": {
+  "category": "Pas",
+  "desc": "Automatically strengthen Pierce skills by 50%. Can stack."
+ },
+ "Pierce Attack": {
+  "category": "Pie",
+  "desc": "Normal attack using the Pierce attribute",
+  "hits": "1",
+  "target": "1 foe"
+ },
+ "Pierce Boost": {
+  "category": "Pas",
+  "desc": "Automatically strengthen Pierce skills by 25%."
+ },
+ "Pierce Driver": {
+  "category": "Pas",
+  "desc": "Automatically strengthen Pierce skills by 75%. Can stack."
+ },
+ "Poisma": {
+  "category": "Ail",
+  "cost": "5 SP",
+  "desc": "High chance of Poison to 1 foe.",
+  "target": "1 foe"
+ },
+ "Poison Arrow": {
+  "category": "Pie",
+  "cost": "13% HP",
+  "desc": "Deals heavy Pierce damage to 1 foe. Medium chance of Poison.",
+  "hits": "1",
+  "power": "300",
+  "target": "1 foe"
+ },
+ "Poison Boost": {
+  "category": "Pas",
+  "desc": "Increase chances of inflicting Poison by 50%."
+ },
+ "Poison Mist": {
+  "category": "Ail",
+  "cost": "10 SP",
+  "desc": "Medium chance of Poison to all foes.",
+  "target": "All foes"
+ },
+ "Power Howling": {
+  "category": "Sup",
+  "cost": "Therugy",
+  "desc": "Next physical attack will deal more than double the damage for all allies.",
+  "target": "All allies"
+ },
+ "Power Slash": {
+  "category": "Sla",
+  "cost": "7% HP",
+  "desc": "Deals weak Slash damage to 1 foe.",
+  "hits": "1",
+  "power": "50",
+  "target": "1 foe"
+ },
+ "Pralaya": {
+  "category": "Pie",
+  "cost": "23% HP",
+  "desc": "Deals severe Pierce damage to all foes. Medium chance of Fear.",
+  "hits": "1",
+  "power": "600",
+  "target": "All foes"
+ },
+ "Primal Force": {
+  "category": "Pie",
+  "cost": "21% HP",
+  "desc": "Deals severe Pierce damage to 1 foe.",
+  "hits": "1",
+  "power": "580",
+  "target": "1 foe"
+ },
+ "Provoke": {
+  "category": "Ail",
+  "cost": "5 SP",
+  "desc": "High chance of Rage to 1 foe.",
+  "target": "1 foe"
+ },
+ "Pulinpa": {
+  "category": "Ail",
+  "cost": "5 SP",
+  "desc": "High chance of Confuse to 1 foe.",
+  "target": "1 foe"
+ },
+ "Rage Boost": {
+  "category": "Pas",
+  "desc": "Increase chances of inflicting Rage by 50%."
+ },
+ "Raging Tiger": {
+  "category": "Pas",
+  "desc": "Increases Attack while afflicted by Rage."
+ },
+ "Rakukaja": {
+  "category": "Sup",
+  "cost": "8 SP",
+  "desc": "Increases 1 ally's Defense for 3 turns.",
+  "target": "1 ally"
+ },
+ "Rakunda": {
+  "category": "Sup",
+  "cost": "8 SP",
+  "desc": "Decreases 1 foe's Defense for 3 turns.",
+  "target": "1 foe"
+ },
+ "Rebellion": {
+  "category": "Sup",
+  "cost": "7 SP",
+  "desc": "Increases 1 ally's critical rate for 3 turns.",
+  "target": "1 ally"
+ },
+ "Rebellion Blade": {
+  "category": "Alm",
+  "cost": "80 SP",
+  "desc": "Deals massive Almighty damage to 1 foe. More damage to downed foe.",
+  "hits": "1",
+  "power": "700",
+  "target": "1 foe"
+ },
+ "Recarm": {
+  "category": "Rec",
+  "cost": "12 SP",
+  "desc": "Revives 1 fallen ally with 50% HP.",
+  "target": "1 ally"
+ },
+ "Recarmdra": {
+  "category": "Rec",
+  "cost": "5 SP",
+  "desc": "Fully restores party's HP. User's HP is reduced to 1.",
+  "target": "All allies"
+ },
+ "Regenerate 1": {
+  "category": "Pas",
+  "desc": "Automatically recover 2% of max HP each turn in battle."
+ },
+ "Regenerate 2": {
+  "category": "Pas",
+  "desc": "Automatically recover 4% of max HP each turn in battle."
+ },
+ "Regenerate 3": {
+  "category": "Pas",
+  "desc": "Automatically recover 6% of max HP each turn in battle."
+ },
+ "Repel Dark": {
+  "category": "Pas",
+  "desc": "Reflect Dark damage and instakills back to the foe."
+ },
+ "Repel Elec": {
+  "category": "Pas",
+  "desc": "Reflect Electric damage back to the foe."
+ },
+ "Repel Fire": {
+  "category": "Pas",
+  "desc": "Reflect Fire damage back to the foe."
+ },
+ "Repel Ice": {
+  "category": "Pas",
+  "desc": "Reflect Ice damage back to the foe."
+ },
+ "Repel Light": {
+  "category": "Pas",
+  "desc": "Reflect Light damage and instakills back to the foe."
+ },
+ "Repel Pierce": {
+  "category": "Pas",
+  "desc": "Reflect Pierce damage back to the foe."
+ },
+ "Repel Slash": {
+  "category": "Pas",
+  "desc": "Reflect Slash damage back to the foe."
+ },
+ "Repel Strike": {
+  "category": "Pas",
+  "desc": "Reflect Strike damage back to the foe."
+ },
+ "Repel Wind": {
+  "category": "Pas",
+  "desc": "Reflect Wind damage back to the foe."
+ },
+ "Resist Ailments": {
+  "category": "Pas",
+  "desc": "Decrease chances of being afflicted with any ailment except Dizzy."
+ },
+ "Resist Charm": {
+  "category": "Pas",
+  "desc": "Decrease chances of being afflicted with Charm."
+ },
+ "Resist Confuse": {
+  "category": "Pas",
+  "desc": "Decrease chances of being afflicted with Confuse."
+ },
+ "Resist Dark": {
+  "category": "Pas",
+  "desc": "Increase resistance to Dark damage. Negates Dark weakness."
+ },
+ "Resist Distress": {
+  "category": "Pas",
+  "desc": "Decrease chances of being afflicted with Distress."
+ },
+ "Resist Dizzy": {
+  "category": "Pas",
+  "desc": "Decrease chances of being afflicted with Dizzy."
+ },
+ "Resist Elec": {
+  "category": "Pas",
+  "desc": "Increase resistance to Electric damage. Negates Electric weakness."
+ },
+ "Resist Fear": {
+  "category": "Pas",
+  "desc": "Decrease chances of being afflicted with Fear."
+ },
+ "Resist Fire": {
+  "category": "Pas",
+  "desc": "Increase resistance to Fire damage. Negates Fire weakness."
+ },
+ "Resist Freeze": {
+  "category": "Pas",
+  "desc": "Decrease chances of being afflicted with Freeze."
+ },
+ "Resist Ice": {
+  "category": "Pas",
+  "desc": "Increase resistance to Ice damage. Negates Ice weakness."
+ },
+ "Resist Light": {
+  "category": "Pas",
+  "desc": "Increase resistance to Light damage. Negates Light weakness."
+ },
+ "Resist Phys": {
+  "category": "Pas",
+  "desc": "Increase resistance to physical damage. Negates physical weaknesses."
+ },
+ "Resist Pierce": {
+  "category": "Pas",
+  "desc": "Increase resistance to Pierce damage. Negates Pierce weakness."
+ },
+ "Resist Poison": {
+  "category": "Pas",
+  "desc": "Decrease chances of being afflicted with Poison."
+ },
+ "Resist Rage": {
+  "category": "Pas",
+  "desc": "Decrease chances of being afflicted with Rage."
+ },
+ "Resist Shock": {
+  "category": "Pas",
+  "desc": "Decrease chances of being afflicted with Shock."
+ },
+ "Resist Slash": {
+  "category": "Pas",
+  "desc": "Increase resistance to Slash damage. Negates Slash weakness."
+ },
+ "Resist Strike": {
+  "category": "Pas",
+  "desc": "Increase resistance to Strike damage. Negates Strike weakness."
+ },
+ "Resist Wind": {
+  "category": "Pas",
+  "desc": "Increase resistance to Wind damage. Negates Wind weakness."
+ },
+ "Revelation": {
+  "category": "Sup",
+  "cost": "Therugy",
+  "desc": "Grants 1 random enhanced positive effect to all allies.",
+  "target": "All allies"
+ },
+ "Revolution": {
+  "category": "Sup",
+  "cost": "14 SP",
+  "desc": "Greatly increases all allies and foes' critical rate for 3 turns.",
+  "target": "All allies"
+ },
+ "Salvation": {
+  "category": "Rec",
+  "cost": "60 SP",
+  "desc": "Fully restores party's HP and cures all ailments besides KO.",
+  "target": "All allies"
+ },
+ "Samarecarm": {
+  "category": "Rec",
+  "cost": "35 SP",
+  "desc": "Revives 1 fallen ally with full HP.",
+  "target": "1 ally"
+ },
+ "Samsara": {
+  "category": "Lig",
+  "cost": "40 SP",
+  "desc": "High chance of Light instakill to all foes.",
+  "hits": "1",
+  "target": "All foes"
+ },
+ "Scarlet Havoc": {
+  "category": "Sla",
+  "cost": "Therugy",
+  "desc": "Deals severe Slash damage to all foes, ignoring resistances.",
+  "hits": "1",
+  "power": "250",
+  "target": "All foes"
+ },
+ "Sexy Dance": {
+  "category": "Ail",
+  "cost": "10 SP",
+  "desc": "Medium chance of Charm to all foes.",
+  "target": "All foes"
+ },
+ "Sharp Student": {
+  "category": "Pas",
+  "desc": "Halves the chance of taking a critical hit."
+ },
+ "Shift Amp": {
+  "category": "Pas",
+  "desc": "Attack up by 20% until end of turn when on the receiving end of a Shift."
+ },
+ "Shift Boost": {
+  "category": "Pas",
+  "desc": "Attack up by 10% until end of turn when on the receiving end of a Shift."
+ },
+ "Shining Arrows": {
+  "category": "Lig",
+  "cost": "24 SP",
+  "desc": "Deals weak Light damage to all foes (4-8 hits).",
+  "hits": "4-8",
+  "power": "15",
+  "target": "All foes"
+ },
+ "Shock Boost": {
+  "category": "Pas",
+  "desc": "Increase chances of inflicting Shock by 50%."
+ },
+ "Shock Noise": {
+  "category": "Spe",
+  "cost": "30 SP",
+  "desc": "Inflicts Distress on all foes on the current floor.",
+  "target": "Self"
+ },
+ "Sinful Shell": {
+  "category": "Alm",
+  "cost": "66 SP",
+  "desc": "Massive Almighty damage and medium chance of Dark instakill to all foes.",
+  "hits": "1",
+  "power": "700",
+  "target": "All foes"
+ },
+ "Single Shot": {
+  "category": "Pie",
+  "cost": "6% HP",
+  "desc": "Deals weak Pierce damage to 1 foe.",
+  "hits": "1",
+  "power": "45",
+  "target": "1 foe"
+ },
+ "Single-Target Boost": {
+  "category": "Pas",
+  "desc": "Increases power of attacks that target 1 foe by 15%."
+ },
+ "Slash Amp": {
+  "category": "Pas",
+  "desc": "Automatically strengthen Slash skills by 50%. Can stack."
+ },
+ "Slash Attack": {
+  "category": "Sla",
+  "desc": "Normal attack using the Slash attribute",
+  "hits": "1",
+  "target": "1 foe"
+ },
+ "Slash Boost": {
+  "category": "Pas",
+  "desc": "Automatically strengthen Slash skills by 25%."
+ },
+ "Slash Driver": {
+  "category": "Pas",
+  "desc": "Automatically strengthen Slash skills by 75%. Can stack."
+ },
+ "Sonic Punch": {
+  "category": "Str",
+  "cost": "9% HP",
+  "desc": "Deals weak Strike damage to 1 foe. Low chance of inflicting Distress.",
+  "hits": "1",
+  "power": "70",
+  "target": "1 foe"
+ },
+ "Soul Chain": {
+  "category": "Pas",
+  "desc": "Recover 5 SP when on the receiving end of a Shift."
+ },
+ "Soul Link": {
+  "category": "Pas",
+  "desc": "Recover 8 SP when on the receiving end of a Shift."
+ },
+ "Soul Shift": {
+  "category": "Pas",
+  "desc": "When Shifting to an ally, that ally recovers 5 SP."
+ },
+ "Spell Master": {
+  "category": "Pas",
+  "desc": "Reduces the SP cost of magic skills by half."
+ },
+ "Spirit Drain": {
+  "category": "Alm",
+  "cost": "3 SP",
+  "desc": "Drain 20 SP from 1 foe, restoring the user's SP.",
+  "hits": "1",
+  "target": "1 foe"
+ },
+ "Spirit Refresh": {
+  "category": "Pas",
+  "desc": "Automatically recover 5 SP each turn in battle."
+ },
+ "Spirit Restore": {
+  "category": "Pas",
+  "desc": "Automatically recover 10 SP each turn in battle."
+ },
+ "Stagnant Air": {
+  "category": "Alm",
+  "cost": "12 SP",
+  "desc": "Increase chance of inflicting ailments to all combatants by 50%.",
+  "hits": "1",
+  "target": "Universal"
+ },
+ "Strike Amp": {
+  "category": "Pas",
+  "desc": "Automatically strengthen Strike skills by 50%. Can stack."
+ },
+ "Strike Attack": {
+  "category": "Str",
+  "desc": "Normal attack using the Strike attribute",
+  "hits": "1",
+  "target": "1 foe"
+ },
+ "Strike Boost": {
+  "category": "Pas",
+  "desc": "Automatically strengthen Strike skills by 25%."
+ },
+ "Strike Driver": {
+  "category": "Pas",
+  "desc": "Automatically strengthen Strike skills by 75%. Can stack."
+ },
+ "Sukukaja": {
+  "category": "Sup",
+  "cost": "8 SP",
+  "desc": "Increases 1 ally's Accuracy/Evasion for 3 turns.",
+  "target": "1 ally"
+ },
+ "Sukunda": {
+  "category": "Sup",
+  "cost": "8 SP",
+  "desc": "Decreases 1 foe's Accuracy/Evasion for 3 turns.",
+  "target": "1 foe"
+ },
+ "Survival Trick": {
+  "category": "Pas",
+  "desc": "Automatically survive 1 magic instakill attack with 1 HP remaining."
+ },
+ "Survive Dark": {
+  "category": "Pas",
+  "desc": "Medium chance to survive 1 Dark instakill attack with 1 HP remaining."
+ },
+ "Survive Light": {
+  "category": "Pas",
+  "desc": "Medium chance to survive 1 Light instakill attack with 1 HP remaining."
+ },
+ "Swift Strike": {
+  "category": "Str",
+  "cost": "15% HP",
+  "desc": "Deals weak Strike damage to all foes (1-2 hits).",
+  "hits": "1-2",
+  "power": "60",
+  "target": "All foes"
+ },
+ "Sylphid Aura": {
+  "category": "Spe",
+  "cost": "24 SP",
+  "desc": "Increases party's Attack, Defense, and Accuracy/Evasion in the next battle.",
+  "target": "Self"
+ },
+ "Tartarus Search": {
+  "category": "Spe",
+  "cost": "50 SP",
+  "desc": "Fully reveals the current floor and provides a shortcut to the next floor.",
+  "target": "Self"
+ },
+ "Tarukaja": {
+  "category": "Sup",
+  "cost": "8 SP",
+  "desc": "Increases 1 ally's Attack for 3 turns.",
+  "target": "1 ally"
+ },
+ "Tarunda": {
+  "category": "Sup",
+  "cost": "8 SP",
+  "desc": "Decreases 1 foe's Attack for 3 turns.",
+  "target": "1 foe"
+ },
+ "Tempest Slash": {
+  "category": "Sla",
+  "cost": "14% HP",
+  "desc": "Deals weak Slash damage to 1 foe (1-4 hits).",
+  "hits": "1-4",
+  "power": "50",
+  "target": "1 foe"
+ },
+ "Tentarafoo": {
+  "category": "Ail",
+  "cost": "10 SP",
+  "desc": "Medium chance of Confuse to all foes.",
+  "target": "All foes"
+ },
+ "Tetrakarn": {
+  "category": "Sup",
+  "cost": "24 SP",
+  "desc": "Erect a barrier for 1 ally that repels 1 physical attack.",
+  "target": "1 ally"
+ },
+ "Thunder Reign": {
+  "category": "Ele",
+  "cost": "46 SP",
+  "desc": "Deals severe Electric damage to 1 foe. Medium chance of inflicting Shock.",
+  "hits": "1",
+  "power": "600",
+  "target": "1 foe"
+ },
+ "Torrent Shot": {
+  "category": "Pie",
+  "cost": "11% HP",
+  "desc": "Deals weak Pierce damage to 1 foe (2-4 hits).",
+  "hits": "2-4",
+  "power": "30",
+  "target": "1 foe"
+ },
+ "Tranquility": {
+  "category": "Sup",
+  "cost": "Therugy",
+  "desc": "Next magic attack will deal more than double the damage for all allies.",
+  "target": "All allies"
+ },
+ "Trickster": {
+  "category": "Alm",
+  "cost": "Therugy",
+  "desc": "Massive Almighty damage to all foes. High chance of inflicting an ailment.",
+  "hits": "1",
+  "power": "300",
+  "target": "All foes"
+ },
+ "Unshaken Will": {
+  "category": "Pas",
+  "desc": "Protects completely from Confuse/Fear/Charm/Distress/Rage."
+ },
+ "Vacuum Slash": {
+  "category": "Sla",
+  "cost": "14% HP",
+  "desc": "Deals weak Slash damage to all foes.",
+  "hits": "1",
+  "power": "85",
+  "target": "All foes"
+ },
+ "Vacuum Wave": {
+  "category": "Win",
+  "cost": "44 SP",
+  "desc": "Deals severe Wind damage to all foes.",
+  "hits": "1",
+  "power": "500",
+  "target": "All foes"
+ },
+ "Victory Cry": {
+  "category": "Pas",
+  "desc": "Fully recover HP and SP after winning a battle."
+ },
+ "Vidyaraja's Blessing": {
+  "category": "Pas",
+  "desc": "Increases Evasion against Slash/Strike/Pierce skills."
+ },
+ "Vile Assault": {
+  "category": "Pie",
+  "cost": "15% HP",
+  "desc": "Deals heavy Pierce damage to 1 foe. More damage to downed foe.",
+  "hits": "1",
+  "power": "400",
+  "target": "1 foe"
+ },
+ "Virus Breath": {
+  "category": "Alm",
+  "cost": "25 SP",
+  "desc": "Medium Almighty damage with medium chance of Poison to all foes.",
+  "hits": "1",
+  "power": "200",
+  "target": "All foes"
+ },
+ "Vorpal Blade": {
+  "category": "Sla",
+  "cost": "22% HP",
+  "desc": "Deals severe Slash damage to all foes.",
+  "hits": "1",
+  "power": "580",
+  "target": "All foes"
+ },
+ "Weakness Amp": {
+  "category": "Pas",
+  "desc": "Greatly increases damage when striking a foe's weakness by 20%."
+ },
+ "Weakness Boost": {
+  "category": "Pas",
+  "desc": "Increases damage when striking a foe's weakness by 10%."
+ },
+ "Weakness Buffer": {
+  "category": "Pas",
+  "desc": "Reduces damage taken when an ally's weakness is struck by 10%."
+ },
+ "Weakness Mitigator": {
+  "category": "Pas",
+  "desc": "Greatly reduces damage taken when an ally's weakness is struck by 15%."
+ },
+ "Wild Thunder": {
+  "category": "Ele",
+  "cost": "48 SP",
+  "desc": "Deals severe Electric damage to all foes. Low chance of inflicting Shock.",
+  "hits": "1",
+  "power": "450",
+  "target": "All foes"
+ },
+ "Wind Amp": {
+  "category": "Pas",
+  "desc": "Automatically strengthen Wind skills by 50%. Can stack."
+ },
+ "Wind Boost": {
+  "category": "Pas",
+  "desc": "Automatically strengthen Wind skills by 25%."
+ },
+ "Wind Break": {
+  "category": "Sup",
+  "cost": "12 SP",
+  "desc": "Negate Wind resistance of all foes for 3 turns.",
+  "target": "All foes"
+ },
+ "Wind Driver": {
+  "category": "Pas",
+  "desc": "Automatically strengthen Wind skills by 75%. Can stack."
+ },
+ "Zan-ei": {
+  "category": "Sla",
+  "cost": "10% HP",
+  "desc": "Medium Slash damage to 1 foe. More damage when closer to a new moon.",
+  "hits": "1",
+  "power": "100",
+  "target": "1 foe"
+ },
+ "Zio": {
+  "category": "Ele",
+  "cost": "4 SP",
+  "desc": "Deals weak Electric damage to 1 foe. Low chance of inflicting Shock.",
+  "hits": "1",
+  "power": "40",
+  "target": "1 foe"
+ },
+ "Ziodyne": {
+  "category": "Ele",
+  "cost": "14 SP",
+  "desc": "Deals heavy Electric damage to 1 foe. Low chance of inflicting Shock.",
+  "hits": "1",
+  "power": "220",
+  "target": "1 foe"
+ },
+ "Zionga": {
+  "category": "Ele",
+  "cost": "8 SP",
+  "desc": "Deals medium Electric damage to 1 foe. Low chance of inflicting Shock.",
+  "hits": "1",
+  "power": "100",
+  "target": "1 foe"
+ }
+}

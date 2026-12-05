@@ -55,6 +55,7 @@ export interface Option {
       @if (open()) {
         <ul class="list" [id]="listId" role="listbox">
           @for (o of visible(); track o.value; let i = $index) {
+            @if (letterAt(i); as l) { <li class="letter" role="presentation">{{ l }}</li> }
             <li role="option"
                 [attr.aria-selected]="isSelected(o.value)"
                 [class.is-active]="i === active()"
@@ -67,9 +68,6 @@ export interface Option {
             </li>
           } @empty {
             <li class="empty">Tidak ada yang cocok dengan “{{ query() }}”.</li>
-          }
-          @if (overflow() > 0) {
-            <li class="empty">…{{ overflow() }} lagi. Ketik untuk mempersempit.</li>
           }
         </ul>
       }
@@ -97,7 +95,8 @@ export interface Option {
 
     .list {
       position: absolute; z-index: 40; inset-inline: 0; top: calc(100% + 4px);
-      max-height: 280px; overflow-y: auto; list-style: none;
+      max-height: 320px; overflow-y: auto; overflow-x: hidden; list-style: none;
+      overscroll-behavior: contain;
       background: var(--surface-solid);
       border: 1px solid var(--border-strong);
       border-radius: var(--r-md);
@@ -105,15 +104,29 @@ export interface Option {
     }
 
     .list li {
-      display: flex; justify-content: space-between; gap: 0.75rem;
+      display: flex; justify-content: space-between; align-items: baseline; gap: 0.75rem;
       padding: 0.45rem 0.7rem; cursor: pointer; font-size: 0.87rem;
+      min-width: 0;
+    }
+    .opt-label { flex: 0 0 auto; }
+    /* huruf awal sebagai pemisah, supaya daftar abjad panjang mudah dipindai */
+    .list li.letter {
+      position: sticky; top: 0; z-index: 1;
+      padding: 0.2rem 0.7rem; cursor: default;
+      font-size: 0.66rem; font-weight: 700; letter-spacing: 0.1em;
+      color: var(--accent); background: var(--surface-solid);
+      border-bottom: 1px solid var(--border);
     }
 
     .list li.is-active { background: var(--accent-soft); }
     .list li.is-picked .opt-label { color: var(--accent); font-weight: 600; }
     .list li.is-disabled { opacity: 0.4; cursor: not-allowed; }
 
-    .opt-meta { color: var(--text-faint); font-size: 0.76rem; text-align: right; flex: 0 0 auto; }
+    .opt-meta {
+      flex: 1 1 auto; min-width: 0; text-align: right;
+      color: var(--text-faint); font-size: 0.74rem;
+      white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    }
     .empty { color: var(--text-faint); font-size: 0.8rem; cursor: default; }
   `],
 })
@@ -134,12 +147,14 @@ export class SearchSelect {
 
   private readonly host = viewChild.required<ElementRef<HTMLInputElement>>('box');
 
-  /** Batasi daftar yang dirender: 389 <li> per ketikan membuat input tersendat. */
-  private static readonly LIMIT = 60;
+  /** Selalu urut abjad, apa pun urutan dari server. */
+  private readonly sorted = computed(() =>
+    [...this.options()].sort((a, b) => a.label.localeCompare(b.label, 'en', { sensitivity: 'base' })),
+  );
 
   private readonly matches = computed(() => {
     const q = this.query().trim().toLowerCase();
-    const all = this.options();
+    const all = this.sorted();
     if (!q) return all;
     // Yang diawali kata kunci didahulukan — mengetik "gar" harusnya
     // memunculkan Garu sebelum Magarula.
@@ -152,8 +167,17 @@ export class SearchSelect {
     return [...starts, ...contains];
   });
 
-  protected readonly visible = computed(() => this.matches().slice(0, SearchSelect.LIMIT));
-  protected readonly overflow = computed(() => Math.max(0, this.matches().length - SearchSelect.LIMIT));
+  // ratusan <li> sederhana masih ringan; memotong daftar justru membuat persona "hilang"
+  protected readonly visible = this.matches;
+
+  /** Huruf pemisah sebelum item ke-i, hanya saat tidak sedang mencari. */
+  protected letterAt(i: number): string | null {
+    if (this.query().trim()) return null;
+    const list = this.visible();
+    const cur = list[i]?.label[0]?.toUpperCase() ?? '';
+    const prev = i > 0 ? list[i - 1].label[0]?.toUpperCase() : null;
+    return cur !== prev ? cur : null;
+  }
 
   protected readonly placeholderText = computed(() => {
     if (!this.multiple()) return this.selected()[0] ?? this.placeholder();

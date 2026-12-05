@@ -64,4 +64,49 @@ class FusionApiController extends Controller
 
         return response()->json($result);
     }
+
+    /** Bahasa bebas → AI memilih build → solver menghitung rencananya. */
+    public function ask(Request $request): JsonResponse
+    {
+        $data = $request->validate([
+            'prompt'    => ['required', 'string', 'min:3', 'max:500'],
+            'mc'        => ['nullable', 'integer', 'min:1', 'max:99'],
+            'unlocked'  => ['sometimes', 'boolean'],
+            'fast'      => ['sometimes', 'boolean'],
+            'leafdepth' => ['sometimes', 'integer', 'min:1', 'max:30'],
+            'expandAll' => ['sometimes', 'boolean'],
+        ]);
+        $unlocked = (bool) ($data['unlocked'] ?? false);
+
+        // ai + solver bisa melewati max_execution_time bawaan php
+        set_time_limit(config('fusion.ai_timeout') + config('fusion.timeout') + 10);
+
+        try {
+            $build = $this->planner->interpret($data['prompt'], $data['mc'] ?? null, $unlocked);
+        } catch (ProcessTimedOutException) {
+            return response()->json(['message' => 'AI terlalu lama menjawab. Coba lagi sebentar.'], 504);
+        } catch (RuntimeException $e) {
+            return response()->json(['message' => $e->getMessage()], 500);
+        }
+
+        if (isset($build['error'])) {
+            return response()->json(['message' => $build['error']], 422);
+        }
+
+        // mc dari form menang; lalu dari teks; terakhir 99
+        $build['mc'] = $data['mc'] ?? $build['mc'] ?? 99;
+        $request->merge([
+            'persona'  => $build['persona'],
+            'mc'       => $build['mc'],
+            'skills'   => $build['skills'],
+            'unlocked' => $unlocked || ($build['reward'] ?? false),
+        ]);
+        $response = $this->plan($request);
+
+        $payload = $response->getData(true);
+        // build ikut dikirim walau solver menolak, supaya form tetap bisa diisi
+        $payload['ai'] = $build;
+
+        return response()->json($payload, $response->getStatusCode());
+    }
 }

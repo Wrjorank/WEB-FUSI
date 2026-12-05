@@ -1,0 +1,137 @@
+<section class="page-intro">
+  <h1>Perencana Fusi</h1>
+  <p>Pilih persona target dan skill yang kamu mau. Solver eksak menyusun rute fusi
+    lengkap dari nol, lalu menggambarnya sebagai pohon.</p>
+</section>
+
+<div class="layout">
+  <!-- ---------------------------------------------------------------- form -->
+  <form class="panel form" (submit)="submit($event)">
+    @if (metaError()) {
+      <div class="alert alert--bad">
+        <strong>Gagal memuat data.</strong>
+        <p>{{ metaError() }}</p>
+      </div>
+    } @else if (!meta()) {
+      <p class="loading"><span class="spinner"></span> Memuat persona &amp; skill…</p>
+    } @else {
+      <div class="step-label"><span>1</span> Persona target</div>
+      <div class="field">
+        <app-search-select
+          [options]="personaOptions()"
+          [selected]="persona()"
+          placeholder="Cari persona…"
+          (selectedChange)="pickPersona($event)" />
+
+        @if (chosen(); as p) {
+          <div class="chosen">
+            <div class="chosen-head">
+              <strong>{{ p.name }}</strong>
+              <span>{{ p.arcana }} · Lv{{ p.level }} · inherit {{ p.inherits }}</span>
+            </div>
+            @if (p.note) { <p class="chosen-note">{{ p.note }}</p> }
+          </div>
+        }
+      </div>
+
+      <div class="step-label"><span>2</span> Level MC</div>
+      <div class="field">
+        <div class="mc-row">
+          <input type="range" min="1" max="99" [value]="mc()" (input)="setNumber(mc, $event, 1, 99)"
+                 aria-label="Level MC" />
+          <input id="mc" type="number" min="1" max="99" [value]="mc()"
+                 (input)="setNumber(mc, $event, 1, 99)" />
+        </div>
+        <p class="hint">Batas mutlak: donor, bahan, dan grinding di atas level ini tidak dipakai.</p>
+      </div>
+
+      <div class="step-label"><span>3</span> Skill — {{ skills().length }}/{{ maxSkills() }}</div>
+      <div class="field">
+        <app-search-select
+          [options]="skillOptions()"
+          [selected]="skills()"
+          [multiple]="true"
+          [max]="maxSkills()"
+          placeholder="Cari skill…"
+          (selectedChange)="skills.set($event)" />
+
+        @if (freebies().length) {
+          <p class="hint">Gratis dari {{ chosen()?.name }} sendiri — klik untuk menambah:</p>
+          <div class="chips">
+            @for (f of freebies().slice(0, 10); track f) {
+              <button type="button" class="chip" [appSkillTip]="f" (click)="addFreebie(f)">+ {{ f }}</button>
+            }
+          </div>
+        }
+      </div>
+
+      <label class="check field">
+        <input type="checkbox" [checked]="unlocked()" (change)="unlocked.set(!unlocked())" />
+        <span>Social Link sudah maks — izinkan persona hadiah (Thor, Kohryu, Metatron…)</span>
+      </label>
+
+      <details class="advanced">
+        <summary>Pengaturan lanjutan</summary>
+
+        <div class="field">
+          <label for="ld">Kedalaman penelusuran bahan (1–30)</label>
+          <input id="ld" type="number" min="1" max="30" [value]="leafdepth()"
+                 (input)="setNumber(leafdepth, $event, 1, 30)" />
+          <p class="hint">20 cukup untuk menelusuri sampai persona akar.</p>
+        </div>
+
+        <label class="check field">
+          <input type="checkbox" [checked]="expandAll()" (change)="expandAll.set(!expandAll())" />
+          <span>Urai semua bahan, bukan hanya penyumbang skill</span>
+        </label>
+
+        <label class="check field">
+          <input type="checkbox" [checked]="fast()" (change)="fast.set(!fast())" />
+          <span>Mode cepat — lewati layer Random Forest (hasil tetap sama)</span>
+        </label>
+      </details>
+
+      <div class="actions">
+        <button type="submit" class="btn-primary" [disabled]="!canSubmit()">
+          @if (busy()) { <span class="spinner"></span> Menghitung… } @else { Susun rencana }
+        </button>
+        <button type="button" class="btn-ghost" (click)="reset()" [disabled]="busy()">Reset</button>
+      </div>
+
+      @if (progress()) { <p class="progress">{{ progress() }}</p> }
+    }
+  </form>
+
+  <!-- -------------------------------------------------------------- hasil -->
+  <main class="panel results">
+    @if (error(); as e) {
+      <div class="alert alert--bad">
+        <strong>Tidak bisa menyusun rencana.</strong>
+        <p>{{ e.message }}</p>
+        @if (e.suggestions.length) {
+          <p class="alt">Mungkin maksudmu:</p>
+          <div class="chips">
+            @for (s of e.suggestions; track s) {
+              <button type="button" class="chip" (click)="applySuggestion(s)">{{ s }}</button>
+            }
+          </div>
+        }
+      </div>
+    } @else if (plan(); as p) {
+      <app-plan-result [plan]="p" [wanted]="skills()" />
+    } @else if (busy()) {
+      <div class="empty">
+        <span class="spinner spinner--lg"></span>
+        <p class="empty-title">{{ progress() }}</p>
+      </div>
+    } @else {
+      <div class="empty">
+        <div class="empty-art">⟡</div>
+        <p class="empty-title">Belum ada rencana</p>
+        <p>Pilih persona, atur level MC, dan pilih sampai {{ maxSkills() }} skill.
+          Atau biarkan AI yang memilihkan build untukmu.</p>
+        <a routerLink="/ai" class="btn-ghost">✦ Coba AI Builder</a>
+      </div>
+    }
+  </main>
+</div>

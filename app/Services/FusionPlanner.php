@@ -58,12 +58,21 @@ class FusionPlanner
             ];
         })->sortBy('name')->values()->all();
 
+        // deskripsi dari export_skill_info.py; opsional, hanya untuk tooltip
+        $infoPath = base_path('pyton-ai/data/skill_info.json');
+        $info = File::exists($infoPath) ? json_decode(File::get($infoPath), true) : [];
+
         $skills = collect($db['skills'])->map(fn (array $s, string $name): array => [
             'name'    => $name,
             'element' => $s['elem'] ?? null,
             'rank'    => $s['rank'] ?? null,
             // col === null berarti skill ini tidak bisa diwariskan sama sekali.
             'inheritable' => ($s['col'] ?? null) !== null,
+            'desc'    => $info[$name]['desc'] ?? null,
+            'cost'    => $info[$name]['cost'] ?? null,
+            'target'  => $info[$name]['target'] ?? null,
+            'power'   => $info[$name]['power'] ?? null,
+            'hits'    => $info[$name]['hits'] ?? null,
         ])->sortBy('name')->values()->all();
 
         return ['personas' => $personas, 'skills' => $skills];
@@ -129,6 +138,29 @@ class FusionPlanner
         return $decoded;
     }
 
+    /** @return array{persona?:string, mc?:?int, skills?:array, reason?:string, dropped?:array, error?:string} */
+    public function interpret(string $prompt, ?int $mc = null, bool $unlocked = false): array
+    {
+        $cmd = [config('fusion.python'), base_path('pyton-ai/src/ask_ai.py'), '--prompt', $prompt];
+        if ($mc !== null) {
+            array_push($cmd, '--mc', (string) $mc);
+        }
+        if ($unlocked) {
+            $cmd[] = '--unlocked';
+        }
+
+        $process = new Process($cmd, base_path(), $this->childEnv());
+        $process->setTimeout(config('fusion.ai_timeout'));
+        $process->run();
+
+        $decoded = json_decode($process->getOutput(), true);
+        if (! $process->isSuccessful() || ! is_array($decoded)) {
+            throw new RuntimeException(trim($process->getErrorOutput()) ?: 'ask_ai.py gagal tanpa pesan.');
+        }
+
+        return $decoded;
+    }
+
     /**
      * Di Windows, `joblib` menarik `asyncio` yang butuh Winsock. Kalau
      * SystemRoot/SystemDrive tidak ikut diwariskan ke proses anak, import-nya
@@ -142,10 +174,17 @@ class FusionPlanner
             'PYTHONDONTWRITEBYTECODE' => '1',
         ];
 
-        foreach (['SystemRoot', 'SystemDrive', 'TEMP', 'TMP', 'PATH', 'PATHEXT', 'NUMBER_OF_PROCESSORS'] as $key) {
+        foreach (['SystemRoot', 'SystemDrive', 'TEMP', 'TMP', 'PATH', 'PATHEXT', 'NUMBER_OF_PROCESSORS',
+                  'USERPROFILE', 'HOME', 'APPDATA'] as $key) {
             $value = getenv($key) ?: ($_SERVER[$key] ?? null);
             if ($value !== null && $value !== false) {
                 $env[$key] = $value;
+            }
+        }
+
+        foreach (['GEMINI_API_KEY' => 'key', 'GEMINI_MODEL' => 'model'] as $var => $key) {
+            if ($value = config("fusion.gemini.$key")) {
+                $env[$var] = $value;
             }
         }
 

@@ -7,8 +7,8 @@ Pembagian tugas yang tidak bisa ditawar:
 """
 from typing import Any, Callable, Dict, List, Optional
 
-from rule_engine import (INF, MAX_SLOTS, allows, build_recipes, can_carry, db,
-                         get_persona, has_recipe, ingredient_sets, learn_level,
+from rule_engine import (INF, MAX_SLOTS, PERSONAS, allows, build_recipes, can_carry, db,
+                         get_persona, has_recipe, ingredient_sets, is_reward, learn_level,
                          max_skills_ever, min_total_for, skills_at)
 
 COST_FUSION = 100
@@ -173,10 +173,7 @@ class Solver:
 
         filler_need = 0
         if have < need_total:
-            filler_slots = 0 if p['name'] in db['special'] else 0
-            if have + filler_slots < need_total:
-                return best                    # benar-benar mustahil
-            filler_need = need_total - have
+            return best                        # benar-benar mustahil
 
         penalty = sum(0 if self.is_owned(i) else COST_OWNED_INGREDIENT for i in ings)
         cost = (COST_FUSION + leaf_cost + sum(k['cost'] for k in kids)
@@ -192,6 +189,55 @@ class Solver:
 
 
 # ----------------------------------------------------- urai leaf jadi fusi --
+_CHAINS: Dict[int, Any] = {}
+REWARD_ROOT_COST = 25
+
+
+def min_fusion_chains(mc: int):
+    """Jumlah fusi minimum untuk membuat tiap persona dari akar, plus resepnya.
+
+    Akar = persona tanpa resep (Shuffle Time / Tartarus), biaya 0. Lalu relaksasi
+    berulang ala Bellman-Ford: cost[p] = min(1 + cost[a] + cost[b]) atas semua
+    resep yang bahannya <= MC. Seri dipecah dengan total level bahan terendah.
+    """
+    if mc in _CHAINS:
+        return _CHAINS[mc]
+    recipes = build_recipes()
+    cost: Dict[str, float] = {}
+    for p in PERSONAS:
+        if has_recipe(p):
+            cost[p['name']] = INF
+        else:
+            # akar hadiah Social Link (Thor, Surt, …) tidak "gratis": butuh link maks
+            cost[p['name']] = REWARD_ROOT_COST if is_reward(p) else 0
+
+    cands: Dict[str, List[List[Dict]]] = {}
+    for name, rs in recipes.items():
+        cands[name] = [[r['a'], r['b']] for r in rs
+                       if r['a']['level'] <= mc and r['b']['level'] <= mc]
+    for name, ings in db['special'].items():
+        ps = [get_persona(n) for n in ings]
+        if all(ps) and all(x['level'] <= mc for x in ps):
+            cands[name] = [ps]
+
+    best: Dict[str, List[Dict]] = {}
+    changed = True
+    while changed:
+        changed = False
+        for name, sets in cands.items():
+            for ings in sets:
+                c = 1 + sum(cost[i['name']] for i in ings)
+                cur = cost[name]
+                if c < cur or (c == cur and name in best and
+                               sum(i['level'] for i in ings) < sum(i['level'] for i in best[name])):
+                    if c < cur:
+                        changed = True
+                    cost[name] = c
+                    best[name] = ings
+    _CHAINS[mc] = (cost, best)
+    return cost, best
+
+
 class Expander:
     """Uraikan setiap leaf jadi fusi lagi, sampai benar-benar akar (Shuffle Time)."""
 
@@ -199,6 +245,7 @@ class Expander:
         self.mc = mc
         self.memo: Dict[str, Any] = {}
         self.busy: set = set()
+        self.cost, self.best = min_fusion_chains(mc)
 
     def expand(self, p: Dict, level: int, depth: int):
         """Urai p jadi fusi. Memo per NAMA, bukan per (nama, depth).
@@ -217,12 +264,11 @@ class Expander:
             return None                            # siklus, atau sudah cukup dalam
         self.busy.add(name)
         try:
-            sets = ingredient_sets(p, self.mc, width=12)
-            # Dahulukan resep yang tidak menyentuh persona yang sedang dibangun di
-            # atas stack. Tanpa ini, resep pertama Oberon (lewat Zouchouten, yang
-            # sendirinya butuh Oberon) langsung buntu dan Oberon salah dilabeli
-            # "butuh dirinya sendiri" — padahal 11 resep lainnya bersih.
-            sets.sort(key=lambda t: any(i['name'] in self.busy for i in t))
+            # Resep dengan rantai fusi terpendek dari akar (lihat min_fusion_chains).
+            # Bahannya selalu punya biaya lebih kecil, jadi rantainya tidak bisa
+            # berputar dan tidak lagi "membuat Sati Lv29 lewat Skadi Lv68".
+            pick = self.best.get(name)
+            sets = [pick] if pick else []
             for ings in sets:
                 if any(i['name'] == name for i in ings):
                     continue
@@ -298,8 +344,16 @@ class Expander:
 
 
 # ------------------------------------------------------------------ render --
-def tree_lines(node: Dict, indent: str = '', out: Optional[List[str]] = None) -> List[str]:
+def tree_lines(node: Dict, indent: str = '', out: Optional[List[str]] = None,
+               seen: Optional[set] = None) -> List[str]:
     out = [] if out is None else out
+    seen = set() if seen is None else seen
+    # subtree dipakai bersama antar cabang: gambar sekali, sisanya cukup dirujuk
+    key = f"{node['p']['name']}|{node['level']}|{','.join(node['inherit'])}"
+    if node.get('via') and key in seen:
+        out.append(f"{indent}{node['p']['name']} (Lv{node['level']})  ↺ sama seperti di atas")
+        return out
+    seen.add(key)
     inh = f"  ⇐ warisi: {', '.join(node['inherit'])}" if node['inherit'] else ''
     own = f"  [bawaan: {', '.join(o['s'] for o in node['own'])}]" if node['own'] else ''
     if node.get('via'):
@@ -313,7 +367,46 @@ def tree_lines(node: Dict, indent: str = '', out: Optional[List[str]] = None) ->
                f"Lv{node['p']['level']}{grind}){inh}{own}{tag}")
     if node.get('via'):
         for k in node['via']['ings']:
-            tree_lines(k, indent + '    ', out)
+            tree_lines(k, indent + '    ', out, seen)
+    return out
+
+
+def tree_json(node: Dict, seen: Optional[set] = None, counter: Optional[list] = None,
+              passes: Optional[List[str]] = None) -> Dict:
+    """Pohon untuk grafik bracket di front-end.
+
+    Subtree yang sudah tampil dikirim sebagai `ref` supaya grafiknya tidak
+    meledak; `passes` = skill yang node ini wariskan ke induknya.
+    """
+    seen = set() if seen is None else seen
+    counter = [0] if counter is None else counter
+    counter[0] += 1
+    p = node['p']
+    key = f"{p['name']}|{node['level']}|{','.join(node['inherit'])}"
+    via = node.get('via')
+    out = {
+        'id': counter[0],
+        'name': p['name'],
+        'arcana': p['arcana'],
+        'base_level': p['level'],
+        'level': node['level'],
+        'inherit': list(node['inherit']),
+        'own': [o['s'] for o in node['own']],
+        'passes': list(passes or []),
+        'filler': bool(node.get('filler')),
+        'special': bool(via) and len(via['ings']) > 2,
+        'kind': ('fuse' if via else 'cycle' if node.get('cycle') else
+                 'root' if node.get('base') else 'skipped' if node.get('skipped') else 'leaf'),
+        'ref': False,
+        'children': [],
+    }
+    if via and key in seen:
+        out['ref'] = True
+        return out
+    seen.add(key)
+    if via:
+        out['children'] = [tree_json(k, seen, counter, via['buckets'][i])
+                           for i, k in enumerate(via['ings'])]
     return out
 
 
@@ -373,4 +466,10 @@ def simulate(target: Dict, wanted: List[str], inherited: List[str],
 
 
 def count_fusions(n: Dict) -> int:
-    return 1 + sum(count_fusions(k) for k in n['via']['ings']) if n.get('via') else 0
+    """Fusi yang benar-benar dijalankan pemain, sama dengan langkah `fuse` di steps().
+
+    Expander berbagi subtree antar cabang, jadi menjumlah rekursif menghitung
+    subtree yang sama berkali-kali (Thor dulu tercatat 2883 fusi). Persona yang
+    sudah dibuat cukup dipanggil ulang dari Compendium, bukan difusi lagi.
+    """
+    return sum(1 for st in steps(n) if st['kind'] == 'fuse')

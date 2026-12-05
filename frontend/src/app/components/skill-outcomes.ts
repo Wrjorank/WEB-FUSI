@@ -1,9 +1,11 @@
 import { ChangeDetectionStrategy, Component, computed, input } from '@angular/core';
 import { SkillOutcome } from '../models/fusion';
+import { SkillTipDirective } from './skill-tip';
 
 @Component({
   selector: 'app-skill-outcomes',
   changeDetection: ChangeDetectionStrategy.OnPush,
+  imports: [SkillTipDirective],
   template: `
     <section>
       <header class="head">
@@ -18,7 +20,7 @@ import { SkillOutcome } from '../models/fusion';
         @for (o of outcomes(); track o.skill) {
           <article class="card" [class.card--bad]="o.status === 'MUSTAHIL'">
             <div class="main">
-              <h3>{{ o.skill }}</h3>
+              <h3><span [appSkillTip]="o.skill">{{ o.skill }}</span></h3>
 
               @switch (o.status) {
                 @case ('GRATIS') {

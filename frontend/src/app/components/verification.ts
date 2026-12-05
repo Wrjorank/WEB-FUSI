@@ -1,9 +1,11 @@
 import { ChangeDetectionStrategy, Component, input } from '@angular/core';
 import { LevelUpEvent, Plan } from '../models/fusion';
+import { SkillTipDirective } from './skill-tip';
 
 @Component({
   selector: 'app-verification',
   changeDetection: ChangeDetectionStrategy.OnPush,
+  imports: [SkillTipDirective],
   template: `
     <section>
       <header class="head">
@@ -20,7 +22,7 @@ import { LevelUpEvent, Plan } from '../models/fusion';
         </span>
         <div class="skills">
           @for (s of plan().final_skills; track s) {
-            <span class="pill" [class.pill--want]="wanted().includes(s)">{{ s }}</span>
+            <span class="pill" [class.pill--want]="wanted().includes(s)" [appSkillTip]="s">{{ s }}</span>
           }
         </div>
       </div>
@@ -31,7 +33,7 @@ import { LevelUpEvent, Plan } from '../models/fusion';
           @for (e of plan().levelup_schedule; track $index) {
             <div class="row" [class.row--drop]="isRejected(e)">
               <span class="lv">Lv{{ e.level }}</span>
-              <span class="nm">{{ e.skill }}</span>
+              <span class="nm" [appSkillTip]="e.skill">{{ e.skill }}</span>
               <span class="act">{{ e.action }}</span>
             </div>
           }

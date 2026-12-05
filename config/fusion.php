@@ -22,4 +22,13 @@ return [
 
     'timeout' => (int) env('FUSION_TIMEOUT', 180),
 
+    // AI bisa mencoba beberapa model + revisi; dibatasi terpisah dari solver
+    'ai_timeout' => (int) env('FUSION_AI_TIMEOUT', 150),
+
+    // lewat config, bukan getenv(): setelah `config:cache` env() tidak terbaca lagi
+    'gemini' => [
+        'key'   => env('GEMINI_API_KEY'),
+        'model' => env('GEMINI_MODEL', 'gemini-2.5-flash'),
+    ],
+
 ];

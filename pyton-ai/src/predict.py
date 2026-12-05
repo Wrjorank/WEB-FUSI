@@ -15,7 +15,7 @@ sys.setrecursionlimit(10000)
 
 from features import node_features
 from fusion_solver import (COST_FUSION, Expander, Solver, count_fusions,
-                           simulate, steps, tree_lines)
+                           simulate, steps, tree_json, tree_lines)
 from rule_engine import (MAX_SLOTS, PERSONA_KEY, SKILL_KEY, canon_skill,
                          classify_skill, db, db_slot_src, donors, fusable,
                          get_persona, is_reward, learn_level, max_inherit_for,
@@ -259,6 +259,8 @@ def main():
     # Default: hanya persona penyumbang skill yang dijabarkan sampai akar. Batu
     # loncatan cukup 'Dapatkan X' — menguraikan semuanya membengkak jadi 100+
     # langkah tanpa menambah informasi yang dipakai pemain.
+    # fusi inti: yang wajib kalau semua bahan sudah ada di tangan/Compendium
+    core = count_fusions(sol)
     Expander(a.mc).expand_leaves(sol, a.leafdepth,
                                  only_contributors=not a.expand_all)
     got = len(wanted) - len(rejected)
@@ -266,7 +268,7 @@ def main():
     rf_txt = (f", RF menskor {ranker.rows_scored} kandidat dalam {ranker.calls} batch"
               if ranker else '')
     log('')
-    log(f"{verdict} — {count_fusions(sol)} fusi total, biaya {sol['cost']:.1f}, "
+    log(f"{verdict} — {count_fusions(sol)} fusi dari nol ({core} inti), biaya {sol['cost']:.1f}, "
         f"depth {used_depth}, {nodes} node dicari, {ms}ms{rf_txt}")
     if rf_note:
         log(f"  ⚠ {rf_note}")
@@ -388,7 +390,7 @@ def main():
 
     J['summary'] = {
         'verdict': verdict, 'got': got, 'wanted': len(wanted),
-        'fusions': count_fusions(sol), 'cost': round(float(sol['cost']), 1),
+        'fusions': count_fusions(sol), 'core_fusions': core, 'cost': round(float(sol['cost']), 1),
         'depth': used_depth, 'nodes': nodes, 'ms': ms,
         'rf': ranker is not None,
         'rf_rows_scored': ranker.rows_scored if ranker else 0,
@@ -397,6 +399,7 @@ def main():
     J['levelup_schedule'] = [{'level': lv, 'skill': nm, 'action': act}
                              for lv, nm, act in sim['log']]
     J['tree'] = tree_lines(sol)
+    J['tree_json'] = tree_json(sol)
     J['mutation_risk'] = [{'skill': w, 'becomes': s['upgrade'], 'from_level': s.get('uplvl')}
                           for w, s in risky]
     J['results'] = J['skills']          # alias kompatibel dengan front-end lama

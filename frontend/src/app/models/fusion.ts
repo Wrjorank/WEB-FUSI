@@ -20,6 +20,11 @@ export interface Skill {
   element: string | null;
   rank: number | null;
   inheritable: boolean;
+  desc?: string | null;
+  cost?: string | null;
+  target?: string | null;
+  power?: string | null;
+  hits?: string | null;
 }
 
 export interface Meta {
@@ -92,7 +97,10 @@ export interface Summary {
   verdict: string;
   got: number;
   wanted: number;
+  /** Semua fusi dari nol, bahan dibedah sampai akar. */
   fusions: number;
+  /** Fusi wajib kalau semua bahan sudah dimiliki. */
+  core_fusions?: number;
   cost: number;
   depth: number;
   nodes: number;
@@ -117,9 +125,35 @@ export interface Plan {
   summary: Summary;
   levelup_schedule: LevelUpEvent[];
   tree: string[];
+  tree_json?: TreeNode;
   mutation_risk: { skill: string; becomes: string; from_level: number | null }[];
   verified: boolean;
   final_skills: string[];
+}
+
+export type TreeKind = 'fuse' | 'root' | 'skipped' | 'cycle' | 'leaf';
+
+/** Satu simpul pohon fusi untuk grafik bracket. */
+export interface TreeNode {
+  id: number;
+  name: string;
+  arcana: string;
+  base_level: number;
+  /** Level yang harus dicapai (bisa > base_level kalau perlu grind). */
+  level: number;
+  /** Skill yang diwarisi node ini dari bahannya. */
+  inherit: string[];
+  /** Skill yang dipelajari node ini sendiri dan dipakai di rencana. */
+  own: string[];
+  /** Skill yang node ini turunkan ke induknya. */
+  passes: string[];
+  /** Diurai hanya untuk menunjukkan cara mendapatkan bahan, bukan bagian inti. */
+  filler: boolean;
+  special: boolean;
+  kind: TreeKind;
+  /** Subtree yang sama sudah digambar di tempat lain. */
+  ref: boolean;
+  children: TreeNode[];
 }
 
 export interface PlanRequest {
@@ -130,6 +164,35 @@ export interface PlanRequest {
   leafdepth: number;
   expandAll: boolean;
   unlocked: boolean;
+}
+
+export interface AskRequest {
+  prompt: string;
+  mc: number | null;
+  unlocked: boolean;
+  fast: boolean;
+  leafdepth: number;
+  expandAll: boolean;
+}
+
+/** Build yang dipilih AI, sebelum dihitung solver. */
+export interface AiBuild {
+  persona: string;
+  mc: number;
+  skills: string[];
+  reason: string;
+  /** Nama skill dari AI yang tidak ada di database. */
+  dropped: string[];
+  /** Berapa kali AI merevisi setelah ditolak rule engine. */
+  revisions: number;
+  /** Penolakan yang masih tersisa setelah revisi terakhir. */
+  unresolved: string[];
+  reward: boolean;
+}
+
+export interface AskResult {
+  plan: Plan | null;
+  ai: AiBuild | null;
 }
 
 /**

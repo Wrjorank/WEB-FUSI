@@ -13,7 +13,7 @@ import pandas as pd
 from sklearn.ensemble import RandomForestClassifier, RandomForestRegressor
 from sklearn.metrics import (accuracy_score, confusion_matrix, mean_absolute_error,
                              r2_score, roc_auc_score)
-from sklearn.model_selection import train_test_split
+from sklearn.model_selection import GroupShuffleSplit
 
 sys.stdout.reconfigure(encoding='utf-8')
 
@@ -25,13 +25,23 @@ MODELS = os.path.join(BASE, 'models')
 def main():
     df = pd.read_csv(CSV)
     os.makedirs(MODELS, exist_ok=True)
-    feats = [c for c in df.columns if c not in ('cost', 'fusions', 'feasible')]
+    feats = [c for c in df.columns if c not in ('cost', 'fusions', 'feasible', 'group')]
     joblib.dump(feats, os.path.join(MODELS, 'rf_features.joblib'))
     print(f"{len(df)} baris, {len(feats)} fitur")
 
+    # split per persona target: node dari episode yang sama sangat mirip, split
+    # acak per baris membuat skor test terlalu optimis (leakage)
+    groups = df['group'] if 'group' in df.columns else pd.Series(range(len(df)))
+    gss = GroupShuffleSplit(n_splits=1, test_size=.2, random_state=42)
+
+    def split(frame, target):
+        tr, te = next(gss.split(frame, groups=groups.loc[frame.index]))
+        X = frame[feats].to_numpy(dtype='float32')
+        y = frame[target].to_numpy()
+        return X[tr], X[te], y[tr], y[te]
+
     # ---------------------------------------------------------- klasifikasi --
-    X, y = df[feats].to_numpy(dtype='float32'), df['feasible'].to_numpy()
-    Xtr, Xte, ytr, yte = train_test_split(X, y, test_size=.2, random_state=42, stratify=y)
+    Xtr, Xte, ytr, yte = split(df, 'feasible')
     clf = RandomForestClassifier(n_estimators=200, min_samples_leaf=5, n_jobs=-1,
                                  class_weight='balanced_subsample', random_state=42)
     clf.fit(Xtr, ytr)
@@ -46,8 +56,7 @@ def main():
 
     # ------------------------------------------------------------- regresi --
     f = df[df.feasible == 1]
-    Xf, yf = f[feats].to_numpy(dtype='float32'), f['cost'].to_numpy()
-    Xtr, Xte, ytr, yte = train_test_split(Xf, yf, test_size=.2, random_state=42)
+    Xtr, Xte, ytr, yte = split(f, 'cost')
     reg = RandomForestRegressor(n_estimators=150, min_samples_leaf=2, n_jobs=-1,
                                 random_state=42)
     reg.fit(Xtr, ytr)

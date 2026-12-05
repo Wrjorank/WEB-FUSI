@@ -1,0 +1,107 @@
+<section class="page-intro page-intro--ai">
+  <h1><span class="spark">✦</span> AI Builder</h1>
+  <p>Ceritakan build impianmu dengan bahasa biasa. AI memilih persona &amp; skill,
+    rule engine memastikan semuanya sah, lalu solver menyusun rute fusinya.</p>
+</section>
+
+<div class="layout">
+  <form class="panel form" (submit)="ask($event)">
+    <label for="prompt" class="step-label"><span>✦</span> Mau build seperti apa?</label>
+    <textarea id="prompt" class="prompt" rows="5" maxlength="500"
+              placeholder="Contoh: persona listrik terkuat, tahan wind, ada heal sedikit"
+              [value]="prompt()"
+              (input)="prompt.set($any($event.target).value)"
+              (keydown)="onKey($event)"></textarea>
+    <p class="counter">{{ prompt().length }}/500 · Ctrl+Enter untuk kirim</p>
+
+    <p class="field-label">Inspirasi</p>
+    <div class="examples">
+      @for (ex of examples; track ex.text) {
+        <button type="button" class="example" (click)="useExample(ex.text)">
+          <span class="ex-icon">{{ ex.icon }}</span>{{ ex.text }}
+        </button>
+      }
+    </div>
+
+    <div class="field">
+      <label class="check">
+        <input type="checkbox" [checked]="useMc()" (change)="useMc.set(!useMc())" />
+        <span>Batasi ke level MC</span>
+      </label>
+      @if (useMc()) {
+        <div class="mc-row">
+          <input type="range" min="1" max="99" [value]="mc()" (input)="setMc($event)" aria-label="Level MC" />
+          <input type="number" min="1" max="99" [value]="mc()" (input)="setMc($event)" aria-label="Level MC" />
+        </div>
+      } @else {
+        <p class="hint">AI membaca level MC dari teksmu, atau menganggap late game.</p>
+      }
+    </div>
+
+    <label class="check field">
+      <input type="checkbox" [checked]="unlocked()" (change)="unlocked.set(!unlocked())" />
+      <span>Social Link sudah maks — izinkan persona hadiah (Thor, Messiah, …)</span>
+    </label>
+
+    <button type="submit" class="btn-primary btn-ai" [disabled]="!canAsk()">
+      @if (busy()) { <span class="spinner"></span> AI sedang bekerja… } @else { ✦ Buatkan build }
+    </button>
+  </form>
+
+  <main class="panel results">
+    @if (ai(); as b) {
+      <aside class="ai-card">
+        <div class="ai-card-head">
+          <span class="ai-avatar">✦</span>
+          <div>
+            <p class="ai-card-title">Pilihan AI: <strong>{{ b.persona }}</strong>
+              @if (b.reward) { <span class="tag tag--warn">hadiah Social Link</span> }
+            </p>
+            <p class="ai-reason">{{ b.reason }}</p>
+          </div>
+        </div>
+        <div class="chips">
+          @for (s of b.skills; track s) { <span class="chip chip--static" [appSkillTip]="s">{{ s }}</span> }
+        </div>
+        @if (b.revisions) {
+          <p class="hint">↻ AI merevisi build {{ b.revisions }}× setelah dicek aturan game.</p>
+        }
+        @if (b.unresolved.length) {
+          <p class="hint hint--warn">Masih bermasalah: {{ b.unresolved.join('; ') }}</p>
+        }
+        @if (b.dropped.length) {
+          <p class="hint hint--warn">Dibuang karena tidak ada di database: {{ b.dropped.join(', ') }}</p>
+        }
+        <button type="button" class="btn-ghost" (click)="editInPlanner()">✎ Sunting di Perencana</button>
+      </aside>
+    }
+
+    @if (error(); as e) {
+      <div class="alert alert--bad">
+        <strong>{{ ai() ? 'Build AI tidak bisa disusun.' : 'AI gagal memproses.' }}</strong>
+        <p>{{ e.message }}</p>
+      </div>
+    } @else if (plan(); as p) {
+      <app-plan-result [plan]="p" [wanted]="ai()?.skills ?? []" />
+    } @else if (busy()) {
+      <div class="pipeline">
+        @for (s of stages; track $index) {
+          <div class="pipe" [class.pipe--done]="$index < stage()" [class.pipe--now]="$index === stage()">
+            <span class="pipe-dot">
+              @if ($index < stage()) { ✓ } @else if ($index === stage()) { <span class="spinner"></span> } @else { {{ $index + 1 }} }
+            </span>
+            {{ s }}
+          </div>
+        }
+        <p class="hint">Biasanya 30–90 detik, tergantung kesibukan server AI.</p>
+      </div>
+    } @else if (!ai()) {
+      <div class="empty">
+        <div class="empty-art empty-art--ai">✦</div>
+        <p class="empty-title">Tulis keinginanmu di kiri</p>
+        <p>Misalnya elemen favorit, kelemahan yang mau ditutup, atau peran di party.
+          Hasilnya bisa kamu sunting lagi di Perencana.</p>
+      </div>
+    }
+  </main>
+</div>

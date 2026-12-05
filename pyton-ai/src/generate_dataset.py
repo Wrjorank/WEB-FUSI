@@ -54,11 +54,13 @@ def main(n_episodes: int, seed: int, depth: int, width: int):
         skills = sample_skills(target, pool, random.randint(1, 8))
 
         def record(p, need, rest, d, best):
-            key = (p['name'], ','.join(sorted(need)), d)
+            # mc wajib masuk kunci: node sama di mc lain punya cost/feasible beda
+            key = (p['name'], ','.join(sorted(need)), d, mc)
             if key in seen:
                 return
             seen.add(key)
             row = node_features(p, list(need), mc, d)
+            row['group'] = target['name']
             row['cost'] = float(best['cost']) if best else -1.0
             row['fusions'] = int(best['fusions']) if best else -1
             row['feasible'] = 1 if best else 0
