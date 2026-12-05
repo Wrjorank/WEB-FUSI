@@ -1,4 +1,4 @@
-# Render Blueprint — hubungkan repo ini di dashboard.render.com dan pilih
+# Render Blueprint â€” hubungkan repo ini di dashboard.render.com dan pilih
 # "New > Blueprint". Tidak ada yang perlu diisi manual.
 services:
   - type: web
@@ -21,7 +21,7 @@ services:
       - key: GEMINI_API_KEY
         sync: false              # isi manual di dashboard render
       - key: GEMINI_MODEL
-        value: gemini-flash-latest,gemini-2.5-flash,gemini-flash-lite-latest
+        value: gemini-flash-latest,gemini-3.8-flash,gemini-2.5-flash,gemini-flash-lite-latest
       - key: FUSION_FAST_DEFAULT
         value: "true"            # model RF sengaja tidak ikut di image
       - key: SESSION_DRIVER
