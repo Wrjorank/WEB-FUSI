@@ -1,4 +1,4 @@
-# Render Blueprint â€” hubungkan repo ini di dashboard.render.com dan pilih
+# Render Blueprint — hubungkan repo ini di dashboard.render.com dan pilih
 # "New > Blueprint". Tidak ada yang perlu diisi manual.
 services:
   - type: web
