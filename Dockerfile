@@ -12,12 +12,20 @@ RUN composer install \
       --no-dev --no-scripts --no-autoloader \
       --prefer-dist --no-interaction --no-progress
 
+# frontend angular -> public/app
+FROM node:22-slim AS ui
+WORKDIR /src/frontend
+COPY frontend/package*.json ./
+RUN npm ci --no-audit --no-fund
+COPY frontend/ ./
+RUN npx ng build
+
 # ---------------------------------------------------------------------------
 FROM php:8.2-apache
 
 ENV APP_ENV=production \
     APP_DEBUG=false \
-    PYTHON_BIN=python3 \
+    PYTHON_BIN=/opt/venv/bin/python \
     PORT=8080 \
     # Laravel 12 default-nya menaruh session & cache di DATABASE. Aplikasi ini
     # tidak memakai database sama sekali (datanya dari combat_db.json), jadi
@@ -29,14 +37,17 @@ ENV APP_ENV=production \
     LOG_CHANNEL=stderr
 
 RUN apt-get update \
- && apt-get install -y --no-install-recommends python3 \
+ && apt-get install -y --no-install-recommends python3 python3-venv \
  && rm -rf /var/lib/apt/lists/* \
+ && python3 -m venv /opt/venv \
+ && /opt/venv/bin/pip install --no-cache-dir google-genai pydantic \
  && a2enmod rewrite
 
 WORKDIR /var/www/html
 
 COPY --from=vendor /app/vendor ./vendor
 COPY . .
+COPY --from=ui /src/public/app ./public/app
 
 # `composer install` di stage vendor melewati autoloader karena kode aplikasi
 # belum ada di sana; sekarang barulah bisa dibangun.
