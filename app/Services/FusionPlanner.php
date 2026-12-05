@@ -29,9 +29,13 @@ class FusionPlanner
 
         $db = json_decode(File::get($path), true, flags: JSON_THROW_ON_ERROR);
 
+        // stat & afinitas dari export_persona_stats.py; opsional
+        $statsPath = base_path('pyton-ai/data/persona_stats.json');
+        $stats = File::exists($statsPath) ? json_decode(File::get($statsPath), true) : [];
+
         // Semua persona ditampilkan, termasuk yang tidak bisa jadi hasil fusi.
         // Menyembunyikannya membuat nama seperti Arahabaki lenyap tanpa sebab.
-        $personas = collect($db['personas'])->map(function (array $p): array {
+        $personas = collect($db['personas'])->map(function (array $p) use ($stats): array {
             $unlock = $p['unlock'] ?? '';
             $reward = preg_match('/Rank 10|Max/', $unlock) === 1;
             $dlc    = str_contains($unlock, 'DLC');
@@ -51,6 +55,10 @@ class FusionPlanner
                     $reward => 'Social Link reward — needs a maxed link',
                     default => null,
                 },
+                'stats'   => isset($stats[$p['name']])
+                    ? array_intersect_key($stats[$p['name']], array_flip(['st', 'ma', 'en', 'ag', 'lu']))
+                    : null,
+                'res'     => (object) ($stats[$p['name']]['res'] ?? []),
                 'innate'  => $p['innate'] ?? [],
                 'learned' => collect($p['learned'] ?? [])
                     ->filter(fn ($x) => is_int($x['level']))

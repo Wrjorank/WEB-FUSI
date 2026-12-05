@@ -1,0 +1,2549 @@
+{
+ "Abaddon": {
+  "ag": 33,
+  "en": 48,
+  "lu": 46,
+  "ma": 61,
+  "res": {
+   "dark": "drain",
+   "fire": "null",
+   "ice": "weak",
+   "light": "weak",
+   "slash": "drain",
+   "strike": "drain"
+  },
+  "st": 53
+ },
+ "Alice": {
+  "ag": 51,
+  "en": 31,
+  "lu": 44,
+  "ma": 62,
+  "res": {
+   "dark": "repel",
+   "light": "weak"
+  },
+  "st": 35
+ },
+ "Alilat": {
+  "ag": 51,
+  "en": 60,
+  "lu": 51,
+  "ma": 70,
+  "res": {
+   "dark": "weak",
+   "fire": "weak",
+   "ice": "null",
+   "slash": "repel",
+   "strike": "repel",
+   "wind": "resist"
+  },
+  "st": 51
+ },
+ "Ananta": {
+  "ag": 35,
+  "en": 68,
+  "lu": 42,
+  "ma": 51,
+  "res": {
+   "elec": "weak",
+   "ice": "drain",
+   "light": "null",
+   "pierce": "resist",
+   "slash": "weak"
+  },
+  "st": 51
+ },
+ "Anat": {
+  "ag": 37,
+  "en": 33,
+  "lu": 23,
+  "ma": 39,
+  "res": {
+   "elec": "weak",
+   "ice": "resist",
+   "strike": "null"
+  },
+  "st": 36
+ },
+ "Angel": {
+  "ag": 4,
+  "en": 3,
+  "lu": 3,
+  "ma": 5,
+  "res": {
+   "dark": "weak",
+   "elec": "resist",
+   "light": "resist"
+  },
+  "st": 4
+ },
+ "Anubis": {
+  "ag": 21,
+  "en": 30,
+  "lu": 26,
+  "ma": 35,
+  "res": {
+   "dark": "null",
+   "light": "null"
+  },
+  "st": 27
+ },
+ "Apsaras": {
+  "ag": 3,
+  "en": 2,
+  "lu": 2,
+  "ma": 4,
+  "res": {
+   "fire": "weak",
+   "ice": "resist"
+  },
+  "st": 2
+ },
+ "Ara Mitama": {
+  "ag": 5,
+  "en": 4,
+  "lu": 5,
+  "ma": 3,
+  "res": {
+   "fire": "resist",
+   "strike": "resist",
+   "wind": "weak"
+  },
+  "st": 8
+ },
+ "Arahabaki": {
+  "ag": 32,
+  "en": 53,
+  "lu": 36,
+  "ma": 52,
+  "res": {
+   "dark": "weak",
+   "ice": "weak",
+   "light": "resist",
+   "pierce": "repel",
+   "slash": "repel",
+   "strike": "weak"
+  },
+  "st": 47
+ },
+ "Archangel": {
+  "ag": 7,
+  "en": 8,
+  "lu": 6,
+  "ma": 8,
+  "res": {
+   "dark": "weak",
+   "elec": "weak",
+   "light": "null",
+   "slash": "resist"
+  },
+  "st": 8
+ },
+ "Arsene": {
+  "ag": 18,
+  "en": 14,
+  "lu": 11,
+  "ma": 17,
+  "res": {
+   "dark": "resist",
+   "light": "weak"
+  },
+  "st": 17
+ },
+ "Astarte": {
+  "ag": 33,
+  "en": 33,
+  "lu": 31,
+  "ma": 36,
+  "res": {
+   "dark": "resist",
+   "fire": "weak",
+   "pierce": "null"
+  },
+  "st": 42
+ },
+ "Asura": {
+  "ag": 50,
+  "en": 58,
+  "lu": 54,
+  "ma": 55,
+  "res": {
+   "fire": "drain",
+   "light": "null",
+   "strike": "null",
+   "wind": "weak"
+  },
+  "st": 75
+ },
+ "Atavaka": {
+  "ag": 39,
+  "en": 64,
+  "lu": 35,
+  "ma": 37,
+  "res": {
+   "ice": "weak",
+   "light": "null",
+   "pierce": "null"
+  },
+  "st": 63
+ },
+ "Atropos": {
+  "ag": 36,
+  "en": 32,
+  "lu": 40,
+  "ma": 45,
+  "res": {
+   "dark": "resist",
+   "fire": "weak",
+   "light": "resist",
+   "wind": "null"
+  },
+  "st": 26
+ },
+ "Attis": {
+  "ag": 57,
+  "en": 51,
+  "lu": 32,
+  "ma": 53,
+  "res": {
+   "dark": "weak",
+   "fire": "null",
+   "light": "weak",
+   "pierce": "resist",
+   "slash": "resist",
+   "strike": "resist",
+   "wind": "repel"
+  },
+  "st": 45
+ },
+ "Baal Zebul": {
+  "ag": 42,
+  "en": 45,
+  "lu": 41,
+  "ma": 56,
+  "res": {
+   "dark": "repel",
+   "elec": "resist",
+   "fire": "weak",
+   "ice": "resist",
+   "light": "weak",
+   "wind": "resist"
+  },
+  "st": 51
+ },
+ "Baphomet": {
+  "ag": 16,
+  "en": 22,
+  "lu": 19,
+  "ma": 25,
+  "res": {
+   "dark": "null",
+   "fire": "resist",
+   "light": "weak",
+   "wind": "weak"
+  },
+  "st": 20
+ },
+ "Barong": {
+  "ag": 31,
+  "en": 41,
+  "lu": 32,
+  "ma": 55,
+  "res": {
+   "elec": "null",
+   "light": "null",
+   "wind": "weak"
+  },
+  "st": 43
+ },
+ "Beelzebub": {
+  "ag": 60,
+  "en": 50,
+  "lu": 52,
+  "ma": 62,
+  "res": {
+   "dark": "repel",
+   "elec": "null",
+   "fire": "weak",
+   "light": "weak",
+   "strike": "null",
+   "wind": "null"
+  },
+  "st": 50
+ },
+ "Belphegor": {
+  "ag": 28,
+  "en": 38,
+  "lu": 29,
+  "ma": 43,
+  "res": {
+   "dark": "drain",
+   "elec": "resist",
+   "fire": "weak",
+   "ice": "resist",
+   "light": "weak"
+  },
+  "st": 34
+ },
+ "Berith": {
+  "ag": 11,
+  "en": 10,
+  "lu": 6,
+  "ma": 7,
+  "res": {
+   "elec": "weak",
+   "fire": "resist",
+   "wind": "resist"
+  },
+  "st": 12
+ },
+ "Bishamonten": {
+  "ag": 36,
+  "en": 45,
+  "lu": 30,
+  "ma": 38,
+  "res": {
+   "fire": "null",
+   "ice": "weak",
+   "light": "resist",
+   "strike": "null"
+  },
+  "st": 50
+ },
+ "Black Frost": {
+  "ag": 25,
+  "en": 23,
+  "lu": 20,
+  "ma": 34,
+  "res": {
+   "dark": "repel",
+   "fire": "null",
+   "ice": "drain",
+   "light": "weak"
+  },
+  "st": 22
+ },
+ "Byakko": {
+  "ag": 39,
+  "en": 50,
+  "lu": 30,
+  "ma": 44,
+  "res": {
+   "elec": "repel",
+   "fire": "weak",
+   "ice": "null"
+  },
+  "st": 45
+ },
+ "Captain Kidd": {
+  "ag": 12,
+  "en": 16,
+  "lu": 11,
+  "ma": 8,
+  "res": {
+   "elec": "resist",
+   "wind": "weak"
+  },
+  "st": 14
+ },
+ "Carmen": {
+  "ag": 14,
+  "en": 12,
+  "lu": 12,
+  "ma": 18,
+  "res": {
+   "fire": "resist",
+   "ice": "weak"
+  },
+  "st": 8
+ },
+ "Castor": {
+  "ag": 23,
+  "en": 37,
+  "lu": 17,
+  "ma": 18,
+  "st": 42
+ },
+ "Cendrillon": {
+  "ag": 28,
+  "en": 20,
+  "lu": 20,
+  "ma": 22,
+  "res": {
+   "dark": "weak",
+   "light": "resist"
+  },
+  "st": 25
+ },
+ "Cerberus": {
+  "ag": 29,
+  "en": 21,
+  "lu": 19,
+  "ma": 24,
+  "res": {
+   "dark": "null",
+   "fire": "null",
+   "light": "weak"
+  },
+  "st": 25
+ },
+ "Chernobog": {
+  "ag": 35,
+  "en": 31,
+  "lu": 32,
+  "ma": 41,
+  "res": {
+   "dark": "drain",
+   "fire": "weak",
+   "pierce": "resist",
+   "slash": "null"
+  },
+  "st": 48
+ },
+ "Chi You": {
+  "ag": 53,
+  "en": 63,
+  "lu": 60,
+  "ma": 50,
+  "res": {
+   "elec": "weak",
+   "pierce": "resist",
+   "slash": "resist"
+  },
+  "st": 69
+ },
+ "Chimera": {
+  "ag": 4,
+  "en": 12,
+  "lu": 6,
+  "ma": 4,
+  "res": {
+   "dark": "weak",
+   "fire": "resist",
+   "strike": "resist"
+  },
+  "st": 8
+ },
+ "Clotho": {
+  "ag": 24,
+  "en": 22,
+  "lu": 26,
+  "ma": 29,
+  "res": {
+   "fire": "weak",
+   "wind": "null"
+  },
+  "st": 20
+ },
+ "Cu Chulainn": {
+  "ag": 26,
+  "en": 24,
+  "lu": 21,
+  "ma": 29,
+  "res": {
+   "elec": "resist",
+   "ice": "weak",
+   "pierce": "resist",
+   "wind": "repel"
+  },
+  "st": 33
+ },
+ "Cybele": {
+  "ag": 42,
+  "en": 40,
+  "lu": 45,
+  "ma": 54,
+  "res": {
+   "elec": "weak",
+   "fire": "resist",
+   "ice": "null",
+   "light": "resist"
+  },
+  "st": 39
+ },
+ "Daisoujou": {
+  "ag": 31,
+  "en": 38,
+  "lu": 42,
+  "ma": 49,
+  "res": {
+   "dark": "weak",
+   "light": "null"
+  },
+  "st": 33
+ },
+ "Dakini": {
+  "ag": 29,
+  "en": 16,
+  "lu": 18,
+  "ma": 22,
+  "res": {
+   "fire": "resist",
+   "ice": "weak",
+   "strike": "resist"
+  },
+  "st": 36
+ },
+ "Decarabia": {
+  "ag": 35,
+  "en": 35,
+  "lu": 35,
+  "ma": 35,
+  "res": {
+   "slash": "weak"
+  },
+  "st": 35
+ },
+ "Dionysus": {
+  "ag": 30,
+  "en": 26,
+  "lu": 33,
+  "ma": 38,
+  "res": {
+   "elec": "repel",
+   "strike": "resist",
+   "wind": "weak"
+  },
+  "st": 30
+ },
+ "Dominion": {
+  "ag": 26,
+  "en": 24,
+  "lu": 26,
+  "ma": 32,
+  "res": {
+   "dark": "weak",
+   "elec": "weak",
+   "light": "null",
+   "wind": "resist"
+  },
+  "st": 25
+ },
+ "Eligor": {
+  "ag": 20,
+  "en": 24,
+  "lu": 15,
+  "ma": 21,
+  "res": {
+   "dark": "resist",
+   "elec": "weak",
+   "fire": "null",
+   "pierce": "resist"
+  },
+  "st": 26
+ },
+ "Flauros": {
+  "ag": 18,
+  "en": 20,
+  "lu": 16,
+  "ma": 25,
+  "res": {
+   "fire": "null",
+   "ice": "weak",
+   "wind": "resist"
+  },
+  "st": 27
+ },
+ "Forneus": {
+  "ag": 6,
+  "en": 7,
+  "lu": 4,
+  "ma": 6,
+  "res": {
+   "elec": "weak",
+   "ice": "resist"
+  },
+  "st": 5
+ },
+ "Fortuna": {
+  "ag": 13,
+  "en": 10,
+  "lu": 11,
+  "ma": 17,
+  "res": {
+   "elec": "weak",
+   "fire": "null",
+   "wind": "null"
+  },
+  "st": 7
+ },
+ "Futsunushi": {
+  "ag": 42,
+  "en": 50,
+  "lu": 35,
+  "ma": 49,
+  "res": {
+   "dark": "weak",
+   "elec": "resist",
+   "slash": "null",
+   "strike": "resist"
+  },
+  "st": 62
+ },
+ "Gabriel": {
+  "ag": 41,
+  "en": 35,
+  "lu": 37,
+  "ma": 52,
+  "res": {
+   "dark": "weak",
+   "ice": "drain",
+   "light": "null",
+   "wind": "weak"
+  },
+  "st": 40
+ },
+ "Ganesha": {
+  "ag": 20,
+  "en": 34,
+  "lu": 40,
+  "ma": 31,
+  "res": {
+   "dark": "weak",
+   "pierce": "null",
+   "wind": "drain"
+  },
+  "st": 39
+ },
+ "Ganga": {
+  "ag": 22,
+  "en": 26,
+  "lu": 28,
+  "ma": 30,
+  "res": {
+   "dark": "weak",
+   "fire": "weak",
+   "ice": "resist",
+   "light": "resist",
+   "pierce": "resist"
+  },
+  "st": 24
+ },
+ "Garuda": {
+  "ag": 51,
+  "en": 35,
+  "lu": 36,
+  "ma": 41,
+  "res": {
+   "dark": "weak",
+   "elec": "weak",
+   "fire": "resist",
+   "ice": "weak",
+   "light": "null",
+   "slash": "resist",
+   "strike": "resist",
+   "wind": "resist"
+  },
+  "st": 45
+ },
+ "Genbu": {
+  "ag": 12,
+  "en": 30,
+  "lu": 20,
+  "ma": 17,
+  "res": {
+   "elec": "weak",
+   "ice": "null"
+  },
+  "st": 18
+ },
+ "Girimekhala": {
+  "ag": 20,
+  "en": 28,
+  "lu": 20,
+  "ma": 26,
+  "res": {
+   "light": "weak",
+   "pierce": "repel",
+   "slash": "repel",
+   "wind": "weak"
+  },
+  "st": 36
+ },
+ "Goemon": {
+  "ag": 17,
+  "en": 18,
+  "lu": 13,
+  "ma": 16,
+  "res": {
+   "fire": "weak",
+   "ice": "resist"
+  },
+  "st": 24
+ },
+ "Gurulu": {
+  "ag": 12,
+  "en": 10,
+  "lu": 6,
+  "ma": 8,
+  "res": {
+   "dark": "null",
+   "fire": "weak",
+   "light": "weak",
+   "wind": "resist"
+  },
+  "st": 13
+ },
+ "Hanuman": {
+  "ag": 22,
+  "en": 24,
+  "lu": 22,
+  "ma": 17,
+  "res": {
+   "fire": "resist",
+   "slash": "resist",
+   "wind": "weak"
+  },
+  "st": 30
+ },
+ "Hariti": {
+  "ag": 28,
+  "en": 31,
+  "lu": 33,
+  "ma": 42,
+  "res": {
+   "elec": "weak",
+   "ice": "drain",
+   "light": "drain"
+  },
+  "st": 24
+ },
+ "Hecate": {
+  "ag": 26,
+  "en": 24,
+  "lu": 26,
+  "ma": 35,
+  "res": {
+   "elec": "resist",
+   "fire": "null",
+   "ice": "weak"
+  },
+  "st": 22
+ },
+ "Hecatoncheires": {
+  "ag": 20,
+  "en": 48,
+  "lu": 25,
+  "ma": 24,
+  "res": {
+   "dark": "resist",
+   "elec": "resist",
+   "ice": "resist",
+   "light": "weak",
+   "pierce": "resist",
+   "strike": "resist"
+  },
+  "st": 37
+ },
+ "Helel": {
+  "ag": 58,
+  "en": 62,
+  "lu": 58,
+  "ma": 63,
+  "res": {
+   "dark": "drain",
+   "ice": "weak",
+   "light": "drain",
+   "pierce": "resist",
+   "slash": "resist",
+   "strike": "resist"
+  },
+  "st": 63
+ },
+ "Hell Biker": {
+  "ag": 40,
+  "en": 50,
+  "lu": 22,
+  "ma": 51,
+  "res": {
+   "fire": "repel",
+   "light": "weak",
+   "wind": "repel"
+  },
+  "st": 48
+ },
+ "Hermes": {
+  "ag": 3,
+  "en": 2,
+  "lu": 1,
+  "ma": 1,
+  "res": {
+   "fire": "resist",
+   "wind": "weak"
+  },
+  "st": 3
+ },
+ "High Pixie": {
+  "ag": 13,
+  "en": 10,
+  "lu": 13,
+  "ma": 20,
+  "res": {
+   "ice": "null",
+   "wind": "weak"
+  },
+  "st": 11
+ },
+ "Horus": {
+  "ag": 48,
+  "en": 34,
+  "lu": 40,
+  "ma": 53,
+  "res": {
+   "dark": "weak",
+   "elec": "null",
+   "ice": "resist",
+   "light": "repel"
+  },
+  "st": 42
+ },
+ "Houou": {
+  "ag": 54,
+  "en": 39,
+  "lu": 41,
+  "ma": 57,
+  "res": {
+   "elec": "weak",
+   "fire": "drain",
+   "ice": "resist",
+   "light": "drain",
+   "pierce": "weak",
+   "wind": "null"
+  },
+  "st": 35
+ },
+ "Hua Po": {
+  "ag": 17,
+  "en": 13,
+  "lu": 11,
+  "ma": 21,
+  "res": {
+   "dark": "null",
+   "fire": "null",
+   "ice": "weak"
+  },
+  "st": 8
+ },
+ "Incubus": {
+  "ag": 21,
+  "en": 20,
+  "lu": 28,
+  "ma": 30,
+  "res": {
+   "dark": "null",
+   "fire": "null",
+   "light": "weak",
+   "slash": "weak"
+  },
+  "st": 22
+ },
+ "Inugami": {
+  "ag": 7,
+  "en": 7,
+  "lu": 11,
+  "ma": 8,
+  "res": {
+   "dark": "resist",
+   "fire": "null",
+   "wind": "weak"
+  },
+  "st": 4
+ },
+ "Io": {
+  "ag": 2,
+  "en": 1,
+  "lu": 2,
+  "ma": 3,
+  "res": {
+   "elec": "weak",
+   "wind": "resist"
+  },
+  "st": 2
+ },
+ "Izanagi": {
+  "ag": 31,
+  "en": 25,
+  "lu": 28,
+  "ma": 30,
+  "res": {
+   "dark": "null",
+   "elec": "resist",
+   "wind": "weak"
+  },
+  "st": 31
+ },
+ "Jack Frost": {
+  "ag": 6,
+  "en": 8,
+  "lu": 4,
+  "ma": 9,
+  "res": {
+   "fire": "weak",
+   "ice": "null"
+  },
+  "st": 5
+ },
+ "Jack-o'-Lantern": {
+  "ag": 9,
+  "en": 9,
+  "lu": 11,
+  "ma": 15,
+  "res": {
+   "fire": "null",
+   "ice": "weak"
+  },
+  "st": 8
+ },
+ "Jatayu": {
+  "ag": 50,
+  "en": 30,
+  "lu": 28,
+  "ma": 40,
+  "res": {
+   "elec": "weak",
+   "fire": "resist",
+   "ice": "resist",
+   "light": "resist",
+   "pierce": "weak",
+   "wind": "drain"
+  },
+  "st": 33
+ },
+ "Jikokuten": {
+  "ag": 12,
+  "en": 25,
+  "lu": 17,
+  "ma": 13,
+  "res": {
+   "fire": "weak",
+   "ice": "repel",
+   "light": "resist",
+   "slash": "resist"
+  },
+  "st": 27
+ },
+ "Johanna": {
+  "ag": 21,
+  "en": 17,
+  "lu": 15,
+  "ma": 19,
+  "res": {
+   "elec": "weak",
+   "strike": "resist"
+  },
+  "st": 19
+ },
+ "Kaguya": {
+  "ag": 19,
+  "en": 28,
+  "lu": 11,
+  "ma": 32,
+  "res": {
+   "dark": "null",
+   "fire": "weak",
+   "light": "null",
+   "wind": "resist"
+  },
+  "st": 19
+ },
+ "Kaiwan": {
+  "ag": 25,
+  "en": 25,
+  "lu": 32,
+  "ma": 28,
+  "res": {
+   "dark": "resist",
+   "fire": "resist",
+   "ice": "resist",
+   "pierce": "weak"
+  },
+  "st": 23
+ },
+ "Kali": {
+  "ag": 48,
+  "en": 34,
+  "lu": 34,
+  "ma": 30,
+  "res": {
+   "fire": "resist",
+   "slash": "repel",
+   "wind": "weak"
+  },
+  "st": 53
+ },
+ "Kamu Susano-o": {
+  "ag": 30,
+  "en": 30,
+  "lu": 23,
+  "ma": 25,
+  "res": {
+   "fire": "weak",
+   "ice": "null",
+   "wind": "resist"
+  },
+  "st": 40
+ },
+ "Kikuri-Hime": {
+  "ag": 41,
+  "en": 34,
+  "lu": 39,
+  "ma": 50,
+  "res": {
+   "fire": "weak",
+   "ice": "null",
+   "light": "resist",
+   "wind": "resist"
+  },
+  "st": 29
+ },
+ "King Frost": {
+  "ag": 14,
+  "en": 26,
+  "lu": 20,
+  "ma": 31,
+  "res": {
+   "fire": "weak",
+   "ice": "drain"
+  },
+  "st": 18
+ },
+ "Kohryu": {
+  "ag": 31,
+  "en": 58,
+  "lu": 40,
+  "ma": 53,
+  "res": {
+   "elec": "repel",
+   "light": "null"
+  },
+  "st": 44
+ },
+ "Koumokuten": {
+  "ag": 25,
+  "en": 40,
+  "lu": 29,
+  "ma": 35,
+  "res": {
+   "elec": "weak",
+   "pierce": "resist",
+   "strike": "resist",
+   "wind": "null"
+  },
+  "st": 40
+ },
+ "Kumbhanda": {
+  "ag": 45,
+  "en": 39,
+  "lu": 20,
+  "ma": 44,
+  "res": {
+   "dark": "resist",
+   "fire": "drain",
+   "light": "weak",
+   "wind": "null"
+  },
+  "st": 48
+ },
+ "Kurama Tengu": {
+  "ag": 37,
+  "en": 25,
+  "lu": 25,
+  "ma": 32,
+  "res": {
+   "dark": "resist",
+   "elec": "weak",
+   "wind": "drain"
+  },
+  "st": 26
+ },
+ "Kushi Mitama": {
+  "ag": 13,
+  "en": 18,
+  "lu": 22,
+  "ma": 22,
+  "res": {
+   "elec": "resist",
+   "fire": "weak",
+   "wind": "null"
+  },
+  "st": 16
+ },
+ "Lachesis": {
+  "ag": 30,
+  "en": 23,
+  "lu": 29,
+  "ma": 37,
+  "res": {
+   "elec": "weak",
+   "ice": "resist",
+   "wind": "null"
+  },
+  "st": 22
+ },
+ "Lakshmi": {
+  "ag": 45,
+  "en": 38,
+  "lu": 52,
+  "ma": 61,
+  "res": {
+   "fire": "weak",
+   "ice": "null",
+   "light": "null"
+  },
+  "st": 39
+ },
+ "Lamia": {
+  "ag": 14,
+  "en": 16,
+  "lu": 17,
+  "ma": 20,
+  "res": {
+   "dark": "resist",
+   "elec": "resist",
+   "fire": "null",
+   "strike": "weak"
+  },
+  "st": 15
+ },
+ "Leanan Sidhe": {
+  "ag": 15,
+  "en": 13,
+  "lu": 14,
+  "ma": 22,
+  "res": {
+   "fire": "weak",
+   "wind": "resist"
+  },
+  "st": 12
+ },
+ "Legion": {
+  "ag": 9,
+  "en": 26,
+  "lu": 20,
+  "ma": 14,
+  "res": {
+   "fire": "resist",
+   "light": "weak",
+   "pierce": "weak",
+   "slash": "resist",
+   "strike": "resist"
+  },
+  "st": 16
+ },
+ "Lilim": {
+  "ag": 6,
+  "en": 4,
+  "lu": 7,
+  "ma": 10,
+  "res": {
+   "dark": "resist",
+   "elec": "resist",
+   "light": "weak"
+  },
+  "st": 4
+ },
+ "Lilith": {
+  "ag": 44,
+  "en": 38,
+  "lu": 35,
+  "ma": 56,
+  "res": {
+   "dark": "null",
+   "elec": "drain",
+   "fire": "weak",
+   "ice": "resist"
+  },
+  "st": 35
+ },
+ "Loa": {
+  "ag": 19,
+  "en": 24,
+  "lu": 18,
+  "ma": 26,
+  "res": {
+   "dark": "resist",
+   "elec": "resist",
+   "light": "weak"
+  },
+  "st": 21
+ },
+ "Loki": {
+  "ag": 42,
+  "en": 45,
+  "lu": 28,
+  "ma": 60,
+  "res": {
+   "dark": "resist",
+   "fire": "weak",
+   "ice": "null",
+   "wind": "drain"
+  },
+  "st": 48
+ },
+ "Loki A": {
+  "ag": 38,
+  "en": 33,
+  "lu": 33,
+  "ma": 42,
+  "res": {
+   "dark": "null",
+   "fire": "resist",
+   "ice": "resist",
+   "light": "weak"
+  },
+  "st": 44
+ },
+ "Lucia": {
+  "ag": 13,
+  "en": 12,
+  "lu": 12,
+  "ma": 15,
+  "st": 9
+ },
+ "Lucifer": {
+  "ag": 51,
+  "en": 61,
+  "lu": 55,
+  "ma": 70,
+  "res": {
+   "dark": "repel",
+   "elec": "drain",
+   "fire": "drain"
+  },
+  "st": 70
+ },
+ "Mada": {
+  "ag": 33,
+  "en": 45,
+  "lu": 28,
+  "ma": 48,
+  "res": {
+   "dark": "null",
+   "elec": "resist",
+   "fire": "drain",
+   "ice": "weak",
+   "light": "weak",
+   "strike": "resist",
+   "wind": "weak"
+  },
+  "st": 42
+ },
+ "Magatsu-Izanagi": {
+  "ag": 28,
+  "en": 36,
+  "lu": 17,
+  "ma": 39,
+  "res": {
+   "dark": "null",
+   "ice": "weak",
+   "light": "null",
+   "pierce": "resist"
+  },
+  "st": 42
+ },
+ "Mara": {
+  "ag": 48,
+  "en": 50,
+  "lu": 39,
+  "ma": 50,
+  "res": {
+   "dark": "drain",
+   "fire": "drain",
+   "ice": "weak",
+   "light": "weak",
+   "strike": "drain"
+  },
+  "st": 60
+ },
+ "Masakado": {
+  "ag": 43,
+  "en": 55,
+  "lu": 48,
+  "ma": 46,
+  "res": {
+   "dark": "resist",
+   "elec": "weak",
+   "light": "repel",
+   "pierce": "resist",
+   "slash": "resist",
+   "strike": "resist"
+  },
+  "st": 67
+ },
+ "Matador": {
+  "ag": 23,
+  "en": 12,
+  "lu": 10,
+  "ma": 14,
+  "res": {
+   "dark": "repel",
+   "fire": "weak",
+   "wind": "null"
+  },
+  "st": 17
+ },
+ "Melchizedek": {
+  "ag": 35,
+  "en": 47,
+  "lu": 31,
+  "ma": 47,
+  "res": {
+   "light": "repel",
+   "strike": "repel",
+   "wind": "weak"
+  },
+  "st": 54
+ },
+ "Mercurius": {
+  "ag": 33,
+  "en": 22,
+  "lu": 27,
+  "ma": 31,
+  "res": {
+   "elec": "weak",
+   "light": "resist",
+   "wind": "null"
+  },
+  "st": 23
+ },
+ "Messiah": {
+  "ag": 59,
+  "en": 62,
+  "lu": 59,
+  "ma": 70,
+  "res": {
+   "dark": "repel",
+   "elec": "resist",
+   "fire": "resist",
+   "ice": "resist",
+   "light": "repel",
+   "wind": "resist"
+  },
+  "st": 65
+ },
+ "Metatron": {
+  "ag": 55,
+  "en": 65,
+  "lu": 53,
+  "ma": 65,
+  "res": {
+   "dark": "weak",
+   "elec": "weak",
+   "fire": "repel",
+   "ice": "resist",
+   "light": "repel",
+   "wind": "repel"
+  },
+  "st": 60
+ },
+ "Michael": {
+  "ag": 37,
+  "en": 46,
+  "lu": 42,
+  "ma": 48,
+  "res": {
+   "dark": "resist",
+   "light": "repel",
+   "pierce": "resist",
+   "slash": "resist",
+   "wind": "weak"
+  },
+  "st": 56
+ },
+ "Milady": {
+  "ag": 22,
+  "en": 22,
+  "lu": 20,
+  "ma": 24,
+  "res": {
+   "fire": "weak",
+   "pierce": "resist"
+  },
+  "st": 27
+ },
+ "Mishaguji": {
+  "ag": 24,
+  "en": 30,
+  "lu": 26,
+  "ma": 35,
+  "res": {
+   "dark": "null",
+   "elec": "null",
+   "ice": "weak"
+  },
+  "st": 36
+ },
+ "Mithras": {
+  "ag": 14,
+  "en": 15,
+  "lu": 15,
+  "ma": 19,
+  "res": {
+   "elec": "weak",
+   "fire": "drain",
+   "slash": "resist"
+  },
+  "st": 16
+ },
+ "Mitra": {
+  "ag": 10,
+  "en": 16,
+  "lu": 15,
+  "ma": 19,
+  "res": {
+   "elec": "weak",
+   "ice": "null",
+   "light": "null"
+  },
+  "st": 13
+ },
+ "Mokoi": {
+  "ag": 16,
+  "en": 12,
+  "lu": 22,
+  "ma": 7,
+  "res": {
+   "dark": "null",
+   "fire": "weak",
+   "ice": "null"
+  },
+  "st": 7
+ },
+ "Mot": {
+  "ag": 29,
+  "en": 44,
+  "lu": 33,
+  "ma": 42,
+  "res": {
+   "dark": "repel",
+   "elec": "null",
+   "wind": "weak"
+  },
+  "st": 37
+ },
+ "Mother Harlot": {
+  "ag": 36,
+  "en": 60,
+  "lu": 42,
+  "ma": 65,
+  "res": {
+   "dark": "null",
+   "elec": "repel",
+   "fire": "weak",
+   "strike": "null",
+   "wind": "weak"
+  },
+  "st": 44
+ },
+ "Mothman": {
+  "ag": 27,
+  "en": 18,
+  "lu": 22,
+  "ma": 25,
+  "res": {
+   "dark": "resist",
+   "elec": "repel",
+   "fire": "resist",
+   "ice": "weak",
+   "pierce": "weak",
+   "wind": "null"
+  },
+  "st": 15
+ },
+ "Naga": {
+  "ag": 14,
+  "en": 11,
+  "lu": 9,
+  "ma": 10,
+  "res": {
+   "dark": "resist",
+   "elec": "resist",
+   "strike": "weak"
+  },
+  "st": 14
+ },
+ "Naga Raja": {
+  "ag": 27,
+  "en": 22,
+  "lu": 23,
+  "ma": 31,
+  "res": {
+   "elec": "null",
+   "fire": "weak",
+   "pierce": "resist"
+  },
+  "st": 33
+ },
+ "Narcissus": {
+  "ag": 17,
+  "en": 10,
+  "lu": 20,
+  "ma": 18,
+  "res": {
+   "elec": "resist",
+   "ice": "resist",
+   "slash": "weak",
+   "wind": "resist"
+  },
+  "st": 12
+ },
+ "Nebiros": {
+  "ag": 31,
+  "en": 31,
+  "lu": 37,
+  "ma": 42,
+  "res": {
+   "dark": "null",
+   "ice": "repel",
+   "light": "weak"
+  },
+  "st": 28
+ },
+ "Neko Shogun": {
+  "ag": 14,
+  "en": 10,
+  "lu": 8,
+  "ma": 12,
+  "res": {
+   "dark": "null",
+   "elec": "resist",
+   "light": "null",
+   "wind": "weak"
+  },
+  "st": 15
+ },
+ "Nekomata": {
+  "ag": 5,
+  "en": 2,
+  "lu": 2,
+  "ma": 4,
+  "res": {
+   "elec": "weak",
+   "wind": "resist"
+  },
+  "st": 4
+ },
+ "Nemesis": {
+  "ag": 25,
+  "en": 23,
+  "lu": 23,
+  "ma": 28,
+  "res": {
+   "dark": "weak",
+   "light": "resist"
+  },
+  "st": 19
+ },
+ "Nidhoggr": {
+  "ag": 21,
+  "en": 43,
+  "lu": 28,
+  "ma": 29,
+  "res": {
+   "dark": "resist",
+   "elec": "null",
+   "ice": "null",
+   "light": "weak",
+   "pierce": "resist",
+   "wind": "weak"
+  },
+  "st": 36
+ },
+ "Nigi Mitama": {
+  "ag": 10,
+  "en": 9,
+  "lu": 8,
+  "ma": 10,
+  "res": {
+   "dark": "resist",
+   "elec": "weak",
+   "light": "resist",
+   "wind": "null"
+  },
+  "st": 6
+ },
+ "Norn": {
+  "ag": 37,
+  "en": 40,
+  "lu": 40,
+  "ma": 60,
+  "res": {
+   "elec": "weak",
+   "fire": "null",
+   "ice": "repel",
+   "wind": "drain"
+  },
+  "st": 37
+ },
+ "Oberon": {
+  "ag": 12,
+  "en": 9,
+  "lu": 8,
+  "ma": 15,
+  "res": {
+   "dark": "resist",
+   "elec": "null",
+   "ice": "weak",
+   "light": "resist"
+  },
+  "st": 11
+ },
+ "Odin": {
+  "ag": 46,
+  "en": 42,
+  "lu": 49,
+  "ma": 63,
+  "res": {
+   "elec": "drain",
+   "wind": "weak"
+  },
+  "st": 44
+ },
+ "Okuninushi": {
+  "ag": 24,
+  "en": 29,
+  "lu": 19,
+  "ma": 32,
+  "res": {
+   "elec": "repel",
+   "fire": "null",
+   "light": "resist",
+   "wind": "weak"
+  },
+  "st": 35
+ },
+ "Omoikane": {
+  "ag": 4,
+  "en": 6,
+  "lu": 6,
+  "ma": 8,
+  "res": {
+   "dark": "weak",
+   "elec": "resist"
+  },
+  "st": 4
+ },
+ "Oni": {
+  "ag": 21,
+  "en": 26,
+  "lu": 19,
+  "ma": 13,
+  "res": {
+   "strike": "resist"
+  },
+  "st": 30
+ },
+ "Onmoraki": {
+  "ag": 10,
+  "en": 6,
+  "lu": 4,
+  "ma": 7,
+  "res": {
+   "fire": "resist",
+   "light": "weak",
+   "slash": "weak",
+   "wind": "resist"
+  },
+  "st": 4
+ },
+ "Orobas": {
+  "ag": 28,
+  "en": 22,
+  "lu": 19,
+  "ma": 33,
+  "res": {
+   "dark": "resist",
+   "ice": "weak",
+   "wind": "null"
+  },
+  "st": 22
+ },
+ "Orpheus": {
+  "ag": 3,
+  "en": 2,
+  "lu": 2,
+  "ma": 2,
+  "res": {
+   "dark": "weak",
+   "elec": "weak",
+   "fire": "resist"
+  },
+  "st": 2
+ },
+ "Orpheus Telos": {
+  "ag": 63,
+  "en": 63,
+  "lu": 63,
+  "ma": 63,
+  "res": {
+   "dark": "resist",
+   "elec": "resist",
+   "fire": "resist",
+   "ice": "resist",
+   "light": "resist",
+   "pierce": "resist",
+   "slash": "resist",
+   "strike": "resist",
+   "wind": "resist"
+  },
+  "st": 63
+ },
+ "Orthrus": {
+  "ag": 18,
+  "en": 20,
+  "lu": 15,
+  "ma": 14,
+  "res": {
+   "dark": "resist",
+   "fire": "drain",
+   "ice": "weak"
+  },
+  "st": 22
+ },
+ "Ose": {
+  "ag": 25,
+  "en": 28,
+  "lu": 22,
+  "ma": 23,
+  "res": {
+   "dark": "null",
+   "fire": "resist",
+   "light": "weak",
+   "strike": "resist"
+  },
+  "st": 32
+ },
+ "Pale Rider": {
+  "ag": 17,
+  "en": 13,
+  "lu": 11,
+  "ma": 18,
+  "res": {
+   "dark": "repel",
+   "light": "weak",
+   "wind": "resist"
+  },
+  "st": 20
+ },
+ "Palladion": {
+  "ag": 15,
+  "en": 24,
+  "lu": 13,
+  "ma": 15,
+  "res": {
+   "elec": "weak",
+   "pierce": "resist"
+  },
+  "st": 21
+ },
+ "Parvati": {
+  "ag": 31,
+  "en": 26,
+  "lu": 31,
+  "ma": 40,
+  "res": {
+   "fire": "weak",
+   "ice": "null"
+  },
+  "st": 26
+ },
+ "Pazuzu": {
+  "ag": 32,
+  "en": 35,
+  "lu": 34,
+  "ma": 42,
+  "res": {
+   "dark": "resist",
+   "elec": "weak",
+   "ice": "repel",
+   "light": "weak",
+   "wind": "null"
+  },
+  "st": 34
+ },
+ "Penthesilea": {
+  "ag": 15,
+  "en": 11,
+  "lu": 11,
+  "ma": 17,
+  "res": {
+   "fire": "weak",
+   "ice": "resist"
+  },
+  "st": 13
+ },
+ "Pisaca": {
+  "ag": 9,
+  "en": 16,
+  "lu": 7,
+  "ma": 13,
+  "res": {
+   "dark": "null",
+   "elec": "resist",
+   "fire": "weak",
+   "light": "weak",
+   "pierce": "weak",
+   "strike": "resist"
+  },
+  "st": 10
+ },
+ "Pixie": {
+  "ag": 4,
+  "en": 2,
+  "lu": 3,
+  "ma": 2,
+  "res": {
+   "elec": "resist",
+   "ice": "weak"
+  },
+  "st": 2
+ },
+ "Polydeuces": {
+  "ag": 11,
+  "en": 9,
+  "lu": 7,
+  "ma": 10,
+  "res": {
+   "elec": "resist",
+   "ice": "weak"
+  },
+  "st": 12
+ },
+ "Power": {
+  "ag": 16,
+  "en": 15,
+  "lu": 15,
+  "ma": 16,
+  "res": {
+   "dark": "weak",
+   "light": "null",
+   "pierce": "resist",
+   "wind": "resist"
+  },
+  "st": 20
+ },
+ "Principality": {
+  "ag": 12,
+  "en": 7,
+  "lu": 12,
+  "ma": 13,
+  "res": {
+   "dark": "weak",
+   "fire": "resist",
+   "light": "null"
+  },
+  "st": 11
+ },
+ "Qitian Dasheng": {
+  "ag": 50,
+  "en": 39,
+  "lu": 41,
+  "ma": 38,
+  "res": {
+   "fire": "weak",
+   "pierce": "null",
+   "wind": "resist"
+  },
+  "st": 52
+ },
+ "Queen Medb": {
+  "ag": 19,
+  "en": 15,
+  "lu": 17,
+  "ma": 26,
+  "res": {
+   "elec": "null",
+   "fire": "resist",
+   "wind": "weak"
+  },
+  "st": 14
+ },
+ "Quetzalcoatl": {
+  "ag": 30,
+  "en": 33,
+  "lu": 25,
+  "ma": 35,
+  "res": {
+   "dark": "weak",
+   "ice": "null",
+   "light": "null",
+   "wind": "resist"
+  },
+  "st": 25
+ },
+ "Rakshasa": {
+  "ag": 11,
+  "en": 13,
+  "lu": 6,
+  "ma": 8,
+  "res": {
+   "light": "weak",
+   "pierce": "resist",
+   "slash": "resist",
+   "wind": "weak"
+  },
+  "st": 17
+ },
+ "Rangda": {
+  "ag": 30,
+  "en": 28,
+  "lu": 30,
+  "ma": 39,
+  "res": {
+   "elec": "weak",
+   "fire": "resist",
+   "ice": "weak",
+   "strike": "repel"
+  },
+  "st": 33
+ },
+ "Raphael": {
+  "ag": 31,
+  "en": 37,
+  "lu": 40,
+  "ma": 42,
+  "res": {
+   "dark": "weak",
+   "elec": "weak",
+   "fire": "resist",
+   "light": "null",
+   "wind": "null"
+  },
+  "st": 46
+ },
+ "Robin Hood": {
+  "ag": 24,
+  "en": 22,
+  "lu": 20,
+  "ma": 27,
+  "res": {
+   "dark": "weak",
+   "light": "resist"
+  },
+  "st": 25
+ },
+ "Saki Mitama": {
+  "ag": 22,
+  "en": 20,
+  "lu": 28,
+  "ma": 30,
+  "res": {
+   "elec": "resist",
+   "fire": "resist",
+   "ice": "resist",
+   "strike": "weak",
+   "wind": "resist"
+  },
+  "st": 16
+ },
+ "Samael": {
+  "ag": 21,
+  "en": 27,
+  "lu": 25,
+  "ma": 31,
+  "res": {
+   "dark": "null",
+   "elec": "null",
+   "ice": "resist",
+   "wind": "weak"
+  },
+  "st": 26
+ },
+ "Sandalphon": {
+  "ag": 46,
+  "en": 67,
+  "lu": 49,
+  "ma": 53,
+  "res": {
+   "dark": "weak",
+   "elec": "resist",
+   "light": "repel",
+   "slash": "null"
+  },
+  "st": 53
+ },
+ "Sandman": {
+  "ag": 15,
+  "en": 15,
+  "lu": 20,
+  "ma": 13,
+  "res": {
+   "elec": "weak",
+   "fire": "null",
+   "ice": "weak",
+   "wind": "null"
+  },
+  "st": 13
+ },
+ "Sarasvati": {
+  "ag": 24,
+  "en": 16,
+  "lu": 22,
+  "ma": 26,
+  "res": {
+   "elec": "weak",
+   "ice": "null",
+   "light": "resist"
+  },
+  "st": 17
+ },
+ "Satan": {
+  "ag": 43,
+  "en": 52,
+  "lu": 53,
+  "ma": 68,
+  "res": {
+   "dark": "drain",
+   "fire": "resist",
+   "ice": "repel",
+   "wind": "weak"
+  },
+  "st": 55
+ },
+ "Satanael": {
+  "ag": 56,
+  "en": 57,
+  "lu": 56,
+  "ma": 60,
+  "res": {
+   "dark": "drain",
+   "elec": "resist",
+   "fire": "resist",
+   "ice": "resist",
+   "light": "null",
+   "wind": "resist"
+  },
+  "st": 63
+ },
+ "Sati": {
+  "ag": 21,
+  "en": 13,
+  "lu": 20,
+  "ma": 27,
+  "res": {
+   "fire": "null",
+   "ice": "weak"
+  },
+  "st": 13
+ },
+ "Saturnus": {
+  "ag": 51,
+  "en": 45,
+  "lu": 41,
+  "ma": 70,
+  "res": {
+   "fire": "drain",
+   "ice": "weak",
+   "wind": "null"
+  },
+  "st": 43
+ },
+ "Scathach": {
+  "ag": 49,
+  "en": 40,
+  "lu": 42,
+  "ma": 58,
+  "res": {
+   "fire": "weak",
+   "ice": "null",
+   "light": "resist",
+   "pierce": "null",
+   "wind": "resist"
+  },
+  "st": 55
+ },
+ "Seiryu": {
+  "ag": 21,
+  "en": 27,
+  "lu": 18,
+  "ma": 31,
+  "res": {
+   "elec": "weak",
+   "ice": "null"
+  },
+  "st": 24
+ },
+ "Seiten Taisei": {
+  "ag": 24,
+  "en": 33,
+  "lu": 20,
+  "ma": 20,
+  "res": {
+   "elec": "null",
+   "fire": "resist",
+   "wind": "weak"
+  },
+  "st": 30
+ },
+ "Setanta": {
+  "ag": 21,
+  "en": 17,
+  "lu": 15,
+  "ma": 19,
+  "res": {
+   "dark": "weak",
+   "elec": "null",
+   "fire": "weak",
+   "pierce": "resist"
+  },
+  "st": 26
+ },
+ "Seth": {
+  "ag": 29,
+  "en": 42,
+  "lu": 35,
+  "ma": 49,
+  "res": {
+   "dark": "resist",
+   "fire": "repel",
+   "ice": "weak",
+   "light": "weak"
+  },
+  "st": 47
+ },
+ "Shiisaa": {
+  "ag": 16,
+  "en": 19,
+  "lu": 11,
+  "ma": 15,
+  "res": {
+   "fire": "weak",
+   "ice": "null",
+   "light": "resist",
+   "strike": "resist"
+  },
+  "st": 15
+ },
+ "Shiki-Ouji": {
+  "ag": 25,
+  "en": 28,
+  "lu": 28,
+  "ma": 28,
+  "res": {
+   "dark": "resist",
+   "fire": "weak",
+   "light": "resist",
+   "pierce": "null",
+   "strike": "repel",
+   "wind": "weak"
+  },
+  "st": 33
+ },
+ "Shiva": {
+  "ag": 57,
+  "en": 48,
+  "lu": 55,
+  "ma": 57,
+  "res": {
+   "elec": "drain",
+   "ice": "weak",
+   "light": "null",
+   "pierce": "null"
+  },
+  "st": 63
+ },
+ "Siegfried": {
+  "ag": 36,
+  "en": 38,
+  "lu": 25,
+  "ma": 29,
+  "res": {
+   "dark": "weak",
+   "light": "null",
+   "slash": "null",
+   "strike": "resist"
+  },
+  "st": 44
+ },
+ "Silky": {
+  "ag": 4,
+  "en": 3,
+  "lu": 5,
+  "ma": 7,
+  "res": {
+   "elec": "weak",
+   "fire": "weak",
+   "ice": "resist"
+  },
+  "st": 3
+ },
+ "Skadi": {
+  "ag": 40,
+  "en": 33,
+  "lu": 40,
+  "ma": 58,
+  "res": {
+   "fire": "weak",
+   "ice": "drain",
+   "wind": "resist"
+  },
+  "st": 52
+ },
+ "Slime": {
+  "ag": 6,
+  "en": 14,
+  "lu": 7,
+  "ma": 6,
+  "res": {
+   "dark": "resist",
+   "fire": "weak",
+   "slash": "resist",
+   "strike": "resist",
+   "wind": "weak"
+  },
+  "st": 10
+ },
+ "Succubus": {
+  "ag": 33,
+  "en": 28,
+  "lu": 27,
+  "ma": 41,
+  "res": {
+   "dark": "drain",
+   "fire": "repel",
+   "light": "weak",
+   "pierce": "weak"
+  },
+  "st": 26
+ },
+ "Surt": {
+  "ag": 28,
+  "en": 40,
+  "lu": 34,
+  "ma": 51,
+  "res": {
+   "fire": "drain",
+   "ice": "weak"
+  },
+  "st": 43
+ },
+ "Susano-o": {
+  "ag": 49,
+  "en": 43,
+  "lu": 55,
+  "ma": 35,
+  "res": {
+   "elec": "weak",
+   "light": "weak",
+   "pierce": "repel",
+   "wind": "null"
+  },
+  "st": 71
+ },
+ "Suzaku": {
+  "ag": 42,
+  "en": 32,
+  "lu": 31,
+  "ma": 40,
+  "res": {
+   "fire": "repel",
+   "ice": "weak",
+   "light": "resist"
+  },
+  "st": 31
+ },
+ "Take-Mikazuchi": {
+  "ag": 15,
+  "en": 13,
+  "lu": 14,
+  "ma": 17,
+  "res": {
+   "elec": "null",
+   "slash": "resist",
+   "wind": "weak"
+  },
+  "st": 18
+ },
+ "Take-Minakata": {
+  "ag": 10,
+  "en": 21,
+  "lu": 10,
+  "ma": 14,
+  "res": {
+   "dark": "weak",
+   "elec": "resist",
+   "fire": "resist",
+   "light": "weak",
+   "pierce": "resist"
+  },
+  "st": 14
+ },
+ "Tam Lin": {
+  "ag": 10,
+  "en": 8,
+  "lu": 5,
+  "ma": 11,
+  "res": {
+   "dark": "weak",
+   "elec": "null",
+   "light": "resist",
+   "slash": "resist"
+  },
+  "st": 12
+ },
+ "Thanatos": {
+  "ag": 45,
+  "en": 53,
+  "lu": 40,
+  "ma": 66,
+  "res": {
+   "dark": "repel",
+   "elec": "resist",
+   "fire": "resist",
+   "ice": "resist",
+   "light": "weak",
+   "wind": "resist"
+  },
+  "st": 52
+ },
+ "Thor": {
+  "ag": 30,
+  "en": 42,
+  "lu": 35,
+  "ma": 50,
+  "res": {
+   "elec": "null",
+   "strike": "null",
+   "wind": "weak"
+  },
+  "st": 54
+ },
+ "Thoth": {
+  "ag": 25,
+  "en": 20,
+  "lu": 25,
+  "ma": 40,
+  "res": {
+   "dark": "weak",
+   "elec": "null",
+   "light": "null",
+   "strike": "weak"
+  },
+  "st": 20
+ },
+ "Throne": {
+  "ag": 30,
+  "en": 30,
+  "lu": 33,
+  "ma": 35,
+  "res": {
+   "dark": "weak",
+   "fire": "null",
+   "light": "repel",
+   "strike": "weak"
+  },
+  "st": 39
+ },
+ "Thunderbird": {
+  "ag": 32,
+  "en": 18,
+  "lu": 21,
+  "ma": 28,
+  "res": {
+   "elec": "drain",
+   "light": "null",
+   "pierce": "weak"
+  },
+  "st": 18
+ },
+ "Titania": {
+  "ag": 34,
+  "en": 23,
+  "lu": 36,
+  "ma": 45,
+  "res": {
+   "fire": "weak",
+   "ice": "null",
+   "light": "resist"
+  },
+  "st": 19
+ },
+ "Trumpeter": {
+  "ag": 35,
+  "en": 37,
+  "lu": 33,
+  "ma": 44,
+  "res": {
+   "dark": "null",
+   "ice": "null",
+   "light": "repel",
+   "wind": "weak"
+  },
+  "st": 44
+ },
+ "Unicorn": {
+  "ag": 8,
+  "en": 12,
+  "lu": 7,
+  "ma": 10,
+  "res": {
+   "dark": "weak",
+   "ice": "null",
+   "light": "null",
+   "wind": "weak"
+  },
+  "st": 5
+ },
+ "Uriel": {
+  "ag": 36,
+  "en": 35,
+  "lu": 30,
+  "ma": 42,
+  "res": {
+   "dark": "weak",
+   "elec": "null",
+   "fire": "drain",
+   "ice": "weak",
+   "light": "null",
+   "slash": "resist"
+  },
+  "st": 47
+ },
+ "Valkyrie": {
+  "ag": 8,
+  "en": 6,
+  "lu": 5,
+  "ma": 7,
+  "res": {
+   "fire": "weak",
+   "ice": "resist",
+   "pierce": "resist"
+  },
+  "st": 11
+ },
+ "Vanadis": {
+  "ag": 42,
+  "en": 30,
+  "lu": 33,
+  "ma": 38,
+  "res": {
+   "dark": "weak",
+   "light": "null",
+   "slash": "resist"
+  },
+  "st": 43
+ },
+ "Vasuki": {
+  "ag": 15,
+  "en": 35,
+  "lu": 17,
+  "ma": 27,
+  "res": {
+   "elec": "resist",
+   "ice": "resist",
+   "light": "repel",
+   "wind": "weak"
+  },
+  "st": 27
+ },
+ "Virtue": {
+  "ag": 22,
+  "en": 15,
+  "lu": 22,
+  "ma": 24,
+  "res": {
+   "dark": "weak",
+   "light": "repel",
+   "wind": "resist"
+  },
+  "st": 21
+ },
+ "Vishnu": {
+  "ag": 53,
+  "en": 50,
+  "lu": 42,
+  "ma": 55,
+  "res": {
+   "dark": "weak",
+   "elec": "null",
+   "ice": "null",
+   "light": "drain"
+  },
+  "st": 65
+ },
+ "White Rider": {
+  "ag": 27,
+  "en": 30,
+  "lu": 25,
+  "ma": 27,
+  "res": {
+   "dark": "repel",
+   "fire": "resist",
+   "ice": "weak",
+   "light": "null"
+  },
+  "st": 36
+ },
+ "Yakshini": {
+  "ag": 25,
+  "en": 13,
+  "lu": 18,
+  "ma": 16,
+  "res": {
+   "fire": "weak",
+   "ice": "null",
+   "pierce": "resist"
+  },
+  "st": 33
+ },
+ "Yamata-no-Orochi": {
+  "ag": 13,
+  "en": 17,
+  "lu": 14,
+  "ma": 19,
+  "res": {
+   "elec": "null",
+   "ice": "null",
+   "slash": "weak"
+  },
+  "st": 19
+ },
+ "Yatagarasu": {
+  "ag": 24,
+  "en": 14,
+  "lu": 13,
+  "ma": 16,
+  "res": {
+   "ice": "weak",
+   "light": "null",
+   "wind": "resist"
+  },
+  "st": 16
+ },
+ "Yurlungur": {
+  "ag": 42,
+  "en": 63,
+  "lu": 38,
+  "ma": 45,
+  "res": {
+   "dark": "weak",
+   "elec": "resist",
+   "fire": "resist",
+   "light": "resist"
+  },
+  "st": 41
+ },
+ "Zorro": {
+  "ag": 15,
+  "en": 13,
+  "lu": 15,
+  "ma": 17,
+  "res": {
+   "elec": "weak",
+   "wind": "resist"
+  },
+  "st": 13
+ },
+ "Zouchouten": {
+  "ag": 6,
+  "en": 13,
+  "lu": 10,
+  "ma": 7,
+  "res": {
+   "strike": "resist",
+   "wind": "weak"
+  },
+  "st": 14
+ }
+}

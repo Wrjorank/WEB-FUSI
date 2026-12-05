@@ -4,6 +4,7 @@ import { RouterLink } from '@angular/router';
 import { Option, SearchSelect } from '../components/search-select';
 import { PlanResult } from '../components/plan-result';
 import { SkillTipDirective } from '../components/skill-tip';
+import { PersonaStats } from '../components/persona-stats';
 import { Persona, Plan } from '../models/fusion';
 import { ApiError, FusionApi } from '../services/fusion-api';
 import { initialQuery } from '../services/initial-query';
@@ -18,7 +19,7 @@ const ELEMENT: Record<string, string> = {
 @Component({
   selector: 'app-planner-page',
   changeDetection: ChangeDetectionStrategy.OnPush,
-  imports: [SearchSelect, PlanResult, RouterLink, SkillTipDirective],
+  imports: [SearchSelect, PlanResult, RouterLink, SkillTipDirective, PersonaStats],
   templateUrl: './planner-page.html',
 })
 export class PlannerPage implements OnInit, OnDestroy {

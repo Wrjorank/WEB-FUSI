@@ -252,8 +252,10 @@ a.btn-ghost { display: inline-block; text-decoration: none; border-radius: var(-
   display: grid;
   gap: 1.5rem;
   align-items: start;
-  grid-template-columns: 1fr;
+  /* minmax(0,…) supaya isi lebar (pohon, tab) tidak mendorong panel keluar layar */
+  grid-template-columns: minmax(0, 1fr);
 }
+.layout > * { min-width: 0; }
 @media (min-width: 960px) {
   .layout { grid-template-columns: minmax(300px, 370px) minmax(0, 1fr); }
   /* tanpa overflow/sticky: dropdown pencarian tidak boleh terpotong oleh panel form */
@@ -299,6 +301,24 @@ a.btn-ghost { display: inline-block; text-decoration: none; border-radius: var(-
 .chosen-head strong { font-size: 0.94rem; }
 .chosen-head span { font-size: 0.78rem; color: var(--text-muted); }
 .chosen-note { margin-top: 0.25rem; font-size: 0.78rem; color: var(--warn); }
+.chosen-stats { margin-top: 0.6rem; }
+
+/* pilihan persona AI, urut stat */
+.options { display: grid; gap: 0.5rem; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); }
+.option {
+  display: grid; gap: 0.5rem; text-align: left; padding: 0.75rem 0.85rem;
+  color: var(--text); background: var(--surface-sunken);
+  border: 1px solid var(--border); border-radius: var(--r-md);
+  cursor: pointer; transition: border-color 0.15s, background 0.15s;
+}
+.option:hover:not(:disabled) { border-color: var(--border-strong); }
+.option:disabled { cursor: progress; }
+.option--on { border-color: #a78bfa; background: rgba(139, 92, 246, 0.1); box-shadow: 0 0 0 1px #a78bfa inset; }
+.option-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.2rem 0.45rem; }
+.option-rank { font-size: 0.72rem; font-weight: 700; color: var(--text-faint); }
+.option-meta { font-size: 0.74rem; color: var(--text-muted); }
+.option-tags { display: flex; flex-wrap: wrap; gap: 0.25rem; }
+.option-tags .tag { font-size: 0.64rem; }
 
 .mc-row { display: flex; gap: 0.6rem; align-items: center; margin-top: 0.4rem; }
 .mc-row input[type="number"] { width: 4.6rem; text-align: center; }

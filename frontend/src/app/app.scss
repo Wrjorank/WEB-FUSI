@@ -85,4 +85,7 @@
 
 @media (max-width: 520px) {
   .brand-text { display: none; }
+  .topbar-inner { padding-block: 0.55rem; }
+  .nav a { padding: 0.4rem 0.75rem; font-size: 0.82rem; }
+  .shell { padding-bottom: 2rem; }
 }

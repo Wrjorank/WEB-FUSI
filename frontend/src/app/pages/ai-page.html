@@ -54,15 +54,41 @@
         <div class="ai-card-head">
           <span class="ai-avatar">✦</span>
           <div>
-            <p class="ai-card-title">Pilihan AI: <strong>{{ b.persona }}</strong>
+            <p class="ai-card-title">Build terpilih: <strong>{{ b.persona }}</strong>
               @if (b.reward) { <span class="tag tag--warn">hadiah Social Link</span> }
             </p>
             <p class="ai-reason">{{ b.reason }}</p>
           </div>
         </div>
         <div class="chips">
+          @if (b.style) { <span class="tag tag--info">{{ styleLabel[b.style] }}</span> }
           @for (s of b.skills; track s) { <span class="chip chip--static" [appSkillTip]="s">{{ s }}</span> }
         </div>
+
+        @if (b.options?.length) {
+          <p class="field-label">Pilihan persona · diurutkan menurut stat</p>
+          <div class="options">
+            @for (o of shownOptions(); track o.persona) {
+              @let i = b.options!.indexOf(o);
+              <button type="button" class="option" [class.option--on]="o.persona === b.persona"
+                      [disabled]="busy()" (click)="pick(o)">
+                <span class="option-head">
+                  <span class="option-rank">#{{ i + 1 }}</span>
+                  <strong>{{ o.persona }}</strong>
+                  <span class="option-meta">{{ o.arcana }} Lv{{ o.level }}</span>
+                </span>
+                <span class="option-tags">
+                  @if (i === 0) { <span class="tag tag--ok">stat terbaik</span> }
+                  @if (o.ai_pick) { <span class="tag tag--info">pilihan AI</span> }
+                  @if (o.reward) { <span class="tag tag--warn">hadiah SL</span> }
+                  @if (o.free) { <span class="tag">{{ o.free }} skill sendiri</span> }
+                </span>
+                <app-persona-stats [stats]="o.stats" [res]="o.res" [style]="b.style" />
+              </button>
+            }
+          </div>
+          <p class="hint">Klik persona lain untuk menyusun ulang rute fusinya dengan skill yang sama.</p>
+        }
         @if (b.revisions) {
           <p class="hint">↻ AI merevisi build {{ b.revisions }}× setelah dicek aturan game.</p>
         }

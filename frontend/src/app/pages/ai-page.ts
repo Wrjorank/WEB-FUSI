@@ -3,14 +3,15 @@ import { Router } from '@angular/router';
 
 import { PlanResult } from '../components/plan-result';
 import { SkillTipDirective } from '../components/skill-tip';
-import { AiBuild, Plan } from '../models/fusion';
+import { PersonaStats } from '../components/persona-stats';
+import { AiBuild, PersonaOption, Plan } from '../models/fusion';
 import { ApiError, FusionApi } from '../services/fusion-api';
 import { MetaStore } from '../services/meta-store';
 
 @Component({
   selector: 'app-ai-page',
   changeDetection: ChangeDetectionStrategy.OnPush,
-  imports: [PlanResult, SkillTipDirective],
+  imports: [PlanResult, SkillTipDirective, PersonaStats],
   templateUrl: './ai-page.html',
 })
 export class AiPage implements OnInit, OnDestroy {
@@ -88,6 +89,45 @@ export class AiPage implements OnInit, OnDestroy {
     }).subscribe({
       next: ({ ai, plan }) => { this.ai.set(ai); this.plan.set(plan); this.done(); },
       error: (err: ApiError) => { this.ai.set(err.ai); this.error.set(err); this.done(); },
+    });
+  }
+
+  /** 3 stat teratas, ditambah persona terpilih / pilihan AI kalau di luar itu. */
+  protected readonly shownOptions = computed(() => {
+    const b = this.ai();
+    const all = b?.options ?? [];
+    const top = all.slice(0, 3);
+    for (const o of all.slice(3)) {
+      if (o.persona === b!.persona || o.ai_pick) top.push(o);
+    }
+    return top;
+  });
+
+  protected readonly styleLabel: Record<string, string> = {
+    physical: 'Physical · pakai St', magic: 'Magic · pakai Ma', healer: 'Healer · Ma + En',
+    support: 'Support · Ma + Ag', hybrid: 'Hybrid',
+  };
+
+  /** Ganti ke persona alternatif: skill sama, solver menyusun ulang rutenya. */
+  protected pick(o: PersonaOption) {
+    const b = this.ai();
+    if (!b || this.busy() || o.persona === b.persona) return;
+    this.busy.set(true);
+    this.error.set(null);
+    this.plan.set(null);
+    this.stage.set(2);
+    this.ai.set({ ...b, persona: o.persona, reward: o.reward });
+    this.api.plan({
+      persona: o.persona,
+      mc: b.mc ?? (this.useMc() ? this.mc() : 99),
+      skills: b.skills,
+      fast: true,
+      leafdepth: 20,
+      expandAll: false,
+      unlocked: this.unlocked() || o.reward,
+    }).subscribe({
+      next: plan => { this.plan.set(plan); this.done(); },
+      error: (err: ApiError) => { this.error.set(err); this.done(); },
     });
   }
 

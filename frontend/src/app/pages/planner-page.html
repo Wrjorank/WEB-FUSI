@@ -30,6 +30,7 @@
               <span>{{ p.arcana }} · Lv{{ p.level }} · inherit {{ p.inherits }}</span>
             </div>
             @if (p.note) { <p class="chosen-note">{{ p.note }}</p> }
+            @if (p.stats) { <app-persona-stats class="chosen-stats" [stats]="p.stats" [res]="p.res" /> }
           </div>
         }
       </div>

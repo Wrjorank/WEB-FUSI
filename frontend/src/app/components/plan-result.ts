@@ -82,6 +82,12 @@ type Tab = 'tree' | 'steps' | 'skills' | 'final';
     .v-line { color: var(--ok); font-weight: 600; font-size: 0.92rem; }
     .verdict--partial .v-line { color: var(--warn); }
     .stats { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+    @media (max-width: 560px) {
+      .verdict { padding: 0.85rem; }
+      .stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); width: 100%; gap: 0.35rem; }
+      .stats .stat { min-width: 0; padding: 0.4rem 0.2rem; }
+      .tab { flex: 0 0 auto; padding: 0.45rem 0.7rem; font-size: 0.8rem; }
+    }
     .stat {
       display: flex; flex-direction: column; align-items: center; min-width: 74px;
       padding: 0.45rem 0.6rem; border-radius: var(--r-sm);

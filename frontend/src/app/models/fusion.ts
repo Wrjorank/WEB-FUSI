@@ -11,8 +11,30 @@ export interface Persona {
   /** Persona party & DLC tidak pernah bisa jadi target. */
   selectable: boolean;
   note: string | null;
+  stats: Stats | null;
+  res: Affinities;
   innate: string[];
   learned: { name: string; level: number }[];
+}
+
+export interface Stats { st: number; ma: number; en: number; ag: number; lu: number }
+export type Affinity = 'weak' | 'resist' | 'null' | 'repel' | 'drain';
+/** Elemen netral tidak dicantumkan. */
+export type Affinities = Partial<Record<string, Affinity>>;
+
+export type BuildStyle = 'physical' | 'magic' | 'healer' | 'support' | 'hybrid';
+
+export interface PersonaOption {
+  persona: string;
+  arcana: string;
+  level: number;
+  stats: Stats;
+  res: Affinities;
+  /** Skill build yang dipelajari persona ini sendiri. */
+  free: number;
+  score: number;
+  reward: boolean;
+  ai_pick: boolean;
 }
 
 export interface Skill {
@@ -188,6 +210,11 @@ export interface AiBuild {
   /** Penolakan yang masih tersisa setelah revisi terakhir. */
   unresolved: string[];
   reward: boolean;
+  style?: BuildStyle;
+  resist?: string[];
+  ai_pick?: string;
+  /** Persona alternatif yang sanggup membawa semua skill, urut skor stat. */
+  options?: PersonaOption[];
 }
 
 export interface AskResult {

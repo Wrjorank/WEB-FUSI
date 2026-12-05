@@ -102,8 +102,42 @@ class FusionApiController extends Controller
             'unlocked' => $unlocked || ($build['reward'] ?? false),
         ]);
         $response = $this->plan($request);
-
         $payload = $response->getData(true);
+
+        // persona stat terbaik belum tentu sanggup membawa semua skill (slot warisan terbatas).
+        // coba kandidat berikutnya menurut urutan stat, pilihan asli AI paling akhir.
+        $failed = [];
+        $candidates = collect($build['options'] ?? [])
+            ->reject(fn ($c) => $c['persona'] === $build['persona'])
+            ->take(4)->values();
+        if (($build['ai_pick'] ?? null) && $build['ai_pick'] !== $build['persona']
+            && ! $candidates->contains('persona', $build['ai_pick'])) {
+            $candidates->push(['persona' => $build['ai_pick'], 'reward' => false]);
+        }
+        // server gratis cpu-nya kecil: berhenti mencoba setelah ~35 detik
+        $deadline = microtime(true) + 35;
+        foreach ($candidates as $c) {
+            if ($payload['verified'] ?? false) {
+                break;
+            }
+            // waktu habis: lompat langsung ke pilihan asli AI
+            if (microtime(true) > $deadline && $c['persona'] !== ($build['ai_pick'] ?? null)) {
+                continue;
+            }
+            $failed[] = $build['persona'];
+            $request->merge(['persona' => $c['persona'], 'unlocked' => $unlocked || $c['reward']]);
+            $alt = $this->plan($request);
+            if ($alt->getStatusCode() !== 200) {
+                continue;
+            }
+            [$response, $payload] = [$alt, $alt->getData(true)];
+            $build['persona'] = $c['persona'];
+            $build['reward'] = $c['reward'];
+        }
+        if ($failed) {
+            $build['reason'] .= ' Dicoba urut stat: '.implode(', ', $failed).' belum bisa membawa semua skill'
+                .(($payload['verified'] ?? false) ? ', jadi dipakai '.$build['persona'].'.' : '.');
+        }
         // build ikut dikirim walau solver menolak, supaya form tetap bisa diisi
         $payload['ai'] = $build;
 

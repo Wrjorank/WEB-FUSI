@@ -24,7 +24,8 @@ from rule_engine import (MAX_SLOTS, PERSONAS, SKILLS, canon_skill,
 MODELS = [m.strip() for m in os.environ.get('GEMINI_MODEL', 'gemini-flash-latest').split(',')
           if m.strip()]
 REVISIONS = 2
-RETRYABLE = (429, 500, 503, 504)
+# 400/404: nama model salah atau sudah dipensiunkan -> coba model berikutnya
+RETRYABLE = (400, 404, 429, 500, 503, 504)
 
 ELEM = {'sla': 'Slash', 'str': 'Strike', 'pie': 'Pierce', 'fir': 'Fire', 'ice': 'Ice',
         'ele': 'Elec', 'win': 'Wind', 'alm': 'Almighty', 'lig': 'Light', 'dar': 'Dark',
@@ -32,6 +33,17 @@ ELEM = {'sla': 'Slash', 'str': 'Strike', 'pie': 'Pierce', 'fir': 'Fire', 'ice': 
 
 
 API = 'https://generativelanguage.googleapis.com/v1beta/models/{}:generateContent'
+STYLES = ['physical', 'magic', 'healer', 'support', 'hybrid']
+ELEMENTS = ['slash', 'strike', 'pierce', 'fire', 'ice', 'elec', 'wind', 'light', 'dark']
+N_OPTIONS = 3
+
+_STATS_PATH = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                           'data', 'persona_stats.json')
+STATS = json.load(open(_STATS_PATH, encoding='utf-8')) if os.path.exists(_STATS_PATH) else {}
+
+# bobot ketahanan untuk elemen yang ingin ditahan pemain
+# kecil supaya stat utama tetap penentu; weak tetap dihukum keras
+RES_SCORE = {'resist': 2, 'null': 3, 'repel': 4, 'drain': 4, 'weak': -15}
 
 
 @dataclass
@@ -40,6 +52,8 @@ class Build:
     mc: Optional[int]
     skills: List[str]
     reason: str
+    style: str = 'hybrid'
+    resist: List[str] = None
 
 
 # hanya pustaka standar: hosting kecil tidak perlu pip install apa pun
@@ -53,10 +67,69 @@ SCHEMA = {
                    'description': f'1-{MAX_SLOTS} nama skill persis dari katalog'},
         'reason': {'type': 'STRING',
                    'description': 'alasan build 1-3 kalimat, bahasa Indonesia santai'},
+        'style': {'type': 'STRING', 'enum': STYLES,
+                  'description': 'physical = serangan Slash/Strike/Pierce (pakai St); '
+                                 'magic = serangan elemen/Almighty (pakai Ma); healer; support; '
+                                 'hybrid = campuran'},
+        'resist': {'type': 'ARRAY', 'items': {'type': 'STRING', 'enum': ELEMENTS},
+                   'description': 'elemen yang pemain minta ditahan, kosong kalau tidak ada'},
     },
-    'required': ['persona', 'mc', 'skills', 'reason'],
-    'propertyOrdering': ['persona', 'mc', 'skills', 'reason'],
+    'required': ['persona', 'mc', 'skills', 'reason', 'style', 'resist'],
+    'propertyOrdering': ['style', 'resist', 'persona', 'mc', 'skills', 'reason'],
 }
+
+
+# ---------------------------------------------------------------- stat --
+def stat_line(name: str) -> str:
+    s = STATS.get(name)
+    if not s:
+        return ''
+    res = ', '.join(f'{k} {e}' for e, k in s.get('res', {}).items())
+    return (f" | St{s.get('st')} Ma{s.get('ma')} En{s.get('en')} Ag{s.get('ag')} Lu{s.get('lu')}"
+            + (f' | {res}' if res else ''))
+
+
+def power(style: str, s: dict) -> float:
+    """Stat utama sesuai gaya build: physical->St, magic->Ma, dst."""
+    st, ma, en, ag = s.get('st', 0), s.get('ma', 0), s.get('en', 0), s.get('ag', 0)
+    return {'physical': st,
+            'magic': ma,
+            'healer': 0.6 * ma + 0.4 * en,
+            'support': 0.5 * ma + 0.5 * ag}.get(style, max(st, ma))
+
+
+def score(p: dict, style: str, resist: List[str], free: int) -> float:
+    s = STATS.get(p['name'], {})
+    res = s.get('res', {})
+    bonus = sum(RES_SCORE.get(res.get(e), 0) for e in resist)
+    # skill yang dipelajari sendiri menghemat slot warisan
+    return power(style, s) + bonus + 0.5 * free
+
+
+def options(b: 'Build', mc: int) -> List[dict]:
+    """Persona alternatif yang bisa membawa SEMUA skill build, diurutkan menurut stat."""
+    style, resist = b.style if b.style in STYLES else 'hybrid', b.resist or []
+    rows = []
+    for p in PERSONAS:
+        if not creatable(p) or p['level'] > mc or p['name'] not in STATS:
+            continue
+        free, ok = 0, True
+        for sk in b.skills:
+            status, _ = classify_skill(p, sk, mc)
+            if status == 'IMPOSSIBLE':
+                ok = False
+                break
+            free += status.startswith('FREE')
+        if not ok:
+            continue
+        s = STATS[p['name']]
+        rows.append({'persona': p['name'], 'arcana': p['arcana'], 'level': p['level'],
+                     'stats': {k: s.get(k) for k in ('st', 'ma', 'en', 'ag', 'lu')},
+                     'res': s.get('res', {}), 'free': free, 'reward': is_reward(p),
+                     'score': round(score(p, style, resist, free), 1)})
+    rows.sort(key=lambda r: (-r['score'], -r['level']))
+    return rows
+
 
 
 def msg(role, text):
@@ -82,7 +155,7 @@ def catalog(mc: Optional[int]) -> str:
             continue
         own = ', '.join(list(p['innate']) + [f"{x['name']}@{x['level']}" for x in p['learned']])
         tag = ' [hadiah SL]' if is_reward(p) else ''
-        ps.append(f"{p['name']}{tag} | {p['arcana']} Lv{p['level']} | "
+        ps.append(f"{p['name']}{tag} | {p['arcana']} Lv{p['level']}{stat_line(p['name'])} | "
                   f"tolak warisan kolom: {blocked_cols(p)} | skill sendiri: {own}")
     ss = []
     for n, s in sorted(SKILLS.items()):
@@ -107,6 +180,14 @@ Aturan yang wajib diikuti:
 - Skill "TIDAK BISA DIWARISKAN" hanya boleh kalau persona itu mempelajarinya sendiri.
 - Build harus koheren: elemen serangan + Boost/Amp elemen yang sama, ditambah ketahanan/support
   yang diminta pemain. Jangan isi slot dengan skill acak.
+- Tentukan "style". Build physical (Slash/Strike/Pierce) WAJIB memakai persona ber-St tinggi;
+  build magic (Fire/Ice/Elec/Wind/Light/Dark/Almighty) WAJIB memakai persona ber-Ma tinggi;
+  healer utamakan Ma lalu En. Jangan pasang skill physical di persona yang Ma-nya jauh di atas St,
+  begitu juga sebaliknya.
+- Isi "resist" dengan elemen yang pemain minta ditahan. Hindari persona yang weak terhadap elemen
+  itu, utamakan yang resist/null/repel/drain. Hindari juga persona yang weak terhadap elemen
+  serangannya sendiri kalau ada alternatif setara.
+- Di antara persona yang cocok, pilih stat utama TERTINGGI yang masih terjangkau MC.
 - Kalau persona yang diminta tidak ada di katalog, pilih yang paling mirip dan jelaskan alasannya.
 - {cap}
 - {sl}
@@ -163,7 +244,9 @@ def call(model, contents, system) -> Build:
     text = ''.join(p.get('text', '') for p in parts if not p.get('thought'))
     j = json.loads(text)
     return Build(persona=str(j['persona']), mc=j.get('mc'),
-                 skills=[str(s) for s in j.get('skills') or []], reason=str(j.get('reason', '')))
+                 skills=[str(s) for s in j.get('skills') or []], reason=str(j.get('reason', '')),
+                 style=str(j.get('style') or 'hybrid'),
+                 resist=[e for e in (j.get('resist') or []) if e in ELEMENTS])
 
 
 def generate(contents, system) -> Build:
@@ -234,9 +317,35 @@ def main():
     if not skills:
         return out({'error': 'AI tidak menghasilkan skill yang valid.'})
 
-    out({'persona': p['name'], 'mc': a.mc or b.mc, 'skills': skills[:MAX_SLOTS],
-         'reason': b.reason, 'dropped': dropped, 'revisions': revised,
-         'unresolved': problems(b, a.mc or b.mc or 99), 'reward': is_reward(p)})
+    mc = a.mc or b.mc or 99
+    b.skills = skills[:MAX_SLOTS]
+    unresolved = problems(b, mc)
+    reason = b.reason
+
+    # peringkat berdasarkan stat: AI memilih tema, angka yang memilih persona
+    opts = options(b, mc)
+    ai_pick = p['name']
+    for o in opts:
+        o['ai_pick'] = o['persona'] == ai_pick
+    # 6 teratas: server mencobanya berurutan kalau yang pertama gagal disusun
+    top = opts[:6]
+    mine = next((o for o in opts if o['ai_pick']), None)
+    if mine and mine not in top:
+        top.append(mine)
+    if opts and opts[0]['persona'] != ai_pick:
+        best = opts[0]
+        key = {'physical': 'st', 'magic': 'ma'}.get(b.style)
+        why = (f" ({key.capitalize()} {best['stats'][key]} vs "
+               f"{(STATS.get(ai_pick) or {}).get(key, '?')})") if key else ''
+        reason += (f" Persona diurutkan menurut stat build {b.style}: {best['persona']} "
+                   f"paling tinggi{why}.")
+        p = get_persona(best['persona'])
+        unresolved = problems(Build(p['name'], b.mc, b.skills, ''), mc)
+
+    out({'persona': p['name'], 'mc': a.mc or b.mc, 'skills': b.skills,
+         'reason': reason, 'dropped': dropped, 'revisions': revised,
+         'unresolved': unresolved, 'reward': is_reward(p),
+         'style': b.style, 'resist': b.resist or [], 'ai_pick': ai_pick, 'options': top})
 
 
 if __name__ == '__main__':
