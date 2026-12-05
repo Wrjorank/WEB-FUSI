@@ -17,7 +17,7 @@ services:
       - key: LOG_CHANNEL
         value: stderr
       - key: PYTHON_BIN
-        value: /opt/venv/bin/python
+        value: python3
       - key: GEMINI_API_KEY
         sync: false              # isi manual di dashboard render
       - key: GEMINI_MODEL

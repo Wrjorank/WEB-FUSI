@@ -25,7 +25,7 @@ FROM php:8.2-apache
 
 ENV APP_ENV=production \
     APP_DEBUG=false \
-    PYTHON_BIN=/opt/venv/bin/python \
+    PYTHON_BIN=python3 \
     PORT=8080 \
     # Laravel 12 default-nya menaruh session & cache di DATABASE. Aplikasi ini
     # tidak memakai database sama sekali (datanya dari combat_db.json), jadi
@@ -37,10 +37,8 @@ ENV APP_ENV=production \
     LOG_CHANNEL=stderr
 
 RUN apt-get update \
- && apt-get install -y --no-install-recommends python3 python3-venv \
+ && apt-get install -y --no-install-recommends python3 \
  && rm -rf /var/lib/apt/lists/* \
- && python3 -m venv /opt/venv \
- && /opt/venv/bin/pip install --no-cache-dir google-genai pydantic \
  && a2enmod rewrite
 
 WORKDIR /var/www/html

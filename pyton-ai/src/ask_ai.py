@@ -10,13 +10,12 @@ import argparse
 import json
 import os
 import sys
+import urllib.error
+import urllib.request
+from dataclasses import asdict, dataclass
 from typing import List, Optional
 
 sys.stdout.reconfigure(encoding='utf-8')
-
-from google import genai
-from google.genai import types
-from pydantic import BaseModel, Field
 
 from rule_engine import (MAX_SLOTS, PERSONAS, SKILLS, canon_skill,
                          classify_skill, creatable, db, get_persona,
@@ -32,11 +31,36 @@ ELEM = {'sla': 'Slash', 'str': 'Strike', 'pie': 'Pierce', 'fir': 'Fire', 'ice': 
         'ail': 'Ailment', 'rec': 'Healing', 'sup': 'Support', 'pas': 'Passive', 'spe': 'Special'}
 
 
-class Build(BaseModel):
-    persona: str = Field(description="nama persona persis dari katalog")
-    mc: Optional[int] = Field(description="level MC yang disebut pemain, selain itu null")
-    skills: List[str] = Field(description=f"1-{MAX_SLOTS} nama skill persis dari katalog")
-    reason: str = Field(description="alasan build 1-3 kalimat, bahasa Indonesia santai")
+API = 'https://generativelanguage.googleapis.com/v1beta/models/{}:generateContent'
+
+
+@dataclass
+class Build:
+    persona: str
+    mc: Optional[int]
+    skills: List[str]
+    reason: str
+
+
+# hanya pustaka standar: hosting kecil tidak perlu pip install apa pun
+SCHEMA = {
+    'type': 'OBJECT',
+    'properties': {
+        'persona': {'type': 'STRING', 'description': 'nama persona persis dari katalog'},
+        'mc': {'type': 'INTEGER', 'nullable': True,
+               'description': 'level MC yang disebut pemain, selain itu null'},
+        'skills': {'type': 'ARRAY', 'items': {'type': 'STRING'},
+                   'description': f'1-{MAX_SLOTS} nama skill persis dari katalog'},
+        'reason': {'type': 'STRING',
+                   'description': 'alasan build 1-3 kalimat, bahasa Indonesia santai'},
+    },
+    'required': ['persona', 'mc', 'skills', 'reason'],
+    'propertyOrdering': ['persona', 'mc', 'skills', 'reason'],
+}
+
+
+def msg(role, text):
+    return {'role': role, 'parts': [{'text': text}]}
 
 
 # --------------------------------------------------------------- katalog --
@@ -117,30 +141,42 @@ def problems(b: Build, mc: int) -> List[str]:
 
 
 # -------------------------------------------------------------------- api --
-def generate(client, contents, system) -> Build:
+def call(model, contents, system) -> Build:
+    body = {
+        'systemInstruction': {'parts': [{'text': system}]},
+        'contents': contents,
+        'generationConfig': {
+            'responseMimeType': 'application/json',
+            'responseSchema': SCHEMA,
+            'temperature': 0.3,
+            # memilih dari katalog tidak butuh penalaran panjang
+            'thinkingConfig': {'thinkingBudget': 1024},
+        },
+    }
+    req = urllib.request.Request(
+        API.format(model), data=json.dumps(body).encode(), method='POST',
+        headers={'Content-Type': 'application/json',
+                 'x-goog-api-key': os.environ['GEMINI_API_KEY']})
+    with urllib.request.urlopen(req, timeout=40) as r:
+        data = json.load(r)
+    parts = data['candidates'][0]['content']['parts']
+    text = ''.join(p.get('text', '') for p in parts if not p.get('thought'))
+    j = json.loads(text)
+    return Build(persona=str(j['persona']), mc=j.get('mc'),
+                 skills=[str(s) for s in j.get('skills') or []], reason=str(j.get('reason', '')))
+
+
+def generate(contents, system) -> Build:
     errors = []
     for model in MODELS:
         try:
-            r = client.models.generate_content(
-                model=model,
-                contents=contents,
-                config=types.GenerateContentConfig(
-                    system_instruction=system,
-                    response_mime_type='application/json',
-                    response_schema=Build,
-                    temperature=0.3,
-                    # memilih dari katalog tidak butuh penalaran panjang
-                    thinking_config=types.ThinkingConfig(thinking_budget=1024),
-                    http_options=types.HttpOptions(timeout=40_000),
-                ),
-            )
-            if isinstance(r.parsed, Build):
-                return r.parsed
-            errors.append(f'{model}: jawaban tidak valid')
-        except genai.errors.APIError as e:
+            return call(model, contents, system)
+        except urllib.error.HTTPError as e:
             errors.append(f'{model}: {e.code}')
             if e.code not in RETRYABLE:
                 break
+        except (KeyError, IndexError, ValueError, TypeError):
+            errors.append(f'{model}: jawaban tidak valid')
         except Exception as e:  # timeout jaringan: lanjut ke model berikutnya
             errors.append(f'{model}: {type(e).__name__}')
     raise RuntimeError(f"Gemini tidak bisa dihubungi ({', '.join(errors)}). Coba lagi sebentar.")
@@ -161,12 +197,11 @@ def main():
         return out({'error': 'GEMINI_API_KEY belum diisi di .env.'})
 
     set_unlocked(a.unlocked)
-    client = genai.Client()
     system = system_prompt(a.mc, a.unlocked)
-    contents = [types.Content(role='user', parts=[types.Part(text=a.prompt)])]
+    contents = [msg('user', a.prompt)]
 
     try:
-        b = generate(client, contents, system)
+        b = generate(contents, system)
         revised = 0
         while True:
             mc = a.mc or b.mc or 99
@@ -175,13 +210,12 @@ def main():
                 break
             # umpan balik dari rule engine: AI memperbaiki, bukan menebak ulang dari nol
             contents += [
-                types.Content(role='model', parts=[types.Part(text=b.model_dump_json())]),
-                types.Content(role='user', parts=[types.Part(text=(
-                    "Pemeriksa aturan game menolak bagian build ini:\n- " + '\n- '.join(issues)
+                msg('model', json.dumps(asdict(b), ensure_ascii=False)),
+                msg('user', "Pemeriksa aturan game menolak bagian build ini:\n- " + '\n- '.join(issues)
                     + "\nGanti HANYA bagian yang ditolak dengan alternatif yang sah, "
-                      "pertahankan tema build-nya."))]),
+                      "pertahankan tema build-nya."),
             ]
-            b = generate(client, contents, system)
+            b = generate(contents, system)
             revised += 1
     except RuntimeError as e:
         return out({'error': str(e)})

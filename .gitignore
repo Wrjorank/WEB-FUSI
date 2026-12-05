@@ -55,8 +55,7 @@ __pycache__/
 /frontend/node_modules
 /frontend/.angular
 /frontend/dist
-# Hasil build masuk ke public/ Laravel; dibuat ulang dengan `npm run build`
-# di dalam frontend/, jadi tidak perlu ikut ter-commit.
-/public/app
+# public/app (hasil build angular) sengaja ikut ter-commit supaya hosting
+# tanpa node (alwaysdata) cukup git pull. build ulang lewat start.bat.
 
 /tools/node
